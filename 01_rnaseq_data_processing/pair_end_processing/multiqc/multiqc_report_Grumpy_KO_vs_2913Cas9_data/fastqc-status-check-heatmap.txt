@@ -1,0 +1,9 @@
+.	Basic Statistics	Per Base Sequence Quality	Per Tile Sequence Quality	Per Sequence Quality Scores	Per Base Sequence Content	Per Sequence GC Content	Per Base N Content	Sequence Length Distribution	Sequence Duplication Levels	Overrepresented Sequences	Adapter Content
+2913_CAS9_R1_PolyA_25mar2025_S1_L001_R1_001	1	1	1	1	0.25	0.25	1	0.5	0.25	0.25	1
+2913_CAS9_R1_PolyA_25mar2025_S1_L001_R2_001	1	1	0.25	1	0.25	0.5	1	0.5	0.25	0.25	1
+2913_CAS9_R2_PolyA_25mar2025_S2_L001_R1_001	1	1	1	1	0.25	0.25	1	0.5	0.25	0.25	1
+2913_CAS9_R2_PolyA_25mar2025_S2_L001_R2_001	1	1	0.25	1	0.25	0.5	1	0.5	0.5	0.25	1
+Grumpy_PCF_KO_R1_21oct2025_S3_L001_R1_001	1	1	0.25	1	0.5	0.25	1	1	0.25	0.5	1
+Grumpy_PCF_KO_R1_21oct2025_S3_L001_R2_001	1	1	1	1	0.5	0.5	1	1	0.5	0.25	1
+Grumpy_PCF_KO_R2_21oct2025_S4_L001_R1_001	1	1	0.25	1	0.5	0.25	1	1	0.25	0.25	1
+Grumpy_PCF_KO_R2_21oct2025_S4_L001_R2_001	1	1	1	1	0.5	0.5	1	1	0.5	0.25	1

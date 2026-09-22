@@ -38,6 +38,8 @@ run_step <- function(label, script_file, output_check = NULL) {
   )
 }
 
+run_step("00 fetch PCF overlap input workbook", "00_fetch_overlap_input.R")
+
 old_db_path       <- get_config("LIFESTAGE_OLD_DB_PATH")
 markers_override  <- get_config("LIFESTAGE_MARKERS_XLSX")
 final_markers_path <- file.path(OUTPUT_DIR, "marker_crossvalidation_vs_old_DB_v1.xlsx")

@@ -8,7 +8,8 @@
 #     workbook produced by the git/04_transcriptomic_overlap pipeline
 #     (sheets UP_in_both, DOWN_in_both, UP_in_A_and_DOWN_in_B,
 #     DOWN_in_A_and_UP_in_B; A = OE-vs-WT, B = KO-vs-2913Cas9 BIU).
-#     Defaults to input/PCF_OE_KO_BIU_reciprocal_genes_v2.xlsx.
+#     Defaults to input/OE_vs_WT_vs_KO_vs_Cas9_BIU_overlap.xlsx (fetched
+#     from the upstream pipeline by 00_fetch_overlap_input.R).
 #   $LIFESTAGE_OUTPUT_DIR/marker_crossvalidation_vs_old_DB_v1.xlsx
 #     (sheet "Final_markers_v2"; override with $LIFESTAGE_MARKERS_INPUT)
 # Outputs: $LIFESTAGE_OUTPUT_DIR/PCF_OE_KO_BIU_lifestage_annotation_v2.xlsx
@@ -129,7 +130,7 @@ provenance_df <- data.frame(
     "BIU PCF KO vs 2913Cas9 (authoritative; WIS KO dataset must never be used)",
     "02_differential_expression/PCF/KO vs 2913Cas9/BIU/Oct2025_KO_vs_Mar25_2913Cas9-results_UP.xlsx",
     "02_differential_expression/PCF/KO vs 2913Cas9/BIU/Oct2025_KO_vs_Mar25_2913Cas9-results_DOWN.xlsx",
-    "input/PCF_OE_KO_BIU_reciprocal_genes_v2.xlsx",
+    "input/OE_vs_WT_vs_KO_vs_Cas9_BIU_overlap.xlsx (fetched by 00_fetch_overlap_input.R)",
     "04_transcriptomic_overlap/comparisons/PCF/01_OE_vs_KO_BIU_validation/OE_vs_WT_vs_KO_vs_Cas9_BIU_overlap.xlsx"
   ),
   stringsAsFactors = FALSE

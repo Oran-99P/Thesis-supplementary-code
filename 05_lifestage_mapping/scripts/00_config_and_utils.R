@@ -52,9 +52,21 @@ if (file.access(FIGURE_DIR, mode = 2) != 0) {
   stop("Figure directory is not writable: ", FIGURE_DIR, call. = FALSE)
 }
 
+# Upstream source workbook: the git/04_transcriptomic_overlap pipeline's
+# own comparison-#1 output (sibling package under the same git/
+# supplementary-code repo). 00_fetch_overlap_input.R copies this into
+# input/ under its own unchanged filename, so the local copy's name always
+# matches its upstream source and never needs a separate rename mapping.
+OVERLAP_SOURCE_DEFAULT <- normalizePath(
+  file.path(REPO_ROOT, "..", "04_transcriptomic_overlap", "comparisons", "PCF",
+            "01_OE_vs_KO_BIU_validation", "OE_vs_WT_vs_KO_vs_Cas9_BIU_overlap.xlsx"),
+  mustWork = FALSE
+)
+
 # Local, self-contained input copy of the validated PCF OE-vs-KO overlap
-# workbook (produced by the git/04_transcriptomic_overlap pipeline).
-PCF_CANDIDATES_DEFAULT <- file.path(REPO_ROOT, "input", "PCF_OE_KO_BIU_reciprocal_genes_v2.xlsx")
+# workbook, fetched from OVERLAP_SOURCE_DEFAULT by 00_fetch_overlap_input.R
+# and kept under that same upstream filename for traceability.
+PCF_CANDIDATES_DEFAULT <- file.path(REPO_ROOT, "input", "OE_vs_WT_vs_KO_vs_Cas9_BIU_overlap.xlsx")
 
 # Gene ID of the SnoGrumpy locus itself, excluded from every UP/DOWN
 # gene set because its own differential expression reflects the genetic

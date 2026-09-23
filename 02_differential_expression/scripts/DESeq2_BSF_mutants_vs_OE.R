@@ -8,28 +8,33 @@ suppressPackageStartupMessages({
 })
 
 # ---------- CONFIG ----------
+args <- commandArgs(trailingOnly = FALSE)
+file_arg <- grep("^--file=", args, value = TRUE)
+script_dir <- if (length(file_arg) == 1) dirname(normalizePath(sub("^--file=", "", file_arg))) else getwd()
+repo_dir <- normalizePath(file.path(script_dir, "..", ".."), mustWork = FALSE)
+
 analyses <- list(
   
   list(
     name = "Mut15_vs_OE",
-    base_dir = "C:/Users/p8ora/OneDrive/שולחן העבודה/bioinformatics/שנה ד/Labbing/Grumpy/Grumpy_WIS_BSF/OE vs M15",
-    counts_file = "Grumpy_Feb26_UMI_OE_vs_M15_featureCounts.txt",
+    base_dir = file.path(repo_dir, "BSF", "M15 vs OE"),
+    counts_file = file.path(repo_dir, "..", "01_rnaseq_data_processing", "single_end_processing", "counts", "BSF_Feb2026", "Grumpy_Feb26_UMI_M15_vs_OE_featureCounts.txt"),
     coldata_file = "colData_mut15_OE.txt",
     mutant_level = "OE_mut15"
   ),
   
   list(
     name = "Mut16_vs_OE",
-    base_dir = "C:/Users/p8ora/OneDrive/שולחן העבודה/bioinformatics/שנה ד/Labbing/Grumpy/Grumpy_WIS_BSF/OE vs M16",
-    counts_file = "Grumpy_Feb26_UMI_OE_vs_M16_featureCounts.txt",
+    base_dir = file.path(repo_dir, "BSF", "M16 vs OE"),
+    counts_file = file.path(repo_dir, "..", "01_rnaseq_data_processing", "single_end_processing", "counts", "BSF_Feb2026", "Grumpy_Feb26_UMI_M16_vs_OE_featureCounts.txt"),
     coldata_file = "colData_mut16_OE.txt",
     mutant_level = "OE_mut16"
   ),
   
   list(
     name = "Mut17_vs_OE",
-    base_dir = "C:/Users/p8ora/OneDrive/שולחן העבודה/bioinformatics/שנה ד/Labbing/Grumpy/Grumpy_WIS_BSF/OE vs M17",
-    counts_file = "Grumpy_Feb26_UMI_OE_vs_M17_featureCounts.txt",
+    base_dir = file.path(repo_dir, "BSF", "M17 vs OE"),
+    counts_file = file.path(repo_dir, "..", "01_rnaseq_data_processing", "single_end_processing", "counts", "BSF_Feb2026", "Grumpy_Feb26_UMI_M17_vs_OE_featureCounts.txt"),
     coldata_file = "colData_mut17_OE.txt",
     mutant_level = "OE_mut17"
   )

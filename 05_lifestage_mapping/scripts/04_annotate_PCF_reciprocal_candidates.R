@@ -131,7 +131,7 @@ provenance_df <- data.frame(
     "02_differential_expression/PCF/KO vs 2913Cas9/BIU/Oct2025_KO_vs_Mar25_2913Cas9-results_UP.xlsx",
     "02_differential_expression/PCF/KO vs 2913Cas9/BIU/Oct2025_KO_vs_Mar25_2913Cas9-results_DOWN.xlsx",
     "input/OE_vs_WT_vs_KO_vs_Cas9_BIU_overlap.xlsx (fetched by 00_fetch_overlap_input.R)",
-    "04_transcriptomic_overlap/comparisons/PCF/01_OE_vs_KO_BIU_validation/OE_vs_WT_vs_KO_vs_Cas9_BIU_overlap.xlsx"
+    "04_transcriptomic_overlap/comparisons/PCF/01_OE_vs_KO_BIU/OE_vs_WT_vs_KO_vs_Cas9_BIU_overlap.xlsx"
   ),
   stringsAsFactors = FALSE
 )

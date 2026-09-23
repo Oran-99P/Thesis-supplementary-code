@@ -7,7 +7,7 @@
 #   keep in sync by hand.
 # Inputs: $LIFESTAGE_OVERLAP_SOURCE_XLSX - the upstream workbook. Defaults
 #   to OVERLAP_SOURCE_DEFAULT (see 00_config_and_utils.R):
-#     ../04_transcriptomic_overlap/comparisons/PCF/01_OE_vs_KO_BIU_validation/
+#     ../04_transcriptomic_overlap/comparisons/PCF/01_OE_vs_KO_BIU/
 #     OE_vs_WT_vs_KO_vs_Cas9_BIU_overlap.xlsx, relative to this repo.
 # Outputs: input/<same filename as the source> - copied byte-for-byte.
 #   Skipped (not re-copied) if the destination already matches the

@@ -14,7 +14,15 @@ suppressPackageStartupMessages({
 })
 
 # ---------- Parameters ----------
-base_dir <- "C:/Users/p8ora/OneDrive/שולחן העבודה/bioinformatics/שנה ד/Labbing/תזה/גיט/02_differential_expression"
+args <- commandArgs(trailingOnly = FALSE)
+file_arg <- grep("^--file=", args, value = TRUE)
+script_dir <- if (length(file_arg) == 1) {
+  dirname(normalizePath(sub("^--file=", "", file_arg)))
+} else {
+  getwd()
+}
+repo_dir <- normalizePath(file.path(script_dir, "..", ".."), mustWork = FALSE)
+base_dir <- file.path(repo_dir, "02_differential_expression")
 
 padj_cutoff <- 0.05
 fc_cutoff <- 1.5

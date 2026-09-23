@@ -1,0 +1,7 @@
+SampleID	Condition
+BS_PS_PAD1_R1	WT
+BS_PS_PAD1_R2	WT
+BS_PS_PAD1_R3	WT
+BS_Grum_M15_R1	OE_mut15
+BS_Grum_M15_R2	OE_mut15
+BS_Grum_M15_R3	OE_mut15

@@ -1,0 +1,7 @@
+SampleID	Condition
+BS_Grum_OE_R1	OE
+BS_Grum_OE_R2	OE
+BS_Grum_OE_R3	OE
+BS_Grum_M15_R1	OE_mut15
+BS_Grum_M15_R2	OE_mut15
+BS_Grum_M15_R3	OE_mut15

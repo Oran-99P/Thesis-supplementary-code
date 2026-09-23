@@ -5,8 +5,8 @@
 # using the TriTrypDB release 68 annotation.
 #
 # Inputs:
-#   grumpy_counts_KO_vs_CAS9_v68.txt
-#   colData_GRUMPY.txt
+#   01_rnaseq_data_processing/pair_end_processing/counts/KO_mRNAonly_counts.txt
+#   02_differential_expression/PCF/KO vs 2913Cas9/BIU/colData.txt
 #
 # Outputs:
 #   PCA_KO_vs_2913Cas9.png
@@ -26,19 +26,20 @@ suppressPackageStartupMessages({
   library(openxlsx)
 })
 
-base_dir <- paste0(
-  "C:/Users/p8ora/OneDrive/שולחן העבודה/bioinformatics/",
-  "שנה ד/Labbing/Grumpy/Gumpy_Nov25/KO/match_WIS_analysis"
-)
+args <- commandArgs(trailingOnly = FALSE)
+file_arg <- grep("^--file=", args, value = TRUE)
+script_dir <- if (length(file_arg) == 1) dirname(normalizePath(sub("^--file=", "", file_arg))) else getwd()
+repo_dir <- normalizePath(file.path(script_dir, "..", ".."), mustWork = FALSE)
+base_dir <- file.path(repo_dir, "PCF", "KO vs 2913Cas9", "BIU")
 
 counts_file <- file.path(
-  base_dir,
-  "grumpy_counts_KO_vs_CAS9_v68.txt"
+  repo_dir, "..", "01_rnaseq_data_processing", "pair_end_processing", "counts",
+  "KO_mRNAonly_counts.txt"
 )
 
 coldata_file <- file.path(
   base_dir,
-  "colData_GRUMPY.txt"
+  "colData.txt"
 )
 
 outdir <- file.path(

@@ -1,0 +1,5 @@
+SampleID	Condition	Batch
+Grumpy_PCF_KO_R1_21oct2025_S3_L001.sorted.bam	KO	Oct2025
+Grumpy_PCF_KO_R2_21oct2025_S4_L001.sorted.bam	KO	Oct2025
+2913_CAS9_R1_PolyA_25mar2025_S1_L001.sorted.bam	control	Mar2025
+2913_CAS9_R2_PolyA_25mar2025_S2_L001.sorted.bam	control	Mar2025

@@ -18,10 +18,14 @@ suppressPackageStartupMessages({
 })
 
 # ---- Paths (UPDATED) ----
-base_dir <- "C:/Users/p8ora/OneDrive/שולחן העבודה/bioinformatics/שנה ד/Labbing/Grumpy/Grumpy_WIS/OE vs WT"
+args <- commandArgs(trailingOnly = FALSE)
+file_arg <- grep("^--file=", args, value = TRUE)
+script_dir <- if (length(file_arg) == 1) dirname(normalizePath(sub("^--file=", "", file_arg))) else getwd()
+repo_dir <- normalizePath(file.path(script_dir, "..", ".."), mustWork = FALSE)
+base_dir <- file.path(repo_dir, "PCF", "OE vs WT")
 setwd(base_dir)
 
-counts_file  <- file.path(base_dir, "Grumpy_Dec2025_UMI_OE_vs_PS_featureCounts.txt")
+counts_file  <- file.path(repo_dir, "..", "01_rnaseq_data_processing", "single_end_processing", "counts", "PCF_Dec2025", "Grumpy_Dec2025_UMI_OE_vs_WT_featureCounts.txt")
 coldata_file <- file.path(base_dir, "colData_GRUMPY.txt")
 
 outdir <- file.path(base_dir, "DESeq2_Results_OE_vs_WT_Dec2025")

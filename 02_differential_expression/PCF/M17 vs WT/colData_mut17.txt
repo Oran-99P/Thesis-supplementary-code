@@ -1,0 +1,7 @@
+SampleID	Condition
+PS-WT-R1	WT
+PS-WT-R2	WT
+PS-WT-R3	WT
+Grumpy-M17-R1	OE_mut17
+Grumpy-M17-R2	OE_mut17
+Grumpy-M17-R3	OE_mut17

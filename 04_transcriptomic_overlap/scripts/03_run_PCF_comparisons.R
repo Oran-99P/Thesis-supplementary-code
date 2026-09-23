@@ -15,7 +15,7 @@ if (!exists("SCRIPTS_DIR")) {
 if (!exists("pairwise_categories")) source(file.path(SCRIPTS_DIR, "02_overlap_functions.R"))
 
 pcf_comparisons <- list(
-  list(dir = "01_OE_vs_KO_BIU_validation", keyA = "PCF_OE_vs_WT",  keyB = "PCF_KO_vs_Cas9_BIU"),
+  list(dir = "01_OE_vs_KO_BIU", keyA = "PCF_OE_vs_WT",  keyB = "PCF_KO_vs_Cas9_BIU"),
   list(dir = "02_M15_vs_M16",              keyA = "PCF_M15_vs_WT", keyB = "PCF_M16_vs_WT"),
   list(dir = "03_M15_vs_M17",              keyA = "PCF_M15_vs_WT", keyB = "PCF_M17_vs_WT"),
   list(dir = "04_M16_vs_M17",              keyA = "PCF_M16_vs_WT", keyB = "PCF_M17_vs_WT"),
@@ -49,7 +49,7 @@ for (cmp in pcf_comparisons) {
 # thesis. This pipeline must reproduce those exact counts from the
 # git-authoritative BIU inputs; a mismatch means a bug in this pipeline,
 # not an acceptable discrepancy.
-validation_cats <- PCF_RESULTS[["01_OE_vs_KO_BIU_validation"]]$categories
+validation_cats <- PCF_RESULTS[["01_OE_vs_KO_BIU"]]$categories
 expected <- c(DOWN_in_A_and_UP_in_B = 0, UP_in_A_and_DOWN_in_B = 2, UP_in_both = 0, DOWN_in_both = 5)
 for (nm in names(expected)) {
   if (validation_cats[[nm]] != expected[[nm]]) {

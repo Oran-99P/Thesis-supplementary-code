@@ -59,7 +59,7 @@ if (file.access(FIGURE_DIR, mode = 2) != 0) {
 # matches its upstream source and never needs a separate rename mapping.
 OVERLAP_SOURCE_DEFAULT <- normalizePath(
   file.path(REPO_ROOT, "..", "04_transcriptomic_overlap", "comparisons", "PCF",
-            "01_OE_vs_KO_BIU_validation", "OE_vs_WT_vs_KO_vs_Cas9_BIU_overlap.xlsx"),
+            "01_OE_vs_KO_BIU", "OE_vs_WT_vs_KO_vs_Cas9_BIU_overlap.xlsx"),
   mustWork = FALSE
 )
 

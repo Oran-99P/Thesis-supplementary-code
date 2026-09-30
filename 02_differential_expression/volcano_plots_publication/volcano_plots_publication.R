@@ -20,7 +20,7 @@ script_dir <- if (length(file_arg) == 1) {
 } else {
   getwd()
 }
-repo_dir <- "C:/Users/p8ora/OneDrive/שולחן העבודה/bioinformatics/שנה ד/Labbing/תזה/Thesis-supplementary-code/"
+repo_dir <- "path_to_Thesis-supplementary-code"
 base_dir <- file.path(repo_dir, "02_differential_expression")
 
 padj_cutoff <- 0.05

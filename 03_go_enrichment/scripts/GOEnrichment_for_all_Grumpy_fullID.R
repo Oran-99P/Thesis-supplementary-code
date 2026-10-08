@@ -4,8 +4,25 @@
 # GO Enrichment for all Grumpy DESeq2 UP/DOWN lists
 # topGO; weight01 + Fisher
 # Input: UP/DOWN XLSX files from 02_differential_expression
-# Output: GO XLSX workbooks under 03_go_enrichment
+# Output: GO XLSX workbooks under 03_go_enrichment/03_go_enrichment_v3_fullID
+#
+# CORRECTED COPY (2026-10-04) of 03_go_enrichment_v2/scripts/GOEnrichment_for_all_Grumpy.R.
+# Changes (enrichment method, thresholds and outputs otherwise identical):
+#  1. Gene IDs are kept complete (whitespace trimmed only). The original to_base_id()
+#     stripped ".vN." and truncated clone-style IDs, merging distinct genes
+#     (e.g. Tb11.0310 + Tb11.v5.0310 -> Tb11.0310; Tb05.5K5.100/.160/.290 -> Tb05.5K5).
+#     All DE-list IDs match the universe exactly, so no explicit ID mapping is needed.
+#     ID_MODE=legacy restores the original function (used only to verify that nothing
+#     else changed).
+#  2. Paths are resolved for the 03_go_enrichment_v3_fullID layout; outputs mirror the
+#     DE input sub-folders (so PCF KO stays under "KO vs 2913Cas9/BIU").
+#  3. GO_ONLY=<regex> restricts the run to matching DE files (used to run comparisons in parallel).
+#  4. Non-interactive Rscript: the display list is enabled so insertPlot() can embed the graphs.
+#  5. GO_R_LIBS=<dir[:dir]> is prepended to .libPaths() (GO.db 3.19.1 / topGO location).
 # =========================================================
+
+if (nzchar(Sys.getenv("GO_R_LIBS"))) .libPaths(c(strsplit(Sys.getenv("GO_R_LIBS"), ":")[[1]], .libPaths()))
+if (!interactive()) options(device = function(...) { pdf(NULL); dev.control("enable") })
 
 suppressPackageStartupMessages({
   library(dplyr)
@@ -37,11 +54,12 @@ script_dir <- if (length(file_arg) == 1) {
 } else {
   getwd()
 }
-repo_dir <- normalizePath(file.path(script_dir, "..", ".."), mustWork = FALSE)
+v3_dir <- normalizePath(file.path(script_dir, ".."), mustWork = TRUE)          # 03_go_enrichment_v3_fullID
+repo_dir <- normalizePath(file.path(v3_dir, "..", ".."), mustWork = TRUE)        # Thesis-supplementary-code
 
 de_dir <- file.path(repo_dir, "02_differential_expression")
-go_out_base <- file.path(repo_dir, "03_go_enrichment")
-go_db_dir <- file.path(go_out_base, "GO_Analysis_DB")
+go_out_base <- if (nzchar(Sys.getenv("GO_OUT_DIR"))) Sys.getenv("GO_OUT_DIR") else v3_dir
+go_db_dir <- file.path(v3_dir, "GO_Analysis_DB")
 
 gene2go_path <- file.path(go_db_dir, "geneid2go_fixed.txt")
 universe_file <- file.path(go_db_dir, "gene_list.txt")
@@ -57,10 +75,13 @@ if (!file.exists(universe_file)) {
 dir.create(go_out_base, recursive = TRUE, showWarnings = FALSE)
 
 # -------------------------------
-# ID normalization to a common BASE ID
+# Gene IDs: complete identifiers (corrected)
 # -------------------------------
 
-to_base_id <- function(x) {
+id_mode <- if (nzchar(Sys.getenv("ID_MODE"))) Sys.getenv("ID_MODE") else "full"
+
+# Original function, kept only for ID_MODE=legacy verification runs.
+to_base_id_legacy <- function(x) {
   x <- as.character(x)
   x <- trimws(x)
   x <- sub("^.*?:", "", x)
@@ -84,6 +105,11 @@ to_base_id <- function(x) {
     }
   }, character(1))
 }
+
+to_full_id <- function(x) trimws(as.character(x))
+
+to_base_id <- if (id_mode == "legacy") to_base_id_legacy else to_full_id
+message("ID mode: ", id_mode)
 
 # -------------------------------
 # Build gene -> GO mapping
@@ -281,13 +307,16 @@ input_table <- tibble(input_file = xlsx_files) %>%
       str_detect(basename(input_file), regex("_DOWN", ignore_case = TRUE)) ~ "DOWN",
       TRUE ~ "UNKNOWN"
     ),
-    outdir = file.path(go_out_base, life_stage, comparison),
+    outdir = file.path(go_out_base, dirname(rel_path)),
     out_file = file.path(
       outdir,
       paste0(file_path_sans_ext(basename(input_file)), "_GO.xlsx")
     )
   )
 
+if (nzchar(Sys.getenv("GO_ONLY"))) {
+  input_table <- input_table %>% filter(str_detect(rel_path, Sys.getenv("GO_ONLY")))
+}
 print(input_table %>% dplyr::select(life_stage, comparison, direction, input_file, out_file))
 
 # -------------------------------
@@ -375,6 +404,9 @@ run_go_for_file <- function(infile, out_xlsx, life_stage, comparison, direction)
     GO_algorithm = "weight01",
     GO_statistic = "Fisher",
     Ontologies = "BP, MF, CC",
+    ID_mode = id_mode,
+    GO.db_version = as.character(packageVersion("GO.db")),
+    topGO_version = as.character(packageVersion("topGO")),
     P_value_threshold_for_graphs = 0.01
   )
   

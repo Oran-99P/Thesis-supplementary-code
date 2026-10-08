@@ -1,0 +1,17 @@
+"Ontology","GO_ID","Term","N_comparisons","Best_padj","Rank","Selected"
+"BP","GO:0006689","ganglioside catabolic process",1,0.012628,1,TRUE
+"BP","GO:0009313","oligosaccharide catabolic process",1,0.012628,2,TRUE
+"BP","GO:0007584","response to nutrient",1,0.0155342572555368,3,TRUE
+"CC","GO:0005886","plasma membrane",3,7.64e-28,1,TRUE
+"CC","GO:0005615","extracellular space",1,1.0696e-11,2,TRUE
+"CC","GO:0005764","lysosome",1,1.8491474e-08,3,TRUE
+"CC","GO:0000139","Golgi membrane",1,0.00321290302189,4,TRUE
+"CC","GO:0031012","extracellular matrix",1,0.00991378608898267,5,TRUE
+"MF","GO:0016757","glycosyltransferase activity",2,0.0031749,1,TRUE
+"MF","GO:0004197","cysteine-type endopeptidase activity",1,9.6918e-06,2,TRUE
+"MF","GO:0003838","sterol 24-C-methyltransferase activity",1,0.0001032678,3,TRUE
+"MF","GO:0003863","3-methyl-2-oxobutanoate dehydrogenase (2-methylpropanoyl-transferring) activity",1,0.0073524,4,TRUE
+"MF","GO:0003729","mRNA binding",1,0.0081879,5,TRUE
+"MF","GO:0005201","extracellular matrix structural constituent",1,0.0118084,6,FALSE
+"MF","GO:0004163","diphosphomevalonate decarboxylase activity",1,0.03968625,7,FALSE
+"MF","GO:0015272","ATP-activated inward rectifier potassium channel activity",1,0.03968625,8,FALSE

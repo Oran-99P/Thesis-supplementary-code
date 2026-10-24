@@ -1,0 +1,4532 @@
+====================================================
+gene occurrence summary across snoGRUMPY windows
+UTR HITS ONLY
+====================================================
+
+Gene: Tb09.v4.0110
+Annotation: hypothetical protein
+Total hits in workbook: 1
+Appears in 1 windows
+
+ Window 37-45 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb10.v4.0248
+Annotation: EF-hand domain pair, putative
+Total hits in workbook: 1
+Appears in 1 windows
+
+ Window 15-23 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb11.v5.0960
+Annotation: tRNA-dihydrouridine synthase 4, putative
+Total hits in workbook: 1
+Appears in 1 windows
+
+ Window 73-81 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.1.650
+Annotation: conserved protein, unknown function
+Total hits in workbook: 1
+Appears in 1 windows
+
+ Window 37-45 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.10250
+Annotation: EP2 procyclin
+Total hits in workbook: 1
+Appears in 1 windows
+
+ Window 12-20 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.11160
+Annotation: NFU2 iron-sulfur cluster scaffold homolog, mitochondrial
+Total hits in workbook: 1
+Appears in 1 windows
+
+ Window 65-73 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.12340
+Annotation: zinc finger protein, RanBP2-type, putative
+Total hits in workbook: 1
+Appears in 1 windows
+
+ Window 73-81 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.12680
+Annotation: 60S ribosomal protein L34, putative
+Total hits in workbook: 1
+Appears in 1 windows
+
+ Window 43-51 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.2540
+Annotation: adenylate kinase, putative
+Total hits in workbook: 1
+Appears in 1 windows
+
+ Window 72-80 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.6960
+Annotation: EF-hand domain pair, putative
+Total hits in workbook: 1
+Appears in 1 windows
+
+ Window 15-23 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.710
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 1
+Appears in 1 windows
+
+ Window 21-29 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.16300
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 1
+Appears in 1 windows
+
+ Window 53-61 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.2060
+Annotation: 60S acidic ribosomal protein P0, putative
+Total hits in workbook: 1
+Appears in 1 windows
+
+ Window 69-77 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.8730
+Annotation: Cell division control protein 48, putative
+Total hits in workbook: 1
+Appears in 1 windows
+
+ Window 44-52 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.3.3570
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 1
+Appears in 1 windows
+
+ Window 70-78 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.4.1910
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 1
+Appears in 1 windows
+
+ Window 73-81 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.4.710
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 1
+Appears in 1 windows
+
+ Window 43-51 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.4.970
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 1
+Appears in 1 windows
+
+ Window 17-25 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.6.1000
+Annotation: cysteine peptidase, Clan CA, family C1, Cathepsin L-like
+Total hits in workbook: 1
+Appears in 1 windows
+
+ Window 73-81 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.6.2270
+Annotation: AdoMet dependent proline di-methyltransferase, putative
+Total hits in workbook: 1
+Appears in 1 windows
+
+ Window 12-20 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.6.2520
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 1
+Appears in 1 windows
+
+ Window 22-30 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.6.2870
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 1
+Appears in 1 windows
+
+ Window 12-20 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.7.1830
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 1
+Appears in 1 windows
+
+ Window 17-25 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.7.1870
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 1
+Appears in 1 windows
+
+ Window 17-25 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.7.6830
+Annotation: trans-sialidase, putative
+Total hits in workbook: 1
+Appears in 1 windows
+
+ Window 17-25 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.7.750
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 1
+Appears in 1 windows
+
+ Window 18-26 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.8.2500
+Annotation: ribosomal RNA methyltransferase, putative
+Total hits in workbook: 1
+Appears in 1 windows
+
+ Window 16-24 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.9.3920
+Annotation: ribosomal protein S7, putative
+Total hits in workbook: 1
+Appears in 1 windows
+
+ Window 43-51 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb11.02.5370
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 2
+Appears in 1 windows
+
+ Window 71-79 : 2 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb11.02.5370b
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 2
+Appears in 1 windows
+
+ Window 71-79 : 2 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb11.v5.0202
+Annotation: Protein of unknown function (DUF2419), putative
+Total hits in workbook: 2
+Appears in 2 windows
+
+ Window 19-27 : 1 hits (3UTR)
+ Window 20-28 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.12250
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 2
+Appears in 2 windows
+
+ Window 17-25 : 1 hits (5UTR)
+ Window 18-26 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.1850
+Annotation: WD domain, G-beta repeat, putative
+Total hits in workbook: 2
+Appears in 2 windows
+
+ Window 72-80 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.220
+Annotation: 60S ribosomal protein L37a, putative
+Total hits in workbook: 2
+Appears in 2 windows
+
+ Window 19-27 : 1 hits (3UTR)
+ Window 20-28 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.4020
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 2
+Appears in 2 windows
+
+ Window 22-30 : 1 hits (3UTR)
+ Window 23-31 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.10500
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 2
+Appears in 2 windows
+
+ Window 14-22 : 1 hits (5UTR)
+ Window 74-82 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.10620
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 2
+Appears in 2 windows
+
+ Window 44-52 : 1 hits (5UTR)
+ Window 45-53 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.3340
+Annotation: RNA-binding protein 34, putative
+Total hits in workbook: 2
+Appears in 2 windows
+
+ Window 19-27 : 1 hits (3UTR)
+ Window 20-28 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.6290
+Annotation: HIT zinc finger, putative
+Total hits in workbook: 2
+Appears in 2 windows
+
+ Window 17-25 : 1 hits (3UTR)
+ Window 54-62 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.680
+Annotation: ribosomal protein L21E (60S), putative
+Total hits in workbook: 2
+Appears in 2 windows
+
+ Window 18-26 : 1 hits (3UTR)
+ Window 74-82 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.7980
+Annotation: hypothetical protein
+Total hits in workbook: 2
+Appears in 2 windows
+
+ Window 37-45 : 1 hits (5UTR)
+ Window 73-81 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.3.2720
+Annotation: hypothetical protein
+Total hits in workbook: 2
+Appears in 2 windows
+
+ Window 17-25 : 1 hits (3UTR)
+ Window 18-26 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.3.4740
+Annotation: NAD-dependent glycerol-3-phosphate dehydrogenase N-terminus, putative
+Total hits in workbook: 2
+Appears in 2 windows
+
+ Window 63-71 : 1 hits (5UTR)
+ Window 73-81 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.3.4780
+Annotation: NAD-dependent glycerol-3-phosphate dehydrogenase N-terminus, putative
+Total hits in workbook: 2
+Appears in 2 windows
+
+ Window 63-71 : 1 hits (5UTR)
+ Window 73-81 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.7.1880
+Annotation: zinc finger protein, putative
+Total hits in workbook: 2
+Appears in 2 windows
+
+ Window 70-78 : 1 hits (5UTR)
+ Window 71-79 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.8.2810
+Annotation: 5'-3' exoribonuclease C
+Total hits in workbook: 2
+Appears in 2 windows
+
+ Window 17-25 : 1 hits (3UTR)
+ Window 18-26 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.8.6038
+Annotation: ribosomal protein L41, putative
+Total hits in workbook: 2
+Appears in 2 windows
+
+ Window 16-24 : 1 hits (3UTR)
+ Window 42-50 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.9.15190
+Annotation: ribosomal protein L15, putative
+Total hits in workbook: 2
+Appears in 2 windows
+
+ Window 12-20 : 1 hits (3UTR)
+ Window 13-21 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.10430
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 3
+Appears in 3 windows
+
+ Window 70-78 : 1 hits (5UTR)
+ Window 71-79 : 1 hits (5UTR)
+ Window 72-80 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.11400
+Annotation: WD domain, G-beta repeat, putative
+Total hits in workbook: 3
+Appears in 3 windows
+
+ Window 12-20 : 1 hits (5UTR)
+ Window 45-53 : 1 hits (5UTR)
+ Window 46-54 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.10910
+Annotation: 40S ribosomal protein SA, putative
+Total hits in workbook: 3
+Appears in 3 windows
+
+ Window 17-25 : 1 hits (3UTR)
+ Window 18-26 : 1 hits (3UTR)
+ Window 19-27 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.11670
+Annotation: dolichyl-lipid chaperone, putative
+Total hits in workbook: 3
+Appears in 3 windows
+
+ Window 50-58 : 1 hits (3UTR)
+ Window 51-59 : 1 hits (3UTR)
+ Window 52-60 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.18710
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 3
+Appears in 3 windows
+
+ Window 19-27 : 1 hits (5UTR)
+ Window 20-28 : 1 hits (5UTR)
+ Window 44-52 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.2.4980
+Annotation: EMG1/NEP1 methyltransferase, putative
+Total hits in workbook: 3
+Appears in 2 windows
+
+ Window 64-72 : 1 hits (3UTR)
+ Window 71-79 : 2 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.5.4520
+Annotation: Kinetochore interacting protein 1
+Total hits in workbook: 3
+Appears in 3 windows
+
+ Window 43-51 : 1 hits (5UTR)
+ Window 71-79 : 1 hits (3UTR)
+ Window 72-80 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.9.7960
+Annotation: hypothetical protein
+Total hits in workbook: 3
+Appears in 3 windows
+
+ Window 14-22 : 1 hits (5UTR)
+ Window 15-23 : 1 hits (5UTR)
+ Window 16-24 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb11.v5.0514
+Annotation: cation transporter, putative
+Total hits in workbook: 4
+Appears in 3 windows
+
+ Window 70-78 : 1 hits (5UTR)
+ Window 71-79 : 1 hits (5UTR)
+ Window 72-80 : 2 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.10990
+Annotation: predicted WD40 repeat protein
+Total hits in workbook: 4
+Appears in 4 windows
+
+ Window 19-27 : 1 hits (5UTR)
+ Window 20-28 : 1 hits (5UTR)
+ Window 45-53 : 1 hits (3UTR)
+ Window 55-63 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.16180
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 4
+Appears in 4 windows
+
+ Window 12-20 : 1 hits (5UTR)
+ Window 13-21 : 1 hits (5UTR)
+ Window 17-25 : 1 hits (5UTR)
+ Window 18-26 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.6250
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 4
+Appears in 4 windows
+
+ Window 13-21 : 1 hits (5UTR)
+ Window 14-22 : 1 hits (5UTR)
+ Window 15-23 : 1 hits (5UTR)
+ Window 44-52 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.8970
+Annotation: kinetoplast-associated protein 4 isoform 2, HMG box-containing protein 2 isoform 2, mitochondrial
+Total hits in workbook: 4
+Appears in 4 windows
+
+ Window 14-22 : 1 hits (3UTR)
+ Window 15-23 : 1 hits (3UTR)
+ Window 17-25 : 1 hits (3UTR)
+ Window 67-75 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.11360
+Annotation: receptor for activated C kinase 1
+Total hits in workbook: 4
+Appears in 3 windows
+
+ Window 14-22 : 1 hits (3UTR)
+ Window 15-23 : 1 hits (3UTR)
+ Window 16-24 : 2 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.11370
+Annotation: receptor for activated C kinase 1
+Total hits in workbook: 4
+Appears in 3 windows
+
+ Window 14-22 : 1 hits (3UTR)
+ Window 15-23 : 1 hits (3UTR)
+ Window 16-24 : 2 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.19800
+Annotation: hypothetical protein
+Total hits in workbook: 4
+Appears in 4 windows
+
+ Window 12-20 : 1 hits (5UTR)
+ Window 17-25 : 1 hits (5UTR)
+ Window 18-26 : 1 hits (5UTR)
+ Window 70-78 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.3010
+Annotation: ribonuclease P
+Total hits in workbook: 4
+Appears in 2 windows
+
+ Window 17-25 : 2 hits (5UTR)
+ Window 18-26 : 2 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.8700
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 4
+Appears in 4 windows
+
+ Window 12-20 : 1 hits (5UTR)
+ Window 49-57 : 1 hits (5UTR)
+ Window 51-59 : 1 hits (5UTR)
+ Window 71-79 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.9000
+Annotation: cation transporter, putative
+Total hits in workbook: 4
+Appears in 3 windows
+
+ Window 70-78 : 1 hits (5UTR)
+ Window 71-79 : 1 hits (5UTR)
+ Window 72-80 : 2 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.9010
+Annotation: cation transporter, putative
+Total hits in workbook: 4
+Appears in 3 windows
+
+ Window 70-78 : 1 hits (5UTR)
+ Window 71-79 : 1 hits (5UTR)
+ Window 72-80 : 2 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.2.4800
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 4
+Appears in 4 windows
+
+ Window 16-24 : 1 hits (5UTR)
+ Window 17-25 : 1 hits (5UTR)
+ Window 56-64 : 1 hits (3UTR)
+ Window 74-82 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.3.1660
+Annotation: SUMO-interacting motif-containing protein
+Total hits in workbook: 4
+Appears in 4 windows
+
+ Window 16-24 : 1 hits (5UTR)
+ Window 19-27 : 1 hits (5UTR)
+ Window 73-81 : 1 hits (5UTR)
+ Window 74-82 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.3.3250
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 4
+Appears in 4 windows
+
+ Window 12-20 : 1 hits (3UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 47-55 : 1 hits (3UTR)
+ Window 49-57 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.4.1130
+Annotation: Complex 1 protein (LYR family), putative
+Total hits in workbook: 4
+Appears in 4 windows
+
+ Window 14-22 : 1 hits (3UTR)
+ Window 15-23 : 1 hits (3UTR)
+ Window 22-30 : 1 hits (3UTR)
+ Window 46-54 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.6.2260
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 4
+Appears in 4 windows
+
+ Window 22-30 : 1 hits (3UTR)
+ Window 56-64 : 1 hits (3UTR)
+ Window 64-72 : 1 hits (3UTR)
+ Window 65-73 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.6.2320
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 4
+Appears in 4 windows
+
+ Window 22-30 : 1 hits (3UTR)
+ Window 56-64 : 1 hits (3UTR)
+ Window 64-72 : 1 hits (3UTR)
+ Window 65-73 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.6.3480
+Annotation: RNA-binding protein, putative
+Total hits in workbook: 4
+Appears in 3 windows
+
+ Window 17-25 : 1 hits (5UTR)
+ Window 18-26 : 2 hits (5UTR)
+ Window 19-27 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.6.4150
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 4
+Appears in 4 windows
+
+ Window 12-20 : 1 hits (3UTR)
+ Window 13-21 : 1 hits (3UTR)
+ Window 22-30 : 1 hits (3UTR)
+ Window 44-52 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.7.1840
+Annotation: zinc finger protein, putative
+Total hits in workbook: 4
+Appears in 4 windows
+
+ Window 58-66 : 1 hits (3UTR)
+ Window 59-67 : 1 hits (3UTR)
+ Window 70-78 : 1 hits (5UTR)
+ Window 71-79 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.8.1480
+Annotation: RAVE protein 1 C terminal, putative
+Total hits in workbook: 4
+Appears in 4 windows
+
+ Window 23-31 : 1 hits (5UTR)
+ Window 39-47 : 1 hits (3UTR)
+ Window 40-48 : 1 hits (3UTR)
+ Window 66-74 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.4960
+Annotation: hypothetical protein
+Total hits in workbook: 5
+Appears in 5 windows
+
+ Window 12-20 : 1 hits (3UTR)
+ Window 13-21 : 1 hits (3UTR)
+ Window 53-61 : 1 hits (3UTR)
+ Window 54-62 : 1 hits (3UTR)
+ Window 69-77 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.4710
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 5
+Appears in 5 windows
+
+ Window 15-23 : 1 hits (3UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 71-79 : 1 hits (3UTR)
+ Window 72-80 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.9570
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 5
+Appears in 5 windows
+
+ Window 37-45 : 1 hits (5UTR)
+ Window 38-46 : 1 hits (5UTR)
+ Window 50-58 : 1 hits (3UTR)
+ Window 66-74 : 1 hits (3UTR)
+ Window 67-75 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.2.4950
+Annotation: zinc finger protein, RanBP2-type, putative
+Total hits in workbook: 5
+Appears in 5 windows
+
+ Window 17-25 : 1 hits (5UTR)
+ Window 18-26 : 1 hits (5UTR)
+ Window 19-27 : 1 hits (5UTR)
+ Window 20-28 : 1 hits (5UTR)
+ Window 38-46 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.3.1750
+Annotation: Mad2-like HORMA domain containing protein
+Total hits in workbook: 5
+Appears in 4 windows
+
+ Window 17-25 : 1 hits (5UTR)
+ Window 18-26 : 2 hits (5UTR)
+ Window 72-80 : 1 hits (5UTR)
+ Window 73-81 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.3.5220
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 5
+Appears in 5 windows
+
+ Window 14-22 : 1 hits (5UTR)
+ Window 15-23 : 1 hits (5UTR)
+ Window 16-24 : 1 hits (5UTR)
+ Window 18-26 : 1 hits (5UTR)
+ Window 23-31 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.6.2850
+Annotation: ESAG8-associated protein, putative
+Total hits in workbook: 5
+Appears in 5 windows
+
+ Window 17-25 : 1 hits (5UTR)
+ Window 18-26 : 1 hits (5UTR)
+ Window 19-27 : 1 hits (3UTR)
+ Window 42-50 : 1 hits (3UTR)
+ Window 71-79 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.8.3080
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 5
+Appears in 5 windows
+
+ Window 48-56 : 1 hits (5UTR)
+ Window 49-57 : 1 hits (5UTR)
+ Window 52-60 : 1 hits (3UTR)
+ Window 62-70 : 1 hits (5UTR)
+ Window 73-81 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb11.v5.0647
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 6
+Appears in 6 windows
+
+ Window 18-26 : 1 hits (5UTR)
+ Window 19-27 : 1 hits (5UTR)
+ Window 20-28 : 1 hits (5UTR)
+ Window 42-50 : 1 hits (5UTR)
+ Window 69-77 : 1 hits (5UTR)
+ Window 70-78 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.1.3230
+Annotation: cell division cycle protein, putative
+Total hits in workbook: 6
+Appears in 6 windows
+
+ Window 12-20 : 1 hits (5UTR)
+ Window 13-21 : 1 hits (5UTR)
+ Window 15-23 : 1 hits (5UTR)
+ Window 16-24 : 1 hits (5UTR)
+ Window 17-25 : 1 hits (5UTR)
+ Window 18-26 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.11220
+Annotation: procyclic form surface phosphoprotein
+Total hits in workbook: 6
+Appears in 6 windows
+
+ Window 12-20 : 1 hits (3UTR)
+ Window 37-45 : 1 hits (3UTR)
+ Window 38-46 : 1 hits (3UTR)
+ Window 56-64 : 1 hits (3UTR)
+ Window 57-65 : 1 hits (3UTR)
+ Window 58-66 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.15150
+Annotation: DNA-directed RNA polymerase III subunit C11, putative
+Total hits in workbook: 6
+Appears in 6 windows
+
+ Window 38-46 : 1 hits (3UTR)
+ Window 46-54 : 1 hits (3UTR)
+ Window 47-55 : 1 hits (3UTR)
+ Window 63-71 : 1 hits (3UTR)
+ Window 72-80 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.7660
+Annotation: hypothetical protein
+Total hits in workbook: 6
+Appears in 6 windows
+
+ Window 17-25 : 1 hits (5UTR)
+ Window 18-26 : 1 hits (5UTR)
+ Window 36-44 : 1 hits (5UTR)
+ Window 37-45 : 1 hits (5UTR)
+ Window 39-47 : 1 hits (5UTR)
+ Window 72-80 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.7925
+Annotation: hypothetical protein
+Total hits in workbook: 6
+Appears in 6 windows
+
+ Window 66-74 : 1 hits (3UTR)
+ Window 67-75 : 1 hits (3UTR)
+ Window 68-76 : 1 hits (3UTR)
+ Window 69-77 : 1 hits (3UTR)
+ Window 70-78 : 1 hits (3UTR)
+ Window 71-79 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.1340
+Annotation: Flagella connector protein 1
+Total hits in workbook: 6
+Appears in 6 windows
+
+ Window 15-23 : 1 hits (5UTR)
+ Window 16-24 : 1 hits (5UTR)
+ Window 17-25 : 1 hits (5UTR)
+ Window 18-26 : 1 hits (5UTR)
+ Window 19-27 : 1 hits (5UTR)
+ Window 38-46 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.16790
+Annotation: mitogen-activated protein kinase
+Total hits in workbook: 6
+Appears in 5 windows
+
+ Window 38-46 : 1 hits (5UTR)
+ Window 41-49 : 1 hits (5UTR)
+ Window 42-50 : 1 hits (5UTR)
+ Window 73-81 : 2 hits (5UTR, 3UTR)
+ Window 74-82 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.6890
+Annotation: DNA repair and recombination helicase protein PIF1
+Total hits in workbook: 6
+Appears in 6 windows
+
+ Window 17-25 : 1 hits (3UTR)
+ Window 40-48 : 1 hits (3UTR)
+ Window 41-49 : 1 hits (3UTR)
+ Window 60-68 : 1 hits (3UTR)
+ Window 61-69 : 1 hits (3UTR)
+ Window 72-80 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.7010
+Annotation: Calcium/calmodulin-dependent protein kinase kinase, putative
+Total hits in workbook: 6
+Appears in 6 windows
+
+ Window 14-22 : 1 hits (5UTR)
+ Window 15-23 : 1 hits (5UTR)
+ Window 16-24 : 1 hits (5UTR)
+ Window 17-25 : 1 hits (5UTR)
+ Window 57-65 : 1 hits (5UTR)
+ Window 58-66 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.4.3580
+Annotation: Transcription factor Pcc1, putative
+Total hits in workbook: 6
+Appears in 5 windows
+
+ Window 18-26 : 1 hits (5UTR)
+ Window 44-52 : 1 hits (5UTR)
+ Window 67-75 : 2 hits (5UTR)
+ Window 73-81 : 1 hits (5UTR)
+ Window 74-82 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.8.7030
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 6
+Appears in 6 windows
+
+ Window 55-63 : 1 hits (3UTR)
+ Window 56-64 : 1 hits (3UTR)
+ Window 57-65 : 1 hits (3UTR)
+ Window 58-66 : 1 hits (3UTR)
+ Window 64-72 : 1 hits (3UTR)
+ Window 65-73 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.8.7110
+Annotation: Serine/threonine-protein kinase NEK12.1, putative
+Total hits in workbook: 6
+Appears in 6 windows
+
+ Window 17-25 : 1 hits (5UTR)
+ Window 18-26 : 1 hits (5UTR)
+ Window 19-27 : 1 hits (5UTR)
+ Window 20-28 : 1 hits (5UTR)
+ Window 37-45 : 1 hits (5UTR)
+ Window 43-51 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.2170
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 7
+Appears in 7 windows
+
+ Window 16-24 : 1 hits (3UTR)
+ Window 17-25 : 1 hits (3UTR)
+ Window 18-26 : 1 hits (3UTR)
+ Window 20-28 : 1 hits (5UTR)
+ Window 55-63 : 1 hits (5UTR)
+ Window 60-68 : 1 hits (3UTR)
+ Window 72-80 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.3.2940
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 7
+Appears in 7 windows
+
+ Window 17-25 : 1 hits (5UTR)
+ Window 18-26 : 1 hits (5UTR)
+ Window 45-53 : 1 hits (3UTR)
+ Window 56-64 : 1 hits (3UTR)
+ Window 57-65 : 1 hits (3UTR)
+ Window 58-66 : 1 hits (3UTR)
+ Window 59-67 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.4.5200
+Annotation: Nucleoporin NUP62
+Total hits in workbook: 7
+Appears in 7 windows
+
+ Window 49-57 : 1 hits (3UTR)
+ Window 61-69 : 1 hits (5UTR)
+ Window 62-70 : 1 hits (5UTR)
+ Window 63-71 : 1 hits (5UTR)
+ Window 64-72 : 1 hits (5UTR)
+ Window 65-73 : 1 hits (5UTR)
+ Window 73-81 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.5.1790
+Annotation: Mitochondrial SSU ribosomal protein, putative
+Total hits in workbook: 7
+Appears in 5 windows
+
+ Window 14-22 : 2 hits (5UTR, 3UTR)
+ Window 15-23 : 1 hits (5UTR)
+ Window 23-31 : 1 hits (3UTR)
+ Window 57-65 : 2 hits (5UTR, 3UTR)
+ Window 58-66 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.6.1020
+Annotation: cysteine peptidase, Clan CA, family C1, Cathepsin L-like
+Total hits in workbook: 7
+Appears in 6 windows
+
+ Window 13-21 : 1 hits (3UTR)
+ Window 14-22 : 2 hits (3UTR)
+ Window 15-23 : 1 hits (3UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 46-54 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.6.1030
+Annotation: cysteine peptidase, Clan CA, family C1, Cathepsin L-like
+Total hits in workbook: 7
+Appears in 6 windows
+
+ Window 13-21 : 1 hits (3UTR)
+ Window 14-22 : 2 hits (3UTR)
+ Window 15-23 : 1 hits (3UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 46-54 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.6.1060
+Annotation: cysteine peptidase, Clan CA, family C1, Cathepsin L-like
+Total hits in workbook: 7
+Appears in 6 windows
+
+ Window 13-21 : 1 hits (3UTR)
+ Window 14-22 : 2 hits (3UTR)
+ Window 15-23 : 1 hits (3UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 46-54 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.6.960
+Annotation: cysteine peptidase, Clan CA, family C1, Cathepsin L-like
+Total hits in workbook: 7
+Appears in 6 windows
+
+ Window 13-21 : 1 hits (3UTR)
+ Window 14-22 : 2 hits (3UTR)
+ Window 15-23 : 1 hits (3UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 46-54 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.6.970
+Annotation: cysteine peptidase, Clan CA, family C1, Cathepsin L-like
+Total hits in workbook: 7
+Appears in 6 windows
+
+ Window 13-21 : 1 hits (3UTR)
+ Window 14-22 : 2 hits (3UTR)
+ Window 15-23 : 1 hits (3UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 46-54 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.6.980
+Annotation: cysteine peptidase, Clan CA, family C1, Cathepsin L-like
+Total hits in workbook: 7
+Appears in 6 windows
+
+ Window 13-21 : 1 hits (3UTR)
+ Window 14-22 : 2 hits (3UTR)
+ Window 15-23 : 1 hits (3UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 46-54 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.6.990
+Annotation: cysteine peptidase, Clan CA, family C1, Cathepsin L-like
+Total hits in workbook: 7
+Appears in 6 windows
+
+ Window 13-21 : 1 hits (3UTR)
+ Window 14-22 : 2 hits (3UTR)
+ Window 15-23 : 1 hits (3UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 46-54 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.7.6850
+Annotation: trans-sialidase
+Total hits in workbook: 7
+Appears in 7 windows
+
+ Window 12-20 : 1 hits (3UTR)
+ Window 17-25 : 1 hits (5UTR)
+ Window 55-63 : 1 hits (3UTR)
+ Window 56-64 : 1 hits (3UTR)
+ Window 72-80 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+ Window 74-82 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.8.1520
+Annotation: NUDIX family hydrolase, putative
+Total hits in workbook: 7
+Appears in 4 windows
+
+ Window 17-25 : 2 hits (5UTR)
+ Window 18-26 : 3 hits (5UTR)
+ Window 19-27 : 1 hits (5UTR)
+ Window 20-28 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.760
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 8
+Appears in 6 windows
+
+ Window 14-22 : 1 hits (5UTR)
+ Window 15-23 : 1 hits (5UTR)
+ Window 16-24 : 1 hits (5UTR)
+ Window 17-25 : 2 hits (5UTR)
+ Window 18-26 : 2 hits (5UTR)
+ Window 43-51 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.2.2920
+Annotation: UAA transporter family, putative
+Total hits in workbook: 8
+Appears in 8 windows
+
+ Window 17-25 : 1 hits (5UTR)
+ Window 22-30 : 1 hits (5UTR)
+ Window 46-54 : 1 hits (5UTR)
+ Window 47-55 : 1 hits (5UTR)
+ Window 48-56 : 1 hits (5UTR)
+ Window 51-59 : 1 hits (5UTR)
+ Window 55-63 : 1 hits (5UTR)
+ Window 72-80 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.2.4900
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 8
+Appears in 8 windows
+
+ Window 14-22 : 1 hits (3UTR)
+ Window 49-57 : 1 hits (3UTR)
+ Window 51-59 : 1 hits (3UTR)
+ Window 52-60 : 1 hits (3UTR)
+ Window 53-61 : 1 hits (3UTR)
+ Window 58-66 : 1 hits (3UTR)
+ Window 59-67 : 1 hits (3UTR)
+ Window 60-68 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.3.2475
+Annotation: hypothetical protein
+Total hits in workbook: 8
+Appears in 8 windows
+
+ Window 16-24 : 1 hits (5UTR)
+ Window 19-27 : 1 hits (5UTR)
+ Window 20-28 : 1 hits (5UTR)
+ Window 23-31 : 1 hits (5UTR)
+ Window 48-56 : 1 hits (3UTR)
+ Window 49-57 : 1 hits (3UTR)
+ Window 71-79 : 1 hits (5UTR)
+ Window 74-82 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.5.2560
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 8
+Appears in 8 windows
+
+ Window 14-22 : 1 hits (3UTR)
+ Window 17-25 : 1 hits (3UTR)
+ Window 18-26 : 1 hits (3UTR)
+ Window 19-27 : 1 hits (3UTR)
+ Window 20-28 : 1 hits (3UTR)
+ Window 55-63 : 1 hits (3UTR)
+ Window 56-64 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.6.3470
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 8
+Appears in 8 windows
+
+ Window 12-20 : 1 hits (3UTR)
+ Window 42-50 : 1 hits (3UTR)
+ Window 43-51 : 1 hits (3UTR)
+ Window 44-52 : 1 hits (3UTR)
+ Window 45-53 : 1 hits (3UTR)
+ Window 56-64 : 1 hits (3UTR)
+ Window 57-65 : 1 hits (3UTR)
+ Window 66-74 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.15100
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 9
+Appears in 7 windows
+
+ Window 12-20 : 2 hits (3UTR)
+ Window 44-52 : 1 hits (5UTR)
+ Window 45-53 : 1 hits (5UTR)
+ Window 68-76 : 1 hits (3UTR)
+ Window 70-78 : 1 hits (3UTR)
+ Window 71-79 : 2 hits (5UTR, 3UTR)
+ Window 72-80 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.7810
+Annotation: hypothetical protein
+Total hits in workbook: 9
+Appears in 8 windows
+
+ Window 13-21 : 1 hits (5UTR)
+ Window 14-22 : 1 hits (5UTR)
+ Window 15-23 : 1 hits (3UTR)
+ Window 43-51 : 1 hits (3UTR)
+ Window 47-55 : 1 hits (3UTR)
+ Window 51-59 : 1 hits (3UTR)
+ Window 52-60 : 1 hits (3UTR)
+ Window 53-61 : 2 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.7.3700
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 9
+Appears in 7 windows
+
+ Window 15-23 : 1 hits (5UTR)
+ Window 16-24 : 1 hits (5UTR)
+ Window 17-25 : 2 hits (5UTR)
+ Window 18-26 : 2 hits (5UTR)
+ Window 42-50 : 1 hits (5UTR)
+ Window 70-78 : 1 hits (5UTR)
+ Window 71-79 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.8.8340
+Annotation: CRAL/TRIO domain containing protein, putative
+Total hits in workbook: 9
+Appears in 9 windows
+
+ Window 12-20 : 1 hits (3UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 19-27 : 1 hits (3UTR)
+ Window 20-28 : 1 hits (3UTR)
+ Window 54-62 : 1 hits (3UTR)
+ Window 55-63 : 1 hits (3UTR)
+ Window 56-64 : 1 hits (3UTR)
+ Window 60-68 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb11.v5.0618
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 10
+Appears in 9 windows
+
+ Window 12-20 : 1 hits (3UTR)
+ Window 14-22 : 1 hits (3UTR)
+ Window 15-23 : 1 hits (3UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 17-25 : 2 hits (5UTR, 3UTR)
+ Window 21-29 : 1 hits (3UTR)
+ Window 50-58 : 1 hits (3UTR)
+ Window 51-59 : 1 hits (3UTR)
+ Window 72-80 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.3410
+Annotation: hypothetical protein
+Total hits in workbook: 10
+Appears in 7 windows
+
+ Window 18-26 : 1 hits (3UTR)
+ Window 19-27 : 1 hits (3UTR)
+ Window 20-28 : 1 hits (3UTR)
+ Window 22-30 : 1 hits (5UTR)
+ Window 23-31 : 1 hits (5UTR)
+ Window 72-80 : 3 hits (5UTR)
+ Window 73-81 : 2 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.9.1510
+Annotation: SET domain protein 25
+Total hits in workbook: 10
+Appears in 9 windows
+
+ Window 13-21 : 1 hits (3UTR)
+ Window 14-22 : 1 hits (3UTR)
+ Window 15-23 : 1 hits (3UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 17-25 : 1 hits (3UTR)
+ Window 18-26 : 2 hits (3UTR)
+ Window 36-44 : 1 hits (3UTR)
+ Window 38-46 : 1 hits (3UTR)
+ Window 72-80 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.3.2990
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 11
+Appears in 11 windows
+
+ Window 14-22 : 1 hits (3UTR)
+ Window 15-23 : 1 hits (3UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 18-26 : 1 hits (3UTR)
+ Window 22-30 : 1 hits (5UTR)
+ Window 23-31 : 1 hits (5UTR)
+ Window 49-57 : 1 hits (3UTR)
+ Window 58-66 : 1 hits (3UTR)
+ Window 72-80 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+ Window 74-82 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb05.5K5.160
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 12
+Appears in 11 windows
+
+ Window 12-20 : 1 hits (3UTR)
+ Window 14-22 : 1 hits (3UTR)
+ Window 15-23 : 1 hits (3UTR)
+ Window 19-27 : 2 hits (3UTR)
+ Window 20-28 : 1 hits (3UTR)
+ Window 21-29 : 1 hits (3UTR)
+ Window 22-30 : 1 hits (3UTR)
+ Window 43-51 : 1 hits (5UTR)
+ Window 56-64 : 1 hits (3UTR)
+ Window 71-79 : 1 hits (3UTR)
+ Window 72-80 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb11.0810
+Annotation: hypothetical protein
+Total hits in workbook: 12
+Appears in 9 windows
+
+ Window 13-21 : 2 hits (5UTR)
+ Window 14-22 : 3 hits (5UTR)
+ Window 15-23 : 1 hits (5UTR)
+ Window 16-24 : 1 hits (5UTR)
+ Window 19-27 : 1 hits (5UTR)
+ Window 21-29 : 1 hits (5UTR)
+ Window 22-30 : 1 hits (5UTR)
+ Window 38-46 : 1 hits (5UTR)
+ Window 50-58 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.1370
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 12
+Appears in 9 windows
+
+ Window 16-24 : 1 hits (5UTR)
+ Window 17-25 : 2 hits (5UTR)
+ Window 18-26 : 1 hits (5UTR)
+ Window 20-28 : 1 hits (5UTR)
+ Window 21-29 : 1 hits (5UTR)
+ Window 38-46 : 1 hits (5UTR)
+ Window 72-80 : 1 hits (5UTR)
+ Window 73-81 : 1 hits (5UTR)
+ Window 74-82 : 3 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.6170
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 12
+Appears in 10 windows
+
+ Window 14-22 : 1 hits (5UTR)
+ Window 15-23 : 1 hits (5UTR)
+ Window 16-24 : 3 hits (5UTR)
+ Window 17-25 : 1 hits (5UTR)
+ Window 18-26 : 1 hits (5UTR)
+ Window 19-27 : 1 hits (5UTR)
+ Window 44-52 : 1 hits (3UTR)
+ Window 52-60 : 1 hits (5UTR)
+ Window 71-79 : 1 hits (5UTR)
+ Window 72-80 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.4.3410
+Annotation: selenoprotein SelTryp
+Total hits in workbook: 12
+Appears in 10 windows
+
+ Window 18-26 : 2 hits (3UTR)
+ Window 21-29 : 1 hits (3UTR)
+ Window 22-30 : 1 hits (3UTR)
+ Window 43-51 : 1 hits (3UTR)
+ Window 69-77 : 1 hits (5UTR)
+ Window 70-78 : 1 hits (5UTR)
+ Window 71-79 : 1 hits (3UTR)
+ Window 72-80 : 1 hits (3UTR)
+ Window 73-81 : 2 hits (3UTR)
+ Window 74-82 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.1.4010
+Annotation: primase 2
+Total hits in workbook: 13
+Appears in 13 windows
+
+ Window 16-24 : 1 hits (5UTR)
+ Window 17-25 : 1 hits (5UTR)
+ Window 18-26 : 1 hits (5UTR)
+ Window 19-27 : 1 hits (5UTR)
+ Window 20-28 : 1 hits (5UTR)
+ Window 46-54 : 1 hits (5UTR)
+ Window 47-55 : 1 hits (5UTR)
+ Window 55-63 : 1 hits (5UTR)
+ Window 56-64 : 1 hits (5UTR)
+ Window 57-65 : 1 hits (5UTR)
+ Window 72-80 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+ Window 74-82 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.6890
+Annotation: hypothetical protein
+Total hits in workbook: 13
+Appears in 13 windows
+
+ Window 13-21 : 1 hits (5UTR)
+ Window 15-23 : 1 hits (5UTR)
+ Window 20-28 : 1 hits (5UTR)
+ Window 49-57 : 1 hits (5UTR)
+ Window 51-59 : 1 hits (5UTR)
+ Window 52-60 : 1 hits (5UTR)
+ Window 53-61 : 1 hits (5UTR)
+ Window 54-62 : 1 hits (5UTR)
+ Window 55-63 : 1 hits (5UTR)
+ Window 56-64 : 1 hits (5UTR)
+ Window 57-65 : 1 hits (5UTR)
+ Window 70-78 : 1 hits (5UTR)
+ Window 72-80 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.12140
+Annotation: hypothetical protein
+Total hits in workbook: 13
+Appears in 10 windows
+
+ Window 17-25 : 2 hits (5UTR)
+ Window 18-26 : 1 hits (5UTR)
+ Window 44-52 : 1 hits (5UTR)
+ Window 45-53 : 1 hits (5UTR)
+ Window 46-54 : 1 hits (5UTR)
+ Window 47-55 : 1 hits (5UTR)
+ Window 48-56 : 1 hits (5UTR)
+ Window 49-57 : 2 hits (5UTR)
+ Window 72-80 : 1 hits (5UTR)
+ Window 74-82 : 2 hits (5UTR, 3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.16070
+Annotation: TFIIH basal transcription factor subunit
+Total hits in workbook: 13
+Appears in 12 windows
+
+ Window 17-25 : 1 hits (3UTR)
+ Window 20-28 : 1 hits (3UTR)
+ Window 22-30 : 1 hits (3UTR)
+ Window 23-31 : 1 hits (3UTR)
+ Window 38-46 : 1 hits (3UTR)
+ Window 58-66 : 1 hits (3UTR)
+ Window 59-67 : 1 hits (3UTR)
+ Window 60-68 : 1 hits (3UTR)
+ Window 61-69 : 1 hits (3UTR)
+ Window 72-80 : 1 hits (5UTR)
+ Window 73-81 : 2 hits (5UTR, 3UTR)
+ Window 74-82 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.16360
+Annotation: WD repeat-containing protein 82, putative
+Total hits in workbook: 13
+Appears in 12 windows
+
+ Window 12-20 : 2 hits (3UTR)
+ Window 14-22 : 1 hits (3UTR)
+ Window 15-23 : 1 hits (3UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 17-25 : 1 hits (3UTR)
+ Window 18-26 : 1 hits (3UTR)
+ Window 36-44 : 1 hits (3UTR)
+ Window 37-45 : 1 hits (3UTR)
+ Window 50-58 : 1 hits (3UTR)
+ Window 51-59 : 1 hits (3UTR)
+ Window 56-64 : 1 hits (3UTR)
+ Window 57-65 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.6580
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 13
+Appears in 10 windows
+
+ Window 18-26 : 1 hits (5UTR)
+ Window 19-27 : 1 hits (5UTR)
+ Window 20-28 : 1 hits (5UTR)
+ Window 39-47 : 2 hits (3UTR)
+ Window 40-48 : 2 hits (3UTR)
+ Window 41-49 : 1 hits (3UTR)
+ Window 42-50 : 2 hits (5UTR, 3UTR)
+ Window 43-51 : 1 hits (3UTR)
+ Window 69-77 : 1 hits (5UTR)
+ Window 70-78 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.2.6200
+Annotation: adenosine transporter 2, putative
+Total hits in workbook: 13
+Appears in 11 windows
+
+ Window 12-20 : 1 hits (5UTR)
+ Window 15-23 : 1 hits (5UTR)
+ Window 16-24 : 3 hits (5UTR)
+ Window 17-25 : 1 hits (5UTR)
+ Window 18-26 : 1 hits (5UTR)
+ Window 44-52 : 1 hits (5UTR)
+ Window 46-54 : 1 hits (5UTR)
+ Window 47-55 : 1 hits (5UTR)
+ Window 55-63 : 1 hits (5UTR)
+ Window 56-64 : 1 hits (5UTR)
+ Window 57-65 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.4.1650
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 13
+Appears in 12 windows
+
+ Window 14-22 : 1 hits (5UTR)
+ Window 15-23 : 1 hits (5UTR)
+ Window 16-24 : 1 hits (5UTR)
+ Window 17-25 : 2 hits (5UTR)
+ Window 18-26 : 1 hits (5UTR)
+ Window 19-27 : 1 hits (5UTR)
+ Window 62-70 : 1 hits (5UTR)
+ Window 63-71 : 1 hits (5UTR)
+ Window 64-72 : 1 hits (5UTR)
+ Window 65-73 : 1 hits (5UTR)
+ Window 66-74 : 1 hits (5UTR)
+ Window 72-80 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.7.6870
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 13
+Appears in 11 windows
+
+ Window 12-20 : 2 hits (5UTR)
+ Window 13-21 : 1 hits (5UTR)
+ Window 17-25 : 1 hits (5UTR)
+ Window 18-26 : 1 hits (5UTR)
+ Window 19-27 : 1 hits (5UTR)
+ Window 20-28 : 1 hits (5UTR)
+ Window 44-52 : 1 hits (5UTR)
+ Window 58-66 : 1 hits (5UTR)
+ Window 70-78 : 1 hits (5UTR)
+ Window 71-79 : 1 hits (5UTR)
+ Window 73-81 : 2 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.9.14260
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 13
+Appears in 13 windows
+
+ Window 17-25 : 1 hits (3UTR)
+ Window 19-27 : 1 hits (5UTR)
+ Window 20-28 : 1 hits (5UTR)
+ Window 23-31 : 1 hits (3UTR)
+ Window 39-47 : 1 hits (3UTR)
+ Window 45-53 : 1 hits (3UTR)
+ Window 49-57 : 1 hits (3UTR)
+ Window 60-68 : 1 hits (3UTR)
+ Window 70-78 : 1 hits (3UTR)
+ Window 71-79 : 1 hits (3UTR)
+ Window 72-80 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+ Window 74-82 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.7.5780
+Annotation: thioredoxin, putative
+Total hits in workbook: 14
+Appears in 11 windows
+
+ Window 12-20 : 1 hits (3UTR)
+ Window 15-23 : 1 hits (5UTR)
+ Window 16-24 : 1 hits (5UTR)
+ Window 17-25 : 2 hits (3UTR)
+ Window 18-26 : 2 hits (3UTR)
+ Window 19-27 : 1 hits (3UTR)
+ Window 20-28 : 1 hits (3UTR)
+ Window 22-30 : 1 hits (3UTR)
+ Window 36-44 : 1 hits (3UTR)
+ Window 43-51 : 2 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.8.7850
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 14
+Appears in 12 windows
+
+ Window 47-55 : 1 hits (5UTR)
+ Window 48-56 : 1 hits (5UTR)
+ Window 49-57 : 1 hits (5UTR)
+ Window 50-58 : 1 hits (5UTR)
+ Window 51-59 : 1 hits (5UTR)
+ Window 52-60 : 2 hits (5UTR)
+ Window 53-61 : 2 hits (5UTR)
+ Window 54-62 : 1 hits (5UTR)
+ Window 55-63 : 1 hits (5UTR)
+ Window 62-70 : 1 hits (5UTR)
+ Window 63-71 : 1 hits (5UTR)
+ Window 64-72 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.6430
+Annotation: hypothetical protein
+Total hits in workbook: 15
+Appears in 9 windows
+
+ Window 15-23 : 1 hits (5UTR)
+ Window 16-24 : 1 hits (5UTR)
+ Window 17-25 : 3 hits (3UTR)
+ Window 18-26 : 2 hits (3UTR)
+ Window 37-45 : 1 hits (3UTR)
+ Window 71-79 : 1 hits (3UTR)
+ Window 72-80 : 2 hits (3UTR)
+ Window 73-81 : 3 hits (3UTR)
+ Window 74-82 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb10.v4.0247
+Annotation: s-adenosyl-L-methionine-c-24-delta-sterol-methyl transferase a, putative
+Total hits in workbook: 16
+Appears in 14 windows
+
+ Window 12-20 : 1 hits (3UTR)
+ Window 13-21 : 1 hits (3UTR)
+ Window 14-22 : 2 hits (5UTR, 3UTR)
+ Window 15-23 : 2 hits (5UTR, 3UTR)
+ Window 16-24 : 1 hits (5UTR)
+ Window 17-25 : 1 hits (5UTR)
+ Window 36-44 : 1 hits (3UTR)
+ Window 37-45 : 1 hits (3UTR)
+ Window 38-46 : 1 hits (3UTR)
+ Window 41-49 : 1 hits (3UTR)
+ Window 42-50 : 1 hits (3UTR)
+ Window 57-65 : 1 hits (3UTR)
+ Window 58-66 : 1 hits (3UTR)
+ Window 74-82 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb11.v5.0496
+Annotation: sterol 24-c-methyltransferase, putative
+Total hits in workbook: 16
+Appears in 14 windows
+
+ Window 12-20 : 1 hits (3UTR)
+ Window 13-21 : 1 hits (3UTR)
+ Window 14-22 : 2 hits (5UTR, 3UTR)
+ Window 15-23 : 2 hits (5UTR, 3UTR)
+ Window 16-24 : 1 hits (5UTR)
+ Window 17-25 : 1 hits (5UTR)
+ Window 36-44 : 1 hits (3UTR)
+ Window 37-45 : 1 hits (3UTR)
+ Window 38-46 : 1 hits (3UTR)
+ Window 41-49 : 1 hits (3UTR)
+ Window 42-50 : 1 hits (3UTR)
+ Window 57-65 : 1 hits (3UTR)
+ Window 58-66 : 1 hits (3UTR)
+ Window 74-82 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.6910
+Annotation: Sterol methyltransferase, putative
+Total hits in workbook: 16
+Appears in 14 windows
+
+ Window 12-20 : 1 hits (3UTR)
+ Window 13-21 : 1 hits (3UTR)
+ Window 14-22 : 2 hits (5UTR, 3UTR)
+ Window 15-23 : 2 hits (5UTR, 3UTR)
+ Window 16-24 : 1 hits (5UTR)
+ Window 17-25 : 1 hits (5UTR)
+ Window 36-44 : 1 hits (3UTR)
+ Window 37-45 : 1 hits (3UTR)
+ Window 38-46 : 1 hits (3UTR)
+ Window 41-49 : 1 hits (3UTR)
+ Window 42-50 : 1 hits (3UTR)
+ Window 57-65 : 1 hits (3UTR)
+ Window 58-66 : 1 hits (3UTR)
+ Window 74-82 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.6950
+Annotation: sterol 24-c-methyltransferase, putative
+Total hits in workbook: 16
+Appears in 14 windows
+
+ Window 12-20 : 1 hits (3UTR)
+ Window 13-21 : 1 hits (3UTR)
+ Window 14-22 : 2 hits (5UTR, 3UTR)
+ Window 15-23 : 2 hits (5UTR, 3UTR)
+ Window 16-24 : 1 hits (5UTR)
+ Window 17-25 : 1 hits (5UTR)
+ Window 36-44 : 1 hits (3UTR)
+ Window 37-45 : 1 hits (3UTR)
+ Window 38-46 : 1 hits (3UTR)
+ Window 41-49 : 1 hits (3UTR)
+ Window 42-50 : 1 hits (3UTR)
+ Window 57-65 : 1 hits (3UTR)
+ Window 58-66 : 1 hits (3UTR)
+ Window 74-82 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.11280
+Annotation: hypothetical protein
+Total hits in workbook: 17
+Appears in 11 windows
+
+ Window 13-21 : 1 hits (5UTR)
+ Window 14-22 : 1 hits (5UTR)
+ Window 15-23 : 1 hits (5UTR)
+ Window 16-24 : 3 hits (5UTR)
+ Window 17-25 : 4 hits (5UTR)
+ Window 18-26 : 2 hits (5UTR)
+ Window 19-27 : 1 hits (5UTR)
+ Window 20-28 : 1 hits (5UTR)
+ Window 21-29 : 1 hits (5UTR)
+ Window 22-30 : 1 hits (5UTR)
+ Window 44-52 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.3.730
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 17
+Appears in 16 windows
+
+ Window 17-25 : 1 hits (3UTR)
+ Window 18-26 : 1 hits (3UTR)
+ Window 19-27 : 1 hits (3UTR)
+ Window 22-30 : 1 hits (5UTR)
+ Window 43-51 : 2 hits (3UTR)
+ Window 47-55 : 1 hits (3UTR)
+ Window 49-57 : 1 hits (3UTR)
+ Window 50-58 : 1 hits (3UTR)
+ Window 51-59 : 1 hits (3UTR)
+ Window 53-61 : 1 hits (3UTR)
+ Window 54-62 : 1 hits (3UTR)
+ Window 55-63 : 1 hits (3UTR)
+ Window 56-64 : 1 hits (3UTR)
+ Window 61-69 : 1 hits (3UTR)
+ Window 62-70 : 1 hits (3UTR)
+ Window 63-71 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.8.1530
+Annotation: Golgi pH regulator, putative
+Total hits in workbook: 17
+Appears in 16 windows
+
+ Window 15-23 : 1 hits (3UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 19-27 : 1 hits (3UTR)
+ Window 20-28 : 1 hits (3UTR)
+ Window 21-29 : 1 hits (3UTR)
+ Window 22-30 : 1 hits (3UTR)
+ Window 38-46 : 1 hits (3UTR)
+ Window 42-50 : 1 hits (3UTR)
+ Window 52-60 : 1 hits (3UTR)
+ Window 53-61 : 1 hits (3UTR)
+ Window 62-70 : 1 hits (3UTR)
+ Window 63-71 : 1 hits (3UTR)
+ Window 64-72 : 1 hits (3UTR)
+ Window 72-80 : 1 hits (3UTR)
+ Window 73-81 : 2 hits (3UTR)
+ Window 74-82 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.620
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 18
+Appears in 17 windows
+
+ Window 12-20 : 1 hits (3UTR)
+ Window 14-22 : 1 hits (3UTR)
+ Window 15-23 : 1 hits (3UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 19-27 : 2 hits (3UTR)
+ Window 20-28 : 1 hits (3UTR)
+ Window 36-44 : 1 hits (3UTR)
+ Window 37-45 : 1 hits (3UTR)
+ Window 38-46 : 1 hits (3UTR)
+ Window 47-55 : 1 hits (3UTR)
+ Window 49-57 : 1 hits (3UTR)
+ Window 54-62 : 1 hits (3UTR)
+ Window 55-63 : 1 hits (3UTR)
+ Window 56-64 : 1 hits (3UTR)
+ Window 64-72 : 1 hits (3UTR)
+ Window 65-73 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.6920
+Annotation: EF-hand domain pair, putative
+Total hits in workbook: 18
+Appears in 15 windows
+
+ Window 12-20 : 1 hits (3UTR)
+ Window 15-23 : 2 hits (5UTR, 3UTR)
+ Window 16-24 : 2 hits (3UTR)
+ Window 22-30 : 1 hits (3UTR)
+ Window 37-45 : 1 hits (3UTR)
+ Window 43-51 : 1 hits (3UTR)
+ Window 57-65 : 1 hits (3UTR)
+ Window 62-70 : 1 hits (3UTR)
+ Window 65-73 : 1 hits (3UTR)
+ Window 66-74 : 1 hits (3UTR)
+ Window 67-75 : 2 hits (3UTR)
+ Window 68-76 : 1 hits (3UTR)
+ Window 69-77 : 1 hits (3UTR)
+ Window 71-79 : 1 hits (3UTR)
+ Window 72-80 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.490
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 18
+Appears in 16 windows
+
+ Window 12-20 : 1 hits (3UTR)
+ Window 17-25 : 1 hits (5UTR)
+ Window 18-26 : 1 hits (5UTR)
+ Window 23-31 : 1 hits (3UTR)
+ Window 42-50 : 1 hits (5UTR)
+ Window 43-51 : 1 hits (3UTR)
+ Window 44-52 : 1 hits (5UTR)
+ Window 49-57 : 1 hits (5UTR)
+ Window 50-58 : 1 hits (5UTR)
+ Window 56-64 : 1 hits (5UTR)
+ Window 62-70 : 1 hits (5UTR)
+ Window 63-71 : 1 hits (5UTR)
+ Window 65-73 : 1 hits (5UTR)
+ Window 70-78 : 1 hits (3UTR)
+ Window 72-80 : 2 hits (5UTR)
+ Window 73-81 : 2 hits (5UTR, 3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.7.1590
+Annotation: cyclin CycB3, mitotic cyclin
+Total hits in workbook: 18
+Appears in 17 windows
+
+ Window 13-21 : 1 hits (5UTR)
+ Window 14-22 : 1 hits (5UTR)
+ Window 15-23 : 1 hits (5UTR)
+ Window 16-24 : 1 hits (5UTR)
+ Window 38-46 : 1 hits (3UTR)
+ Window 39-47 : 1 hits (3UTR)
+ Window 40-48 : 1 hits (3UTR)
+ Window 45-53 : 1 hits (5UTR)
+ Window 49-57 : 2 hits (5UTR, 3UTR)
+ Window 51-59 : 1 hits (3UTR)
+ Window 52-60 : 1 hits (3UTR)
+ Window 53-61 : 1 hits (3UTR)
+ Window 54-62 : 1 hits (3UTR)
+ Window 55-63 : 1 hits (3UTR)
+ Window 56-64 : 1 hits (3UTR)
+ Window 62-70 : 1 hits (3UTR)
+ Window 72-80 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.6420
+Annotation: hypothetical protein
+Total hits in workbook: 19
+Appears in 11 windows
+
+ Window 12-20 : 1 hits (5UTR)
+ Window 14-22 : 1 hits (5UTR)
+ Window 15-23 : 1 hits (5UTR)
+ Window 16-24 : 2 hits (5UTR)
+ Window 17-25 : 4 hits (5UTR)
+ Window 18-26 : 3 hits (5UTR)
+ Window 38-46 : 1 hits (5UTR)
+ Window 49-57 : 1 hits (5UTR)
+ Window 72-80 : 3 hits (5UTR)
+ Window 73-81 : 1 hits (5UTR)
+ Window 74-82 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.5150
+Annotation: zinc finger protein family member, putative
+Total hits in workbook: 20
+Appears in 17 windows
+
+ Window 12-20 : 1 hits (5UTR)
+ Window 14-22 : 1 hits (5UTR)
+ Window 16-24 : 1 hits (5UTR)
+ Window 17-25 : 1 hits (5UTR)
+ Window 18-26 : 1 hits (5UTR)
+ Window 20-28 : 1 hits (5UTR)
+ Window 21-29 : 1 hits (5UTR)
+ Window 22-30 : 1 hits (5UTR)
+ Window 42-50 : 1 hits (5UTR)
+ Window 43-51 : 1 hits (5UTR)
+ Window 52-60 : 1 hits (5UTR)
+ Window 53-61 : 2 hits (5UTR, 3UTR)
+ Window 54-62 : 1 hits (5UTR)
+ Window 56-64 : 2 hits (5UTR)
+ Window 57-65 : 2 hits (5UTR)
+ Window 58-66 : 1 hits (5UTR)
+ Window 64-72 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.5340
+Annotation: Cell division protein kinase, putative
+Total hits in workbook: 20
+Appears in 17 windows
+
+ Window 12-20 : 2 hits (5UTR, 3UTR)
+ Window 15-23 : 1 hits (5UTR)
+ Window 17-25 : 2 hits (5UTR, 3UTR)
+ Window 18-26 : 1 hits (5UTR)
+ Window 41-49 : 1 hits (3UTR)
+ Window 42-50 : 2 hits (3UTR)
+ Window 43-51 : 1 hits (3UTR)
+ Window 46-54 : 1 hits (3UTR)
+ Window 47-55 : 1 hits (3UTR)
+ Window 48-56 : 1 hits (3UTR)
+ Window 49-57 : 1 hits (3UTR)
+ Window 50-58 : 1 hits (3UTR)
+ Window 51-59 : 1 hits (3UTR)
+ Window 55-63 : 1 hits (3UTR)
+ Window 71-79 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (5UTR)
+ Window 74-82 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.2.4750
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 20
+Appears in 16 windows
+
+ Window 12-20 : 1 hits (5UTR)
+ Window 13-21 : 2 hits (3UTR, 5UTR)
+ Window 14-22 : 2 hits (5UTR, 3UTR)
+ Window 15-23 : 1 hits (5UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 17-25 : 1 hits (3UTR)
+ Window 38-46 : 1 hits (3UTR)
+ Window 45-53 : 1 hits (3UTR)
+ Window 49-57 : 1 hits (3UTR)
+ Window 51-59 : 1 hits (3UTR)
+ Window 52-60 : 2 hits (5UTR, 3UTR)
+ Window 53-61 : 2 hits (5UTR, 3UTR)
+ Window 57-65 : 1 hits (3UTR)
+ Window 58-66 : 1 hits (3UTR)
+ Window 59-67 : 1 hits (3UTR)
+ Window 60-68 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.2850
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 21
+Appears in 13 windows
+
+ Window 15-23 : 1 hits (3UTR)
+ Window 17-25 : 2 hits (5UTR, 3UTR)
+ Window 18-26 : 1 hits (5UTR)
+ Window 22-30 : 1 hits (3UTR)
+ Window 23-31 : 1 hits (3UTR)
+ Window 36-44 : 1 hits (3UTR)
+ Window 37-45 : 1 hits (3UTR)
+ Window 42-50 : 1 hits (3UTR)
+ Window 51-59 : 3 hits (3UTR)
+ Window 52-60 : 4 hits (3UTR)
+ Window 53-61 : 3 hits (3UTR)
+ Window 61-69 : 1 hits (5UTR)
+ Window 73-81 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.3.2770
+Annotation: Mitochondrial processome subunit 3
+Total hits in workbook: 21
+Appears in 18 windows
+
+ Window 12-20 : 1 hits (5UTR)
+ Window 14-22 : 1 hits (5UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 17-25 : 2 hits (3UTR)
+ Window 20-28 : 2 hits (3UTR)
+ Window 36-44 : 1 hits (3UTR)
+ Window 41-49 : 1 hits (3UTR)
+ Window 42-50 : 1 hits (3UTR)
+ Window 47-55 : 1 hits (3UTR)
+ Window 52-60 : 1 hits (3UTR)
+ Window 53-61 : 1 hits (3UTR)
+ Window 54-62 : 1 hits (3UTR)
+ Window 55-63 : 1 hits (3UTR)
+ Window 56-64 : 1 hits (3UTR)
+ Window 57-65 : 1 hits (3UTR)
+ Window 72-80 : 1 hits (3UTR)
+ Window 73-81 : 2 hits (5UTR, 3UTR)
+ Window 74-82 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.14595
+Annotation: hypothetical protein
+Total hits in workbook: 23
+Appears in 19 windows
+
+ Window 12-20 : 2 hits (3UTR)
+ Window 14-22 : 2 hits (3UTR)
+ Window 15-23 : 1 hits (3UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 17-25 : 1 hits (3UTR)
+ Window 18-26 : 2 hits (3UTR)
+ Window 19-27 : 1 hits (3UTR)
+ Window 20-28 : 2 hits (3UTR)
+ Window 21-29 : 1 hits (3UTR)
+ Window 22-30 : 1 hits (3UTR)
+ Window 23-31 : 1 hits (3UTR)
+ Window 57-65 : 1 hits (3UTR)
+ Window 58-66 : 1 hits (3UTR)
+ Window 59-67 : 1 hits (3UTR)
+ Window 60-68 : 1 hits (3UTR)
+ Window 64-72 : 1 hits (3UTR)
+ Window 71-79 : 1 hits (3UTR)
+ Window 72-80 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.7.6310
+Annotation: polo-like protein kinase
+Total hits in workbook: 23
+Appears in 13 windows
+
+ Window 12-20 : 3 hits (5UTR, 3UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 17-25 : 5 hits (5UTR, 3UTR)
+ Window 18-26 : 2 hits (5UTR, 3UTR)
+ Window 19-27 : 3 hits (5UTR, 3UTR)
+ Window 22-30 : 1 hits (5UTR)
+ Window 42-50 : 1 hits (3UTR)
+ Window 43-51 : 1 hits (3UTR)
+ Window 61-69 : 2 hits (3UTR)
+ Window 68-76 : 1 hits (3UTR)
+ Window 69-77 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+ Window 74-82 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.7.6300
+Annotation: WD domain, G-beta repeat, putative
+Total hits in workbook: 24
+Appears in 21 windows
+
+ Window 12-20 : 2 hits (3UTR)
+ Window 15-23 : 1 hits (3UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 17-25 : 2 hits (5UTR, 3UTR)
+ Window 18-26 : 1 hits (5UTR)
+ Window 37-45 : 1 hits (3UTR)
+ Window 43-51 : 1 hits (5UTR)
+ Window 45-53 : 1 hits (3UTR)
+ Window 51-59 : 1 hits (3UTR)
+ Window 53-61 : 1 hits (3UTR)
+ Window 54-62 : 1 hits (3UTR)
+ Window 55-63 : 1 hits (3UTR)
+ Window 56-64 : 1 hits (3UTR)
+ Window 57-65 : 1 hits (3UTR)
+ Window 61-69 : 1 hits (3UTR)
+ Window 68-76 : 1 hits (3UTR)
+ Window 69-77 : 1 hits (3UTR)
+ Window 70-78 : 1 hits (3UTR)
+ Window 71-79 : 1 hits (5UTR)
+ Window 73-81 : 2 hits (3UTR)
+ Window 74-82 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.8.2780
+Annotation: RNA-binding protein RBP10, putative
+Total hits in workbook: 24
+Appears in 17 windows
+
+ Window 12-20 : 1 hits (3UTR)
+ Window 14-22 : 1 hits (3UTR)
+ Window 15-23 : 1 hits (3UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 17-25 : 4 hits (5UTR, 3UTR)
+ Window 18-26 : 3 hits (5UTR, 3UTR)
+ Window 19-27 : 1 hits (3UTR)
+ Window 20-28 : 1 hits (3UTR)
+ Window 21-29 : 1 hits (3UTR)
+ Window 40-48 : 1 hits (3UTR)
+ Window 41-49 : 1 hits (3UTR)
+ Window 42-50 : 1 hits (3UTR)
+ Window 43-51 : 1 hits (3UTR)
+ Window 52-60 : 1 hits (3UTR)
+ Window 70-78 : 1 hits (5UTR)
+ Window 72-80 : 2 hits (3UTR)
+ Window 73-81 : 2 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.16780
+Annotation: hypothetical protein
+Total hits in workbook: 25
+Appears in 15 windows
+
+ Window 12-20 : 3 hits (3UTR)
+ Window 36-44 : 2 hits (3UTR)
+ Window 37-45 : 1 hits (3UTR)
+ Window 42-50 : 3 hits (3UTR)
+ Window 43-51 : 1 hits (3UTR)
+ Window 47-55 : 1 hits (3UTR)
+ Window 48-56 : 1 hits (3UTR)
+ Window 51-59 : 1 hits (3UTR)
+ Window 53-61 : 3 hits (3UTR)
+ Window 54-62 : 2 hits (3UTR)
+ Window 55-63 : 1 hits (3UTR)
+ Window 56-64 : 2 hits (3UTR)
+ Window 71-79 : 1 hits (3UTR)
+ Window 72-80 : 1 hits (3UTR)
+ Window 73-81 : 2 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.1670
+Annotation: hypothetical protein
+Total hits in workbook: 27
+Appears in 21 windows
+
+ Window 12-20 : 2 hits (5UTR)
+ Window 13-21 : 1 hits (5UTR)
+ Window 14-22 : 1 hits (5UTR)
+ Window 15-23 : 1 hits (5UTR)
+ Window 16-24 : 1 hits (5UTR)
+ Window 17-25 : 2 hits (5UTR)
+ Window 18-26 : 1 hits (5UTR)
+ Window 43-51 : 1 hits (5UTR)
+ Window 45-53 : 1 hits (5UTR)
+ Window 46-54 : 1 hits (5UTR)
+ Window 47-55 : 1 hits (5UTR)
+ Window 49-57 : 1 hits (5UTR)
+ Window 50-58 : 1 hits (5UTR)
+ Window 54-62 : 1 hits (5UTR)
+ Window 55-63 : 1 hits (5UTR)
+ Window 56-64 : 2 hits (5UTR)
+ Window 57-65 : 1 hits (5UTR)
+ Window 70-78 : 2 hits (5UTR)
+ Window 71-79 : 2 hits (5UTR)
+ Window 72-80 : 1 hits (5UTR)
+ Window 73-81 : 2 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.120
+Annotation: hypothetical protein
+Total hits in workbook: 28
+Appears in 21 windows
+
+ Window 12-20 : 2 hits (5UTR)
+ Window 14-22 : 3 hits (5UTR)
+ Window 15-23 : 1 hits (5UTR)
+ Window 16-24 : 2 hits (5UTR)
+ Window 17-25 : 1 hits (5UTR)
+ Window 18-26 : 1 hits (5UTR)
+ Window 19-27 : 1 hits (5UTR)
+ Window 20-28 : 1 hits (5UTR)
+ Window 21-29 : 2 hits (5UTR)
+ Window 22-30 : 1 hits (5UTR)
+ Window 36-44 : 1 hits (5UTR)
+ Window 43-51 : 2 hits (5UTR)
+ Window 45-53 : 1 hits (5UTR)
+ Window 56-64 : 2 hits (5UTR)
+ Window 57-65 : 1 hits (5UTR)
+ Window 58-66 : 1 hits (5UTR)
+ Window 59-67 : 1 hits (5UTR)
+ Window 60-68 : 1 hits (5UTR)
+ Window 62-70 : 1 hits (5UTR)
+ Window 67-75 : 1 hits (5UTR)
+ Window 71-79 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.3400
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 28
+Appears in 13 windows
+
+ Window 15-23 : 1 hits (3UTR)
+ Window 16-24 : 2 hits (5UTR, 3UTR)
+ Window 17-25 : 4 hits (5UTR)
+ Window 18-26 : 7 hits (5UTR, 3UTR)
+ Window 19-27 : 3 hits (5UTR, 3UTR)
+ Window 44-52 : 2 hits (5UTR)
+ Window 45-53 : 1 hits (5UTR)
+ Window 46-54 : 1 hits (5UTR)
+ Window 47-55 : 1 hits (3UTR)
+ Window 49-57 : 1 hits (3UTR)
+ Window 55-63 : 2 hits (3UTR)
+ Window 56-64 : 2 hits (3UTR)
+ Window 73-81 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.9.7520
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 29
+Appears in 17 windows
+
+ Window 14-22 : 2 hits (5UTR, 3UTR)
+ Window 15-23 : 2 hits (5UTR, 3UTR)
+ Window 16-24 : 5 hits (5UTR, 3UTR)
+ Window 17-25 : 1 hits (3UTR)
+ Window 18-26 : 1 hits (3UTR)
+ Window 19-27 : 3 hits (3UTR)
+ Window 20-28 : 3 hits (3UTR)
+ Window 21-29 : 1 hits (3UTR)
+ Window 22-30 : 1 hits (3UTR)
+ Window 23-31 : 1 hits (3UTR)
+ Window 36-44 : 2 hits (3UTR)
+ Window 37-45 : 2 hits (3UTR)
+ Window 43-51 : 1 hits (3UTR)
+ Window 55-63 : 1 hits (3UTR)
+ Window 56-64 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (5UTR)
+ Window 74-82 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.9.14120
+Annotation: NLI interacting factor-like phosphatase, putative
+Total hits in workbook: 30
+Appears in 15 windows
+
+ Window 15-23 : 1 hits (3UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 17-25 : 6 hits (5UTR, 3UTR)
+ Window 18-26 : 6 hits (5UTR, 3UTR)
+ Window 19-27 : 2 hits (3UTR)
+ Window 20-28 : 2 hits (3UTR)
+ Window 21-29 : 1 hits (3UTR)
+ Window 41-49 : 1 hits (3UTR)
+ Window 43-51 : 2 hits (3UTR)
+ Window 49-57 : 1 hits (5UTR)
+ Window 50-58 : 1 hits (5UTR)
+ Window 51-59 : 1 hits (5UTR)
+ Window 52-60 : 1 hits (3UTR)
+ Window 53-61 : 3 hits (3UTR)
+ Window 72-80 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.7.3690
+Annotation: hypothetical protein
+Total hits in workbook: 31
+Appears in 22 windows
+
+ Window 12-20 : 2 hits (5UTR, 3UTR)
+ Window 13-21 : 1 hits (5UTR)
+ Window 14-22 : 1 hits (5UTR)
+ Window 15-23 : 1 hits (3UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 17-25 : 2 hits (5UTR)
+ Window 18-26 : 4 hits (5UTR)
+ Window 19-27 : 3 hits (5UTR)
+ Window 20-28 : 2 hits (5UTR)
+ Window 21-29 : 1 hits (5UTR)
+ Window 22-30 : 1 hits (5UTR)
+ Window 38-46 : 1 hits (5UTR)
+ Window 47-55 : 1 hits (3UTR)
+ Window 49-57 : 2 hits (5UTR)
+ Window 50-58 : 1 hits (5UTR)
+ Window 51-59 : 1 hits (5UTR)
+ Window 60-68 : 1 hits (5UTR)
+ Window 70-78 : 1 hits (3UTR)
+ Window 71-79 : 1 hits (3UTR)
+ Window 72-80 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+ Window 74-82 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.7.6040
+Annotation: receptor-type adenylate cyclase GRESAG 4, putative
+Total hits in workbook: 31
+Appears in 22 windows
+
+ Window 12-20 : 1 hits (3UTR)
+ Window 13-21 : 1 hits (3UTR)
+ Window 14-22 : 2 hits (3UTR)
+ Window 15-23 : 1 hits (3UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 22-30 : 1 hits (3UTR)
+ Window 23-31 : 1 hits (3UTR)
+ Window 36-44 : 3 hits (3UTR)
+ Window 37-45 : 2 hits (3UTR)
+ Window 38-46 : 1 hits (3UTR)
+ Window 43-51 : 1 hits (3UTR)
+ Window 56-64 : 1 hits (3UTR)
+ Window 57-65 : 1 hits (3UTR)
+ Window 58-66 : 2 hits (3UTR)
+ Window 59-67 : 1 hits (3UTR)
+ Window 60-68 : 2 hits (3UTR)
+ Window 62-70 : 3 hits (3UTR)
+ Window 63-71 : 1 hits (3UTR)
+ Window 67-75 : 1 hits (3UTR)
+ Window 71-79 : 1 hits (3UTR)
+ Window 72-80 : 2 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.7.6700
+Annotation: hypothetical protein
+Total hits in workbook: 31
+Appears in 18 windows
+
+ Window 12-20 : 1 hits (3UTR)
+ Window 15-23 : 1 hits (5UTR)
+ Window 16-24 : 4 hits (5UTR, 3UTR)
+ Window 17-25 : 5 hits (5UTR, 3UTR)
+ Window 18-26 : 3 hits (5UTR)
+ Window 19-27 : 2 hits (3UTR)
+ Window 20-28 : 3 hits (3UTR)
+ Window 21-29 : 1 hits (3UTR)
+ Window 22-30 : 1 hits (3UTR)
+ Window 36-44 : 1 hits (3UTR)
+ Window 37-45 : 1 hits (3UTR)
+ Window 43-51 : 1 hits (3UTR)
+ Window 46-54 : 1 hits (3UTR)
+ Window 47-55 : 1 hits (3UTR)
+ Window 55-63 : 1 hits (3UTR)
+ Window 56-64 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+ Window 74-82 : 2 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.9.15850
+Annotation: hypothetical protein
+Total hits in workbook: 33
+Appears in 19 windows
+
+ Window 12-20 : 5 hits (3UTR)
+ Window 15-23 : 2 hits (3UTR)
+ Window 16-24 : 3 hits (3UTR)
+ Window 17-25 : 4 hits (3UTR)
+ Window 18-26 : 1 hits (3UTR)
+ Window 19-27 : 1 hits (3UTR)
+ Window 20-28 : 1 hits (3UTR)
+ Window 37-45 : 1 hits (5UTR)
+ Window 42-50 : 1 hits (3UTR)
+ Window 50-58 : 1 hits (3UTR)
+ Window 52-60 : 1 hits (3UTR)
+ Window 53-61 : 1 hits (3UTR)
+ Window 55-63 : 2 hits (3UTR)
+ Window 56-64 : 2 hits (3UTR)
+ Window 61-69 : 1 hits (3UTR)
+ Window 63-71 : 1 hits (3UTR)
+ Window 64-72 : 1 hits (3UTR)
+ Window 70-78 : 2 hits (3UTR)
+ Window 73-81 : 2 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb09.v4.0014
+Annotation: hypothetical protein
+Total hits in workbook: 36
+Appears in 21 windows
+
+ Window 12-20 : 5 hits (3UTR)
+ Window 15-23 : 2 hits (3UTR)
+ Window 16-24 : 3 hits (3UTR)
+ Window 17-25 : 4 hits (3UTR)
+ Window 18-26 : 1 hits (3UTR)
+ Window 19-27 : 1 hits (3UTR)
+ Window 20-28 : 1 hits (3UTR)
+ Window 36-44 : 1 hits (3UTR)
+ Window 37-45 : 2 hits (5UTR, 3UTR)
+ Window 38-46 : 1 hits (3UTR)
+ Window 42-50 : 1 hits (3UTR)
+ Window 50-58 : 1 hits (3UTR)
+ Window 52-60 : 1 hits (3UTR)
+ Window 53-61 : 1 hits (3UTR)
+ Window 55-63 : 2 hits (3UTR)
+ Window 56-64 : 2 hits (3UTR)
+ Window 61-69 : 1 hits (3UTR)
+ Window 63-71 : 1 hits (3UTR)
+ Window 64-72 : 1 hits (3UTR)
+ Window 70-78 : 2 hits (3UTR)
+ Window 73-81 : 2 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.14220
+Annotation: Regulator of ESAG9-1
+Total hits in workbook: 37
+Appears in 23 windows
+
+ Window 14-22 : 3 hits (5UTR, 3UTR)
+ Window 15-23 : 3 hits (5UTR, 3UTR)
+ Window 16-24 : 3 hits (5UTR, 3UTR)
+ Window 17-25 : 3 hits (5UTR, 3UTR)
+ Window 18-26 : 3 hits (5UTR, 3UTR)
+ Window 19-27 : 2 hits (5UTR, 3UTR)
+ Window 20-28 : 1 hits (3UTR)
+ Window 23-31 : 1 hits (3UTR)
+ Window 36-44 : 2 hits (3UTR)
+ Window 37-45 : 2 hits (5UTR, 3UTR)
+ Window 38-46 : 2 hits (5UTR, 3UTR)
+ Window 39-47 : 1 hits (3UTR)
+ Window 43-51 : 1 hits (3UTR)
+ Window 46-54 : 1 hits (3UTR)
+ Window 47-55 : 1 hits (3UTR)
+ Window 54-62 : 1 hits (3UTR)
+ Window 55-63 : 1 hits (3UTR)
+ Window 56-64 : 1 hits (3UTR)
+ Window 57-65 : 1 hits (3UTR)
+ Window 58-66 : 1 hits (3UTR)
+ Window 62-70 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+ Window 74-82 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.6.3880
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 37
+Appears in 27 windows
+
+ Window 17-25 : 2 hits (5UTR, 3UTR)
+ Window 18-26 : 2 hits (5UTR, 3UTR)
+ Window 19-27 : 2 hits (3UTR)
+ Window 20-28 : 2 hits (3UTR)
+ Window 21-29 : 1 hits (3UTR)
+ Window 22-30 : 1 hits (3UTR)
+ Window 36-44 : 1 hits (3UTR)
+ Window 40-48 : 1 hits (3UTR)
+ Window 41-49 : 2 hits (3UTR)
+ Window 42-50 : 2 hits (3UTR)
+ Window 43-51 : 1 hits (3UTR)
+ Window 44-52 : 1 hits (3UTR)
+ Window 48-56 : 2 hits (3UTR)
+ Window 49-57 : 1 hits (3UTR)
+ Window 50-58 : 1 hits (3UTR)
+ Window 51-59 : 2 hits (3UTR)
+ Window 52-60 : 1 hits (3UTR)
+ Window 53-61 : 1 hits (3UTR)
+ Window 57-65 : 1 hits (3UTR)
+ Window 62-70 : 1 hits (3UTR)
+ Window 63-71 : 1 hits (3UTR)
+ Window 65-73 : 2 hits (3UTR)
+ Window 66-74 : 2 hits (3UTR)
+ Window 67-75 : 1 hits (3UTR)
+ Window 72-80 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+ Window 74-82 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.7.6220
+Annotation: calcium/calmodulin-dependent protein kinase, putative
+Total hits in workbook: 37
+Appears in 23 windows
+
+ Window 14-22 : 1 hits (5UTR)
+ Window 15-23 : 3 hits (5UTR)
+ Window 16-24 : 3 hits (5UTR)
+ Window 17-25 : 3 hits (5UTR)
+ Window 18-26 : 3 hits (5UTR)
+ Window 19-27 : 1 hits (5UTR)
+ Window 20-28 : 1 hits (5UTR)
+ Window 21-29 : 1 hits (5UTR)
+ Window 22-30 : 1 hits (5UTR)
+ Window 23-31 : 1 hits (5UTR)
+ Window 38-46 : 1 hits (5UTR)
+ Window 47-55 : 1 hits (5UTR)
+ Window 51-59 : 1 hits (5UTR)
+ Window 52-60 : 3 hits (5UTR)
+ Window 53-61 : 3 hits (5UTR)
+ Window 54-62 : 1 hits (5UTR)
+ Window 55-63 : 1 hits (5UTR)
+ Window 56-64 : 2 hits (5UTR)
+ Window 57-65 : 1 hits (5UTR)
+ Window 61-69 : 1 hits (5UTR)
+ Window 72-80 : 2 hits (5UTR)
+ Window 73-81 : 1 hits (5UTR)
+ Window 74-82 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.9.10280
+Annotation: Zinc finger CCCH domain-containing protein 48
+Total hits in workbook: 37
+Appears in 18 windows
+
+ Window 12-20 : 1 hits (3UTR)
+ Window 13-21 : 2 hits (3UTR)
+ Window 15-23 : 3 hits (3UTR)
+ Window 16-24 : 4 hits (5UTR, 3UTR)
+ Window 17-25 : 3 hits (5UTR, 3UTR)
+ Window 18-26 : 4 hits (5UTR, 3UTR)
+ Window 19-27 : 2 hits (3UTR)
+ Window 20-28 : 1 hits (3UTR)
+ Window 22-30 : 3 hits (3UTR)
+ Window 23-31 : 2 hits (3UTR)
+ Window 36-44 : 2 hits (5UTR, 3UTR)
+ Window 37-45 : 1 hits (3UTR)
+ Window 41-49 : 1 hits (3UTR)
+ Window 43-51 : 1 hits (3UTR)
+ Window 61-69 : 2 hits (3UTR)
+ Window 62-70 : 1 hits (3UTR)
+ Window 71-79 : 3 hits (3UTR)
+ Window 72-80 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.16720
+Annotation: mitotic cyclin 6
+Total hits in workbook: 38
+Appears in 22 windows
+
+ Window 12-20 : 1 hits (3UTR)
+ Window 13-21 : 1 hits (3UTR)
+ Window 15-23 : 1 hits (5UTR)
+ Window 16-24 : 1 hits (5UTR)
+ Window 17-25 : 3 hits (3UTR)
+ Window 18-26 : 3 hits (3UTR)
+ Window 19-27 : 1 hits (3UTR)
+ Window 20-28 : 1 hits (3UTR)
+ Window 21-29 : 1 hits (3UTR)
+ Window 22-30 : 3 hits (3UTR)
+ Window 23-31 : 1 hits (3UTR)
+ Window 42-50 : 1 hits (3UTR)
+ Window 43-51 : 3 hits (3UTR)
+ Window 44-52 : 2 hits (3UTR)
+ Window 45-53 : 1 hits (3UTR)
+ Window 47-55 : 1 hits (3UTR)
+ Window 53-61 : 4 hits (3UTR)
+ Window 54-62 : 3 hits (3UTR)
+ Window 55-63 : 1 hits (3UTR)
+ Window 56-64 : 1 hits (3UTR)
+ Window 73-81 : 2 hits (3UTR)
+ Window 74-82 : 2 hits (5UTR, 3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.7.6690
+Annotation: Trypanosoma specific protein, unknown function
+Total hits in workbook: 38
+Appears in 23 windows
+
+ Window 14-22 : 2 hits (5UTR, 3UTR)
+ Window 15-23 : 3 hits (5UTR, 3UTR)
+ Window 16-24 : 2 hits (5UTR, 3UTR)
+ Window 17-25 : 3 hits (5UTR)
+ Window 18-26 : 2 hits (5UTR)
+ Window 19-27 : 3 hits (3UTR)
+ Window 20-28 : 2 hits (3UTR)
+ Window 40-48 : 1 hits (3UTR)
+ Window 41-49 : 1 hits (3UTR)
+ Window 42-50 : 1 hits (3UTR)
+ Window 49-57 : 1 hits (5UTR)
+ Window 50-58 : 2 hits (5UTR, 3UTR)
+ Window 51-59 : 2 hits (5UTR, 3UTR)
+ Window 52-60 : 1 hits (3UTR)
+ Window 56-64 : 2 hits (5UTR, 3UTR)
+ Window 57-65 : 1 hits (3UTR)
+ Window 58-66 : 1 hits (3UTR)
+ Window 59-67 : 1 hits (3UTR)
+ Window 60-68 : 2 hits (3UTR)
+ Window 69-77 : 1 hits (3UTR)
+ Window 70-78 : 1 hits (3UTR)
+ Window 72-80 : 1 hits (3UTR)
+ Window 73-81 : 2 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb11.v5.0576
+Annotation: receptor-type adenylate cyclase GRESAG 4, putative
+Total hits in workbook: 39
+Appears in 24 windows
+
+ Window 12-20 : 4 hits (3UTR)
+ Window 14-22 : 1 hits (3UTR)
+ Window 15-23 : 1 hits (3UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 17-25 : 2 hits (3UTR)
+ Window 21-29 : 1 hits (3UTR)
+ Window 42-50 : 2 hits (3UTR)
+ Window 43-51 : 1 hits (3UTR)
+ Window 47-55 : 1 hits (3UTR)
+ Window 48-56 : 1 hits (3UTR)
+ Window 53-61 : 1 hits (3UTR)
+ Window 54-62 : 2 hits (3UTR)
+ Window 55-63 : 2 hits (3UTR)
+ Window 56-64 : 4 hits (3UTR)
+ Window 57-65 : 2 hits (3UTR)
+ Window 58-66 : 2 hits (3UTR)
+ Window 59-67 : 1 hits (3UTR)
+ Window 60-68 : 2 hits (3UTR)
+ Window 61-69 : 2 hits (3UTR)
+ Window 62-70 : 2 hits (3UTR)
+ Window 67-75 : 1 hits (3UTR)
+ Window 68-76 : 1 hits (3UTR)
+ Window 69-77 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.2.3720
+Annotation: ubiquitin-conjugating enzyme, putative
+Total hits in workbook: 39
+Appears in 27 windows
+
+ Window 12-20 : 1 hits (3UTR)
+ Window 15-23 : 1 hits (5UTR)
+ Window 16-24 : 2 hits (5UTR)
+ Window 17-25 : 1 hits (3UTR)
+ Window 18-26 : 2 hits (3UTR)
+ Window 19-27 : 2 hits (3UTR)
+ Window 20-28 : 3 hits (3UTR)
+ Window 21-29 : 2 hits (3UTR)
+ Window 22-30 : 1 hits (3UTR)
+ Window 23-31 : 1 hits (3UTR)
+ Window 40-48 : 1 hits (3UTR)
+ Window 42-50 : 1 hits (3UTR)
+ Window 43-51 : 1 hits (3UTR)
+ Window 44-52 : 1 hits (3UTR)
+ Window 45-53 : 1 hits (3UTR)
+ Window 47-55 : 1 hits (3UTR)
+ Window 48-56 : 1 hits (3UTR)
+ Window 49-57 : 2 hits (3UTR)
+ Window 50-58 : 1 hits (3UTR)
+ Window 51-59 : 1 hits (3UTR)
+ Window 53-61 : 3 hits (3UTR)
+ Window 54-62 : 3 hits (3UTR)
+ Window 55-63 : 1 hits (3UTR)
+ Window 56-64 : 1 hits (3UTR)
+ Window 67-75 : 1 hits (3UTR)
+ Window 72-80 : 2 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.2.3880
+Annotation: heterogeneous nuclear ribonucleoproteins F/H homologue
+Total hits in workbook: 39
+Appears in 23 windows
+
+ Window 12-20 : 2 hits (3UTR, 5UTR)
+ Window 15-23 : 1 hits (3UTR)
+ Window 17-25 : 4 hits (3UTR, 5UTR)
+ Window 18-26 : 3 hits (3UTR, 5UTR)
+ Window 19-27 : 2 hits (3UTR, 5UTR)
+ Window 20-28 : 1 hits (3UTR)
+ Window 23-31 : 1 hits (3UTR)
+ Window 36-44 : 1 hits (3UTR)
+ Window 37-45 : 1 hits (3UTR)
+ Window 46-54 : 1 hits (3UTR)
+ Window 47-55 : 1 hits (5UTR)
+ Window 49-57 : 1 hits (5UTR)
+ Window 50-58 : 2 hits (3UTR, 5UTR)
+ Window 51-59 : 3 hits (3UTR, 5UTR)
+ Window 52-60 : 3 hits (3UTR, 5UTR)
+ Window 53-61 : 4 hits (3UTR, 5UTR)
+ Window 54-62 : 2 hits (5UTR)
+ Window 55-63 : 1 hits (5UTR)
+ Window 56-64 : 1 hits (5UTR)
+ Window 66-74 : 1 hits (5UTR)
+ Window 71-79 : 1 hits (3UTR)
+ Window 72-80 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.10940
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 41
+Appears in 28 windows
+
+ Window 12-20 : 1 hits (3UTR)
+ Window 15-23 : 1 hits (3UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 17-25 : 3 hits (3UTR)
+ Window 18-26 : 4 hits (3UTR)
+ Window 19-27 : 1 hits (3UTR)
+ Window 20-28 : 1 hits (3UTR)
+ Window 21-29 : 1 hits (3UTR)
+ Window 22-30 : 1 hits (3UTR)
+ Window 36-44 : 1 hits (3UTR)
+ Window 37-45 : 1 hits (3UTR)
+ Window 41-49 : 1 hits (3UTR)
+ Window 42-50 : 2 hits (3UTR)
+ Window 43-51 : 1 hits (3UTR)
+ Window 44-52 : 2 hits (3UTR)
+ Window 45-53 : 3 hits (3UTR)
+ Window 46-54 : 2 hits (3UTR)
+ Window 47-55 : 1 hits (3UTR)
+ Window 48-56 : 1 hits (3UTR)
+ Window 49-57 : 2 hits (3UTR)
+ Window 50-58 : 1 hits (3UTR)
+ Window 51-59 : 1 hits (3UTR)
+ Window 55-63 : 1 hits (3UTR)
+ Window 56-64 : 2 hits (3UTR)
+ Window 57-65 : 1 hits (3UTR)
+ Window 71-79 : 1 hits (3UTR)
+ Window 72-80 : 2 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.7.5795
+Annotation: hypothetical protein
+Total hits in workbook: 41
+Appears in 30 windows
+
+ Window 12-20 : 2 hits (3UTR)
+ Window 13-21 : 1 hits (3UTR)
+ Window 14-22 : 2 hits (3UTR)
+ Window 15-23 : 1 hits (3UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 17-25 : 4 hits (5UTR, 3UTR)
+ Window 18-26 : 3 hits (5UTR, 3UTR)
+ Window 19-27 : 2 hits (3UTR)
+ Window 20-28 : 1 hits (3UTR)
+ Window 22-30 : 1 hits (3UTR)
+ Window 23-31 : 1 hits (3UTR)
+ Window 44-52 : 1 hits (3UTR)
+ Window 45-53 : 1 hits (3UTR)
+ Window 46-54 : 2 hits (3UTR)
+ Window 47-55 : 1 hits (3UTR)
+ Window 49-57 : 1 hits (3UTR)
+ Window 50-58 : 1 hits (3UTR)
+ Window 51-59 : 2 hits (3UTR)
+ Window 52-60 : 1 hits (3UTR)
+ Window 53-61 : 1 hits (3UTR)
+ Window 54-62 : 1 hits (3UTR)
+ Window 55-63 : 1 hits (3UTR)
+ Window 56-64 : 2 hits (3UTR)
+ Window 62-70 : 1 hits (3UTR)
+ Window 64-72 : 1 hits (3UTR)
+ Window 65-73 : 1 hits (3UTR)
+ Window 66-74 : 1 hits (3UTR)
+ Window 67-75 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (5UTR)
+ Window 74-82 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.8.7780
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 44
+Appears in 23 windows
+
+ Window 12-20 : 1 hits (3UTR)
+ Window 14-22 : 1 hits (5UTR)
+ Window 16-24 : 2 hits (5UTR, 3UTR)
+ Window 17-25 : 4 hits (5UTR)
+ Window 18-26 : 7 hits (5UTR)
+ Window 19-27 : 3 hits (5UTR)
+ Window 20-28 : 2 hits (5UTR)
+ Window 22-30 : 3 hits (5UTR, 3UTR)
+ Window 23-31 : 1 hits (3UTR)
+ Window 43-51 : 1 hits (5UTR)
+ Window 44-52 : 1 hits (5UTR)
+ Window 45-53 : 1 hits (5UTR)
+ Window 46-54 : 1 hits (5UTR)
+ Window 47-55 : 1 hits (5UTR)
+ Window 55-63 : 1 hits (5UTR)
+ Window 56-64 : 1 hits (5UTR)
+ Window 57-65 : 2 hits (5UTR)
+ Window 67-75 : 1 hits (5UTR)
+ Window 70-78 : 2 hits (5UTR)
+ Window 71-79 : 1 hits (5UTR)
+ Window 72-80 : 2 hits (5UTR)
+ Window 73-81 : 3 hits (5UTR, 3UTR)
+ Window 74-82 : 2 hits (5UTR, 3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.3420
+Annotation: NADH-ubiquinone oxidoreductase c, putative
+Total hits in workbook: 46
+Appears in 34 windows
+
+ Window 12-20 : 1 hits (3UTR)
+ Window 14-22 : 1 hits (3UTR)
+ Window 15-23 : 1 hits (3UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 17-25 : 2 hits (3UTR)
+ Window 18-26 : 1 hits (3UTR)
+ Window 19-27 : 2 hits (3UTR)
+ Window 20-28 : 1 hits (3UTR)
+ Window 21-29 : 1 hits (3UTR)
+ Window 36-44 : 1 hits (3UTR)
+ Window 37-45 : 1 hits (3UTR)
+ Window 43-51 : 2 hits (3UTR)
+ Window 45-53 : 2 hits (3UTR)
+ Window 46-54 : 2 hits (3UTR)
+ Window 47-55 : 2 hits (3UTR)
+ Window 48-56 : 1 hits (3UTR)
+ Window 49-57 : 2 hits (3UTR)
+ Window 50-58 : 1 hits (3UTR)
+ Window 51-59 : 1 hits (3UTR)
+ Window 53-61 : 1 hits (3UTR)
+ Window 55-63 : 3 hits (3UTR)
+ Window 56-64 : 2 hits (3UTR)
+ Window 57-65 : 2 hits (3UTR)
+ Window 58-66 : 1 hits (3UTR)
+ Window 59-67 : 1 hits (3UTR)
+ Window 60-68 : 1 hits (3UTR)
+ Window 61-69 : 1 hits (3UTR)
+ Window 62-70 : 1 hits (3UTR)
+ Window 63-71 : 1 hits (3UTR)
+ Window 69-77 : 1 hits (3UTR)
+ Window 70-78 : 2 hits (3UTR)
+ Window 71-79 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+ Window 74-82 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.9.13430
+Annotation: ubiquitin carboxyl-terminal hydrolase, putative
+Total hits in workbook: 46
+Appears in 25 windows
+
+ Window 12-20 : 1 hits (3UTR)
+ Window 17-25 : 1 hits (3UTR)
+ Window 18-26 : 4 hits (5UTR, 3UTR)
+ Window 19-27 : 3 hits (5UTR, 3UTR)
+ Window 20-28 : 2 hits (5UTR, 3UTR)
+ Window 38-46 : 1 hits (3UTR)
+ Window 39-47 : 1 hits (3UTR)
+ Window 40-48 : 1 hits (3UTR)
+ Window 42-50 : 1 hits (3UTR)
+ Window 43-51 : 2 hits (3UTR)
+ Window 47-55 : 1 hits (5UTR)
+ Window 48-56 : 1 hits (3UTR)
+ Window 49-57 : 6 hits (5UTR, 3UTR)
+ Window 50-58 : 5 hits (5UTR, 3UTR)
+ Window 51-59 : 3 hits (3UTR)
+ Window 53-61 : 1 hits (5UTR)
+ Window 54-62 : 1 hits (5UTR)
+ Window 55-63 : 1 hits (5UTR)
+ Window 56-64 : 1 hits (5UTR)
+ Window 57-65 : 1 hits (3UTR)
+ Window 67-75 : 1 hits (3UTR)
+ Window 68-76 : 1 hits (3UTR)
+ Window 72-80 : 1 hits (5UTR)
+ Window 73-81 : 3 hits (5UTR, 3UTR)
+ Window 74-82 : 2 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.7.5380
+Annotation: Double RNA binding domain protein 12
+Total hits in workbook: 47
+Appears in 27 windows
+
+ Window 12-20 : 2 hits (3UTR)
+ Window 14-22 : 1 hits (3UTR)
+ Window 15-23 : 2 hits (3UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 17-25 : 3 hits (3UTR)
+ Window 18-26 : 2 hits (5UTR, 3UTR)
+ Window 19-27 : 1 hits (3UTR)
+ Window 20-28 : 1 hits (3UTR)
+ Window 22-30 : 2 hits (3UTR)
+ Window 43-51 : 2 hits (3UTR)
+ Window 44-52 : 1 hits (3UTR)
+ Window 45-53 : 2 hits (3UTR)
+ Window 46-54 : 1 hits (3UTR)
+ Window 47-55 : 2 hits (3UTR)
+ Window 48-56 : 1 hits (3UTR)
+ Window 49-57 : 2 hits (3UTR)
+ Window 50-58 : 2 hits (3UTR)
+ Window 51-59 : 3 hits (3UTR)
+ Window 52-60 : 1 hits (3UTR)
+ Window 53-61 : 1 hits (3UTR)
+ Window 54-62 : 1 hits (3UTR)
+ Window 55-63 : 5 hits (3UTR)
+ Window 56-64 : 4 hits (5UTR, 3UTR)
+ Window 57-65 : 1 hits (3UTR)
+ Window 66-74 : 1 hits (3UTR)
+ Window 71-79 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.8350
+Annotation: hypothetical protein
+Total hits in workbook: 48
+Appears in 25 windows
+
+ Window 12-20 : 4 hits (5UTR, 3UTR)
+ Window 14-22 : 2 hits (5UTR, 3UTR)
+ Window 15-23 : 1 hits (5UTR)
+ Window 16-24 : 2 hits (5UTR)
+ Window 17-25 : 4 hits (5UTR)
+ Window 18-26 : 3 hits (5UTR, 3UTR)
+ Window 19-27 : 1 hits (3UTR)
+ Window 20-28 : 2 hits (5UTR, 3UTR)
+ Window 21-29 : 2 hits (5UTR, 3UTR)
+ Window 22-30 : 2 hits (5UTR, 3UTR)
+ Window 23-31 : 1 hits (5UTR)
+ Window 36-44 : 1 hits (3UTR)
+ Window 37-45 : 1 hits (3UTR)
+ Window 38-46 : 1 hits (3UTR)
+ Window 40-48 : 1 hits (5UTR)
+ Window 41-49 : 2 hits (5UTR)
+ Window 42-50 : 2 hits (5UTR)
+ Window 60-68 : 1 hits (3UTR)
+ Window 61-69 : 1 hits (3UTR)
+ Window 64-72 : 2 hits (5UTR)
+ Window 69-77 : 1 hits (5UTR)
+ Window 70-78 : 3 hits (5UTR)
+ Window 71-79 : 3 hits (5UTR, 3UTR)
+ Window 72-80 : 2 hits (5UTR, 3UTR)
+ Window 73-81 : 3 hits (5UTR, 3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.7.7100
+Annotation: hypothetical protein
+Total hits in workbook: 48
+Appears in 24 windows
+
+ Window 12-20 : 4 hits (3UTR)
+ Window 13-21 : 1 hits (3UTR)
+ Window 14-22 : 2 hits (3UTR)
+ Window 15-23 : 3 hits (3UTR)
+ Window 16-24 : 3 hits (3UTR)
+ Window 17-25 : 4 hits (3UTR)
+ Window 18-26 : 5 hits (5UTR, 3UTR)
+ Window 19-27 : 2 hits (5UTR, 3UTR)
+ Window 20-28 : 1 hits (5UTR)
+ Window 36-44 : 2 hits (3UTR)
+ Window 37-45 : 1 hits (3UTR)
+ Window 44-52 : 1 hits (3UTR)
+ Window 46-54 : 1 hits (3UTR)
+ Window 47-55 : 2 hits (3UTR)
+ Window 48-56 : 1 hits (3UTR)
+ Window 49-57 : 3 hits (3UTR)
+ Window 50-58 : 2 hits (3UTR)
+ Window 54-62 : 1 hits (3UTR)
+ Window 55-63 : 2 hits (3UTR)
+ Window 56-64 : 1 hits (3UTR)
+ Window 61-69 : 1 hits (3UTR)
+ Window 67-75 : 1 hits (3UTR)
+ Window 72-80 : 1 hits (3UTR)
+ Window 73-81 : 3 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.12030
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 50
+Appears in 27 windows
+
+ Window 12-20 : 3 hits (3UTR)
+ Window 13-21 : 1 hits (3UTR)
+ Window 14-22 : 2 hits (3UTR)
+ Window 15-23 : 2 hits (3UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 17-25 : 3 hits (3UTR)
+ Window 18-26 : 3 hits (3UTR)
+ Window 19-27 : 2 hits (3UTR)
+ Window 20-28 : 1 hits (3UTR)
+ Window 22-30 : 1 hits (3UTR)
+ Window 23-31 : 1 hits (3UTR)
+ Window 36-44 : 1 hits (3UTR)
+ Window 37-45 : 3 hits (3UTR)
+ Window 38-46 : 2 hits (3UTR)
+ Window 42-50 : 1 hits (5UTR)
+ Window 43-51 : 3 hits (5UTR, 3UTR)
+ Window 44-52 : 1 hits (5UTR)
+ Window 47-55 : 1 hits (3UTR)
+ Window 55-63 : 1 hits (3UTR)
+ Window 56-64 : 2 hits (3UTR)
+ Window 63-71 : 2 hits (3UTR)
+ Window 64-72 : 1 hits (3UTR)
+ Window 70-78 : 1 hits (3UTR)
+ Window 71-79 : 3 hits (3UTR)
+ Window 72-80 : 3 hits (3UTR)
+ Window 73-81 : 4 hits (3UTR)
+ Window 74-82 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.5.2400
+Annotation: Peptidase C19, ubiquitin carboxyl-terminal hydrolase, putative
+Total hits in workbook: 50
+Appears in 30 windows
+
+ Window 12-20 : 2 hits (3UTR)
+ Window 16-24 : 2 hits (3UTR)
+ Window 17-25 : 6 hits (5UTR, 3UTR)
+ Window 18-26 : 6 hits (5UTR, 3UTR)
+ Window 19-27 : 2 hits (5UTR, 3UTR)
+ Window 20-28 : 3 hits (5UTR, 3UTR)
+ Window 21-29 : 1 hits (5UTR)
+ Window 22-30 : 1 hits (5UTR)
+ Window 36-44 : 2 hits (3UTR)
+ Window 37-45 : 2 hits (3UTR)
+ Window 43-51 : 1 hits (3UTR)
+ Window 46-54 : 3 hits (3UTR)
+ Window 47-55 : 1 hits (3UTR)
+ Window 49-57 : 1 hits (3UTR)
+ Window 50-58 : 1 hits (3UTR)
+ Window 55-63 : 1 hits (3UTR)
+ Window 56-64 : 1 hits (3UTR)
+ Window 57-65 : 1 hits (3UTR)
+ Window 58-66 : 1 hits (3UTR)
+ Window 59-67 : 1 hits (3UTR)
+ Window 60-68 : 1 hits (3UTR)
+ Window 61-69 : 1 hits (3UTR)
+ Window 62-70 : 1 hits (3UTR)
+ Window 63-71 : 1 hits (3UTR)
+ Window 64-72 : 1 hits (3UTR)
+ Window 70-78 : 1 hits (3UTR)
+ Window 71-79 : 1 hits (3UTR)
+ Window 72-80 : 1 hits (5UTR)
+ Window 73-81 : 1 hits (5UTR)
+ Window 74-82 : 2 hits (5UTR, 3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.5160
+Annotation: hypothetical protein
+Total hits in workbook: 52
+Appears in 28 windows
+
+ Window 12-20 : 2 hits (3UTR)
+ Window 15-23 : 1 hits (3UTR)
+ Window 16-24 : 2 hits (3UTR)
+ Window 17-25 : 3 hits (3UTR)
+ Window 18-26 : 3 hits (3UTR)
+ Window 19-27 : 4 hits (3UTR)
+ Window 20-28 : 4 hits (3UTR)
+ Window 41-49 : 1 hits (3UTR)
+ Window 45-53 : 1 hits (3UTR)
+ Window 46-54 : 1 hits (3UTR)
+ Window 47-55 : 3 hits (3UTR)
+ Window 48-56 : 3 hits (3UTR)
+ Window 49-57 : 1 hits (3UTR)
+ Window 50-58 : 1 hits (3UTR)
+ Window 51-59 : 2 hits (3UTR)
+ Window 52-60 : 1 hits (3UTR)
+ Window 53-61 : 1 hits (3UTR)
+ Window 54-62 : 1 hits (3UTR)
+ Window 55-63 : 4 hits (3UTR)
+ Window 56-64 : 2 hits (3UTR)
+ Window 67-75 : 1 hits (3UTR)
+ Window 68-76 : 1 hits (3UTR)
+ Window 69-77 : 1 hits (3UTR)
+ Window 70-78 : 1 hits (3UTR)
+ Window 71-79 : 2 hits (3UTR)
+ Window 72-80 : 3 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+ Window 74-82 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb11.v5.0685
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 53
+Appears in 25 windows
+
+ Window 12-20 : 3 hits (3UTR, 5UTR)
+ Window 13-21 : 1 hits (5UTR)
+ Window 14-22 : 4 hits (3UTR, 5UTR)
+ Window 15-23 : 3 hits (3UTR, 5UTR)
+ Window 16-24 : 4 hits (3UTR, 5UTR)
+ Window 17-25 : 3 hits (5UTR)
+ Window 18-26 : 2 hits (5UTR)
+ Window 19-27 : 4 hits (3UTR, 5UTR)
+ Window 20-28 : 2 hits (3UTR, 5UTR)
+ Window 22-30 : 1 hits (5UTR)
+ Window 36-44 : 2 hits (5UTR)
+ Window 37-45 : 2 hits (5UTR)
+ Window 38-46 : 1 hits (5UTR)
+ Window 39-47 : 2 hits (3UTR, 5UTR)
+ Window 42-50 : 2 hits (3UTR)
+ Window 43-51 : 1 hits (5UTR)
+ Window 50-58 : 1 hits (5UTR)
+ Window 62-70 : 1 hits (3UTR)
+ Window 65-73 : 1 hits (5UTR)
+ Window 66-74 : 1 hits (5UTR)
+ Window 67-75 : 1 hits (5UTR)
+ Window 70-78 : 1 hits (3UTR)
+ Window 72-80 : 3 hits (3UTR, 5UTR)
+ Window 73-81 : 4 hits (5UTR)
+ Window 74-82 : 3 hits (3UTR, 5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.2.1820
+Annotation: CAMK/CAMKL family protein kinase, putative
+Total hits in workbook: 54
+Appears in 29 windows
+
+ Window 12-20 : 4 hits (3UTR)
+ Window 13-21 : 1 hits (3UTR)
+ Window 14-22 : 1 hits (3UTR)
+ Window 15-23 : 2 hits (3UTR)
+ Window 16-24 : 4 hits (3UTR)
+ Window 17-25 : 5 hits (3UTR)
+ Window 18-26 : 2 hits (3UTR)
+ Window 19-27 : 4 hits (3UTR)
+ Window 20-28 : 3 hits (3UTR)
+ Window 21-29 : 2 hits (3UTR)
+ Window 22-30 : 1 hits (3UTR)
+ Window 23-31 : 2 hits (3UTR)
+ Window 41-49 : 1 hits (3UTR)
+ Window 42-50 : 2 hits (3UTR)
+ Window 43-51 : 3 hits (3UTR)
+ Window 44-52 : 1 hits (3UTR)
+ Window 46-54 : 1 hits (3UTR)
+ Window 47-55 : 1 hits (3UTR)
+ Window 48-56 : 1 hits (3UTR)
+ Window 49-57 : 2 hits (3UTR)
+ Window 52-60 : 1 hits (3UTR)
+ Window 53-61 : 3 hits (3UTR)
+ Window 54-62 : 1 hits (3UTR)
+ Window 55-63 : 1 hits (3UTR)
+ Window 57-65 : 1 hits (3UTR)
+ Window 58-66 : 1 hits (3UTR)
+ Window 70-78 : 1 hits (3UTR)
+ Window 71-79 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.5.2000
+Annotation: hypothetical protein
+Total hits in workbook: 54
+Appears in 30 windows
+
+ Window 12-20 : 5 hits (3UTR)
+ Window 13-21 : 1 hits (3UTR)
+ Window 17-25 : 4 hits (5UTR, 3UTR)
+ Window 18-26 : 6 hits (5UTR, 3UTR)
+ Window 19-27 : 3 hits (5UTR, 3UTR)
+ Window 20-28 : 2 hits (3UTR)
+ Window 22-30 : 1 hits (3UTR)
+ Window 23-31 : 1 hits (3UTR)
+ Window 36-44 : 3 hits (5UTR, 3UTR)
+ Window 37-45 : 2 hits (3UTR)
+ Window 41-49 : 1 hits (3UTR)
+ Window 44-52 : 1 hits (3UTR)
+ Window 45-53 : 2 hits (3UTR)
+ Window 49-57 : 1 hits (3UTR)
+ Window 50-58 : 1 hits (3UTR)
+ Window 51-59 : 1 hits (3UTR)
+ Window 52-60 : 1 hits (3UTR)
+ Window 53-61 : 2 hits (3UTR)
+ Window 54-62 : 2 hits (3UTR)
+ Window 55-63 : 1 hits (3UTR)
+ Window 56-64 : 1 hits (3UTR)
+ Window 57-65 : 1 hits (3UTR)
+ Window 58-66 : 2 hits (3UTR)
+ Window 59-67 : 1 hits (3UTR)
+ Window 60-68 : 1 hits (3UTR)
+ Window 61-69 : 1 hits (3UTR)
+ Window 67-75 : 1 hits (3UTR)
+ Window 72-80 : 1 hits (3UTR)
+ Window 73-81 : 3 hits (5UTR, 3UTR)
+ Window 74-82 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.480
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 55
+Appears in 29 windows
+
+ Window 12-20 : 6 hits (3UTR)
+ Window 15-23 : 2 hits (5UTR, 3UTR)
+ Window 16-24 : 2 hits (5UTR, 3UTR)
+ Window 17-25 : 3 hits (5UTR, 3UTR)
+ Window 18-26 : 3 hits (5UTR, 3UTR)
+ Window 19-27 : 2 hits (3UTR)
+ Window 20-28 : 1 hits (3UTR)
+ Window 22-30 : 1 hits (5UTR)
+ Window 38-46 : 1 hits (5UTR)
+ Window 39-47 : 1 hits (3UTR)
+ Window 42-50 : 1 hits (3UTR)
+ Window 43-51 : 2 hits (5UTR, 3UTR)
+ Window 45-53 : 2 hits (3UTR)
+ Window 47-55 : 2 hits (5UTR, 3UTR)
+ Window 48-56 : 1 hits (3UTR)
+ Window 49-57 : 2 hits (3UTR)
+ Window 50-58 : 1 hits (3UTR)
+ Window 51-59 : 1 hits (3UTR)
+ Window 52-60 : 1 hits (5UTR)
+ Window 53-61 : 3 hits (5UTR, 3UTR)
+ Window 54-62 : 2 hits (5UTR, 3UTR)
+ Window 55-63 : 2 hits (5UTR, 3UTR)
+ Window 56-64 : 4 hits (5UTR, 3UTR)
+ Window 60-68 : 1 hits (3UTR)
+ Window 61-69 : 1 hits (3UTR)
+ Window 62-70 : 1 hits (3UTR)
+ Window 72-80 : 3 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+ Window 74-82 : 2 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.7.2420
+Annotation: glycogen synthase kinase-3 alpha, putative
+Total hits in workbook: 55
+Appears in 35 windows
+
+ Window 12-20 : 2 hits (3UTR)
+ Window 16-24 : 2 hits (3UTR)
+ Window 17-25 : 1 hits (3UTR)
+ Window 18-26 : 2 hits (5UTR)
+ Window 19-27 : 6 hits (5UTR, 3UTR)
+ Window 20-28 : 2 hits (5UTR, 3UTR)
+ Window 21-29 : 1 hits (5UTR)
+ Window 22-30 : 2 hits (5UTR, 3UTR)
+ Window 36-44 : 1 hits (3UTR)
+ Window 37-45 : 1 hits (3UTR)
+ Window 40-48 : 1 hits (3UTR)
+ Window 41-49 : 1 hits (3UTR)
+ Window 42-50 : 2 hits (3UTR)
+ Window 43-51 : 1 hits (3UTR)
+ Window 45-53 : 1 hits (3UTR)
+ Window 46-54 : 1 hits (3UTR)
+ Window 47-55 : 1 hits (3UTR)
+ Window 48-56 : 1 hits (3UTR)
+ Window 51-59 : 1 hits (3UTR)
+ Window 52-60 : 1 hits (3UTR)
+ Window 53-61 : 3 hits (3UTR)
+ Window 54-62 : 2 hits (3UTR)
+ Window 55-63 : 2 hits (3UTR)
+ Window 56-64 : 3 hits (3UTR)
+ Window 57-65 : 1 hits (3UTR)
+ Window 60-68 : 1 hits (3UTR)
+ Window 61-69 : 1 hits (3UTR)
+ Window 62-70 : 2 hits (3UTR)
+ Window 63-71 : 1 hits (3UTR)
+ Window 64-72 : 1 hits (3UTR)
+ Window 67-75 : 1 hits (3UTR)
+ Window 69-77 : 3 hits (3UTR)
+ Window 70-78 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+ Window 74-82 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.9.10950
+Annotation: chaperone protein DnaJ, putative
+Total hits in workbook: 59
+Appears in 24 windows
+
+ Window 12-20 : 3 hits (3UTR)
+ Window 13-21 : 1 hits (3UTR)
+ Window 14-22 : 2 hits (3UTR)
+ Window 15-23 : 3 hits (3UTR)
+ Window 16-24 : 3 hits (3UTR)
+ Window 17-25 : 4 hits (5UTR, 3UTR)
+ Window 18-26 : 4 hits (5UTR, 3UTR)
+ Window 19-27 : 7 hits (3UTR)
+ Window 20-28 : 5 hits (3UTR)
+ Window 21-29 : 1 hits (3UTR)
+ Window 22-30 : 2 hits (3UTR)
+ Window 23-31 : 1 hits (5UTR)
+ Window 42-50 : 1 hits (3UTR)
+ Window 43-51 : 3 hits (3UTR)
+ Window 47-55 : 1 hits (3UTR)
+ Window 52-60 : 1 hits (3UTR)
+ Window 53-61 : 4 hits (3UTR)
+ Window 54-62 : 4 hits (3UTR)
+ Window 55-63 : 2 hits (3UTR)
+ Window 56-64 : 2 hits (3UTR)
+ Window 58-66 : 1 hits (3UTR)
+ Window 61-69 : 1 hits (3UTR)
+ Window 71-79 : 1 hits (3UTR)
+ Window 73-81 : 2 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.18700
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 60
+Appears in 24 windows
+
+ Window 12-20 : 4 hits (5UTR)
+ Window 13-21 : 4 hits (5UTR)
+ Window 14-22 : 5 hits (5UTR)
+ Window 15-23 : 2 hits (5UTR)
+ Window 16-24 : 4 hits (5UTR)
+ Window 17-25 : 2 hits (5UTR)
+ Window 18-26 : 3 hits (5UTR)
+ Window 19-27 : 4 hits (5UTR)
+ Window 20-28 : 5 hits (5UTR)
+ Window 21-29 : 2 hits (5UTR)
+ Window 22-30 : 1 hits (5UTR)
+ Window 23-31 : 1 hits (5UTR)
+ Window 51-59 : 1 hits (5UTR)
+ Window 52-60 : 1 hits (5UTR)
+ Window 56-64 : 1 hits (5UTR)
+ Window 57-65 : 2 hits (5UTR)
+ Window 58-66 : 1 hits (5UTR)
+ Window 59-67 : 2 hits (5UTR)
+ Window 60-68 : 2 hits (5UTR)
+ Window 61-69 : 1 hits (5UTR)
+ Window 71-79 : 2 hits (5UTR)
+ Window 72-80 : 5 hits (5UTR)
+ Window 73-81 : 3 hits (5UTR)
+ Window 74-82 : 2 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.4.4520
+Annotation: cold shock domain-containing protein 2
+Total hits in workbook: 62
+Appears in 27 windows
+
+ Window 12-20 : 3 hits (5UTR, 3UTR)
+ Window 17-25 : 5 hits (5UTR, 3UTR)
+ Window 18-26 : 5 hits (5UTR, 3UTR)
+ Window 19-27 : 3 hits (5UTR, 3UTR)
+ Window 20-28 : 2 hits (5UTR, 3UTR)
+ Window 42-50 : 1 hits (3UTR)
+ Window 43-51 : 2 hits (5UTR, 3UTR)
+ Window 44-52 : 2 hits (5UTR, 3UTR)
+ Window 45-53 : 3 hits (5UTR, 3UTR)
+ Window 46-54 : 3 hits (3UTR)
+ Window 47-55 : 4 hits (3UTR)
+ Window 48-56 : 2 hits (3UTR)
+ Window 49-57 : 5 hits (3UTR)
+ Window 50-58 : 2 hits (3UTR)
+ Window 51-59 : 2 hits (3UTR)
+ Window 53-61 : 1 hits (3UTR)
+ Window 54-62 : 1 hits (3UTR)
+ Window 55-63 : 4 hits (3UTR)
+ Window 56-64 : 2 hits (3UTR)
+ Window 58-66 : 1 hits (3UTR)
+ Window 59-67 : 1 hits (3UTR)
+ Window 60-68 : 1 hits (3UTR)
+ Window 61-69 : 2 hits (3UTR)
+ Window 70-78 : 2 hits (3UTR)
+ Window 71-79 : 1 hits (3UTR)
+ Window 72-80 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb11.v5.1000
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 63
+Appears in 29 windows
+
+ Window 12-20 : 5 hits (5UTR)
+ Window 14-22 : 3 hits (5UTR)
+ Window 15-23 : 3 hits (5UTR)
+ Window 16-24 : 4 hits (5UTR)
+ Window 17-25 : 4 hits (5UTR)
+ Window 18-26 : 3 hits (5UTR)
+ Window 19-27 : 1 hits (5UTR)
+ Window 20-28 : 1 hits (5UTR)
+ Window 21-29 : 1 hits (5UTR)
+ Window 22-30 : 1 hits (5UTR)
+ Window 37-45 : 1 hits (5UTR)
+ Window 38-46 : 2 hits (5UTR)
+ Window 39-47 : 1 hits (5UTR)
+ Window 40-48 : 2 hits (5UTR)
+ Window 41-49 : 2 hits (5UTR)
+ Window 42-50 : 2 hits (5UTR)
+ Window 43-51 : 1 hits (5UTR)
+ Window 44-52 : 1 hits (5UTR)
+ Window 45-53 : 1 hits (5UTR)
+ Window 46-54 : 2 hits (5UTR)
+ Window 49-57 : 1 hits (5UTR)
+ Window 60-68 : 1 hits (5UTR)
+ Window 61-69 : 1 hits (5UTR)
+ Window 62-70 : 1 hits (5UTR)
+ Window 70-78 : 2 hits (5UTR)
+ Window 71-79 : 2 hits (5UTR)
+ Window 72-80 : 5 hits (5UTR)
+ Window 73-81 : 7 hits (5UTR)
+ Window 74-82 : 2 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.8.6650
+Annotation: RNA-binding protein, putative
+Total hits in workbook: 63
+Appears in 34 windows
+
+ Window 12-20 : 2 hits (3UTR)
+ Window 14-22 : 3 hits (5UTR, 3UTR)
+ Window 15-23 : 2 hits (5UTR, 3UTR)
+ Window 16-24 : 1 hits (3UTR)
+ Window 17-25 : 5 hits (5UTR, 3UTR)
+ Window 18-26 : 4 hits (5UTR, 3UTR)
+ Window 19-27 : 2 hits (3UTR)
+ Window 20-28 : 2 hits (3UTR)
+ Window 22-30 : 2 hits (3UTR)
+ Window 23-31 : 1 hits (3UTR)
+ Window 36-44 : 1 hits (3UTR)
+ Window 37-45 : 1 hits (3UTR)
+ Window 38-46 : 1 hits (3UTR)
+ Window 42-50 : 1 hits (3UTR)
+ Window 43-51 : 2 hits (3UTR)
+ Window 45-53 : 1 hits (3UTR)
+ Window 48-56 : 1 hits (3UTR)
+ Window 49-57 : 1 hits (3UTR)
+ Window 50-58 : 2 hits (3UTR)
+ Window 51-59 : 4 hits (3UTR)
+ Window 52-60 : 1 hits (3UTR)
+ Window 53-61 : 3 hits (3UTR)
+ Window 54-62 : 1 hits (3UTR)
+ Window 55-63 : 1 hits (3UTR)
+ Window 56-64 : 1 hits (3UTR)
+ Window 58-66 : 2 hits (5UTR, 3UTR)
+ Window 60-68 : 1 hits (3UTR)
+ Window 61-69 : 1 hits (3UTR)
+ Window 62-70 : 2 hits (3UTR)
+ Window 66-74 : 1 hits (3UTR)
+ Window 67-75 : 3 hits (3UTR)
+ Window 72-80 : 3 hits (5UTR, 3UTR)
+ Window 73-81 : 3 hits (5UTR, 3UTR)
+ Window 74-82 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.530
+Annotation: RNA-binding protein, putative
+Total hits in workbook: 64
+Appears in 39 windows
+
+ Window 12-20 : 2 hits (3UTR)
+ Window 14-22 : 1 hits (3UTR)
+ Window 15-23 : 2 hits (3UTR)
+ Window 16-24 : 3 hits (3UTR)
+ Window 17-25 : 3 hits (3UTR)
+ Window 18-26 : 3 hits (3UTR)
+ Window 19-27 : 2 hits (3UTR)
+ Window 20-28 : 2 hits (3UTR)
+ Window 21-29 : 1 hits (3UTR)
+ Window 22-30 : 4 hits (3UTR)
+ Window 23-31 : 2 hits (3UTR)
+ Window 36-44 : 1 hits (3UTR)
+ Window 38-46 : 1 hits (3UTR)
+ Window 43-51 : 1 hits (3UTR)
+ Window 47-55 : 1 hits (3UTR)
+ Window 49-57 : 1 hits (3UTR)
+ Window 50-58 : 1 hits (3UTR)
+ Window 51-59 : 1 hits (3UTR)
+ Window 52-60 : 1 hits (3UTR)
+ Window 53-61 : 1 hits (3UTR)
+ Window 54-62 : 2 hits (3UTR)
+ Window 55-63 : 1 hits (3UTR)
+ Window 56-64 : 1 hits (3UTR)
+ Window 57-65 : 1 hits (3UTR)
+ Window 58-66 : 1 hits (3UTR)
+ Window 59-67 : 1 hits (3UTR)
+ Window 60-68 : 1 hits (3UTR)
+ Window 61-69 : 1 hits (3UTR)
+ Window 62-70 : 1 hits (3UTR)
+ Window 63-71 : 1 hits (3UTR)
+ Window 66-74 : 1 hits (3UTR)
+ Window 67-75 : 1 hits (3UTR)
+ Window 68-76 : 1 hits (3UTR)
+ Window 69-77 : 1 hits (3UTR)
+ Window 70-78 : 2 hits (3UTR)
+ Window 71-79 : 2 hits (3UTR)
+ Window 72-80 : 2 hits (3UTR)
+ Window 73-81 : 5 hits (3UTR)
+ Window 74-82 : 4 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.4.4230
+Annotation: RNA-binding protein, putative
+Total hits in workbook: 64
+Appears in 35 windows
+
+ Window 12-20 : 2 hits (3UTR)
+ Window 13-21 : 1 hits (3UTR)
+ Window 14-22 : 5 hits (5UTR, 3UTR)
+ Window 15-23 : 2 hits (3UTR)
+ Window 16-24 : 4 hits (5UTR, 3UTR)
+ Window 17-25 : 3 hits (3UTR)
+ Window 18-26 : 5 hits (5UTR, 3UTR)
+ Window 19-27 : 3 hits (3UTR)
+ Window 20-28 : 2 hits (3UTR)
+ Window 21-29 : 1 hits (3UTR)
+ Window 22-30 : 2 hits (3UTR)
+ Window 23-31 : 3 hits (3UTR)
+ Window 36-44 : 1 hits (5UTR)
+ Window 37-45 : 1 hits (5UTR)
+ Window 38-46 : 3 hits (5UTR, 3UTR)
+ Window 40-48 : 1 hits (3UTR)
+ Window 41-49 : 1 hits (3UTR)
+ Window 42-50 : 1 hits (3UTR)
+ Window 43-51 : 2 hits (3UTR)
+ Window 44-52 : 1 hits (3UTR)
+ Window 45-53 : 1 hits (3UTR)
+ Window 46-54 : 1 hits (3UTR)
+ Window 47-55 : 1 hits (3UTR)
+ Window 48-56 : 1 hits (3UTR)
+ Window 49-57 : 2 hits (5UTR, 3UTR)
+ Window 50-58 : 1 hits (5UTR)
+ Window 53-61 : 1 hits (3UTR)
+ Window 55-63 : 1 hits (3UTR)
+ Window 56-64 : 1 hits (3UTR)
+ Window 58-66 : 2 hits (5UTR, 3UTR)
+ Window 64-72 : 1 hits (3UTR)
+ Window 71-79 : 1 hits (5UTR)
+ Window 72-80 : 4 hits (5UTR, 3UTR)
+ Window 73-81 : 1 hits (5UTR)
+ Window 74-82 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.2860
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 75
+Appears in 32 windows
+
+ Window 12-20 : 2 hits (3UTR)
+ Window 13-21 : 1 hits (3UTR)
+ Window 14-22 : 3 hits (3UTR)
+ Window 15-23 : 3 hits (3UTR)
+ Window 16-24 : 3 hits (3UTR)
+ Window 17-25 : 4 hits (3UTR)
+ Window 18-26 : 5 hits (3UTR)
+ Window 19-27 : 3 hits (3UTR)
+ Window 20-28 : 2 hits (3UTR)
+ Window 22-30 : 2 hits (3UTR)
+ Window 23-31 : 1 hits (3UTR)
+ Window 36-44 : 2 hits (3UTR)
+ Window 37-45 : 2 hits (3UTR)
+ Window 38-46 : 4 hits (3UTR)
+ Window 39-47 : 1 hits (3UTR)
+ Window 42-50 : 1 hits (3UTR)
+ Window 43-51 : 2 hits (3UTR)
+ Window 50-58 : 1 hits (3UTR)
+ Window 51-59 : 4 hits (3UTR)
+ Window 52-60 : 5 hits (3UTR)
+ Window 53-61 : 4 hits (3UTR)
+ Window 54-62 : 1 hits (3UTR)
+ Window 55-63 : 1 hits (3UTR)
+ Window 56-64 : 3 hits (3UTR)
+ Window 57-65 : 1 hits (3UTR)
+ Window 58-66 : 1 hits (3UTR)
+ Window 60-68 : 2 hits (3UTR)
+ Window 61-69 : 1 hits (3UTR)
+ Window 71-79 : 1 hits (3UTR)
+ Window 72-80 : 4 hits (3UTR)
+ Window 73-81 : 4 hits (3UTR)
+ Window 74-82 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.1.1500
+Annotation: conserved protein, unknown function
+Total hits in workbook: 77
+Appears in 32 windows
+
+ Window 12-20 : 4 hits (3UTR)
+ Window 13-21 : 1 hits (3UTR)
+ Window 15-23 : 2 hits (5UTR, 3UTR)
+ Window 16-24 : 2 hits (3UTR)
+ Window 17-25 : 5 hits (3UTR)
+ Window 18-26 : 5 hits (5UTR, 3UTR)
+ Window 19-27 : 3 hits (3UTR)
+ Window 20-28 : 3 hits (3UTR)
+ Window 21-29 : 2 hits (5UTR, 3UTR)
+ Window 22-30 : 2 hits (5UTR, 3UTR)
+ Window 23-31 : 1 hits (3UTR)
+ Window 36-44 : 1 hits (3UTR)
+ Window 37-45 : 1 hits (3UTR)
+ Window 43-51 : 2 hits (3UTR)
+ Window 46-54 : 1 hits (3UTR)
+ Window 47-55 : 3 hits (3UTR)
+ Window 48-56 : 4 hits (3UTR)
+ Window 49-57 : 5 hits (3UTR)
+ Window 50-58 : 3 hits (3UTR)
+ Window 51-59 : 2 hits (3UTR)
+ Window 52-60 : 1 hits (3UTR)
+ Window 53-61 : 2 hits (3UTR)
+ Window 54-62 : 3 hits (3UTR)
+ Window 55-63 : 4 hits (3UTR)
+ Window 56-64 : 3 hits (3UTR)
+ Window 58-66 : 1 hits (3UTR)
+ Window 64-72 : 1 hits (3UTR)
+ Window 67-75 : 1 hits (3UTR)
+ Window 71-79 : 2 hits (5UTR)
+ Window 72-80 : 1 hits (3UTR)
+ Window 73-81 : 4 hits (3UTR)
+ Window 74-82 : 2 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.5.1260
+Annotation: Sulfate transporter N-terminal domain with GLY motif/Sulfate transporter family, putative
+Total hits in workbook: 80
+Appears in 37 windows
+
+ Window 12-20 : 3 hits (3UTR)
+ Window 17-25 : 5 hits (5UTR, 3UTR)
+ Window 18-26 : 4 hits (5UTR, 3UTR)
+ Window 19-27 : 3 hits (3UTR)
+ Window 20-28 : 4 hits (3UTR)
+ Window 21-29 : 2 hits (3UTR)
+ Window 22-30 : 2 hits (3UTR)
+ Window 36-44 : 2 hits (3UTR)
+ Window 37-45 : 2 hits (3UTR)
+ Window 38-46 : 2 hits (3UTR)
+ Window 39-47 : 1 hits (3UTR)
+ Window 42-50 : 1 hits (3UTR)
+ Window 43-51 : 1 hits (3UTR)
+ Window 44-52 : 1 hits (3UTR)
+ Window 45-53 : 3 hits (3UTR)
+ Window 46-54 : 2 hits (3UTR)
+ Window 47-55 : 2 hits (3UTR)
+ Window 49-57 : 1 hits (3UTR)
+ Window 51-59 : 1 hits (3UTR)
+ Window 52-60 : 3 hits (3UTR)
+ Window 53-61 : 3 hits (3UTR)
+ Window 54-62 : 2 hits (3UTR)
+ Window 55-63 : 4 hits (3UTR)
+ Window 56-64 : 3 hits (3UTR)
+ Window 57-65 : 1 hits (3UTR)
+ Window 58-66 : 1 hits (3UTR)
+ Window 59-67 : 1 hits (3UTR)
+ Window 60-68 : 4 hits (3UTR)
+ Window 61-69 : 4 hits (3UTR)
+ Window 64-72 : 1 hits (3UTR)
+ Window 66-74 : 2 hits (3UTR)
+ Window 67-75 : 2 hits (3UTR)
+ Window 68-76 : 1 hits (3UTR)
+ Window 69-77 : 1 hits (3UTR)
+ Window 72-80 : 1 hits (3UTR)
+ Window 73-81 : 2 hits (3UTR)
+ Window 74-82 : 2 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb11.v5.0375
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 93
+Appears in 36 windows
+
+ Window 12-20 : 11 hits (3UTR, 5UTR)
+ Window 14-22 : 2 hits (3UTR)
+ Window 15-23 : 3 hits (3UTR)
+ Window 16-24 : 2 hits (3UTR)
+ Window 17-25 : 5 hits (3UTR)
+ Window 18-26 : 4 hits (3UTR)
+ Window 19-27 : 3 hits (3UTR)
+ Window 20-28 : 2 hits (3UTR)
+ Window 22-30 : 1 hits (3UTR)
+ Window 37-45 : 1 hits (3UTR)
+ Window 39-47 : 2 hits (3UTR)
+ Window 40-48 : 2 hits (3UTR)
+ Window 41-49 : 1 hits (3UTR)
+ Window 42-50 : 3 hits (3UTR)
+ Window 43-51 : 3 hits (3UTR)
+ Window 44-52 : 1 hits (3UTR)
+ Window 45-53 : 3 hits (3UTR)
+ Window 46-54 : 2 hits (3UTR)
+ Window 47-55 : 1 hits (3UTR)
+ Window 48-56 : 1 hits (3UTR)
+ Window 49-57 : 2 hits (3UTR)
+ Window 50-58 : 1 hits (3UTR)
+ Window 51-59 : 1 hits (3UTR)
+ Window 53-61 : 2 hits (3UTR)
+ Window 54-62 : 1 hits (3UTR)
+ Window 55-63 : 1 hits (3UTR)
+ Window 56-64 : 4 hits (3UTR)
+ Window 57-65 : 1 hits (3UTR)
+ Window 60-68 : 1 hits (3UTR)
+ Window 61-69 : 1 hits (3UTR)
+ Window 62-70 : 1 hits (3UTR)
+ Window 70-78 : 1 hits (3UTR)
+ Window 71-79 : 1 hits (3UTR)
+ Window 72-80 : 7 hits (3UTR)
+ Window 73-81 : 9 hits (3UTR, 5UTR)
+ Window 74-82 : 6 hits (3UTR, 5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.9.12170
+Annotation: leucine-rich repeat protein (LRRP), putative
+Total hits in workbook: 93
+Appears in 34 windows
+
+ Window 12-20 : 4 hits (3UTR)
+ Window 13-21 : 2 hits (3UTR)
+ Window 14-22 : 4 hits (3UTR)
+ Window 15-23 : 6 hits (3UTR)
+ Window 16-24 : 8 hits (3UTR)
+ Window 17-25 : 9 hits (3UTR)
+ Window 18-26 : 6 hits (3UTR)
+ Window 19-27 : 5 hits (3UTR)
+ Window 20-28 : 3 hits (3UTR)
+ Window 22-30 : 1 hits (3UTR)
+ Window 36-44 : 1 hits (3UTR)
+ Window 37-45 : 2 hits (3UTR)
+ Window 38-46 : 1 hits (3UTR)
+ Window 41-49 : 1 hits (3UTR)
+ Window 42-50 : 2 hits (3UTR)
+ Window 43-51 : 3 hits (3UTR)
+ Window 45-53 : 1 hits (3UTR)
+ Window 46-54 : 1 hits (3UTR)
+ Window 47-55 : 2 hits (3UTR)
+ Window 49-57 : 1 hits (3UTR)
+ Window 50-58 : 1 hits (3UTR)
+ Window 51-59 : 3 hits (3UTR)
+ Window 52-60 : 1 hits (3UTR)
+ Window 53-61 : 2 hits (3UTR)
+ Window 54-62 : 1 hits (3UTR)
+ Window 55-63 : 4 hits (3UTR)
+ Window 56-64 : 4 hits (3UTR)
+ Window 58-66 : 1 hits (3UTR)
+ Window 62-70 : 1 hits (3UTR)
+ Window 66-74 : 1 hits (3UTR)
+ Window 70-78 : 1 hits (5UTR)
+ Window 71-79 : 5 hits (3UTR, 5UTR)
+ Window 72-80 : 3 hits (3UTR)
+ Window 73-81 : 2 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.8.870
+Annotation: CAMK/CAMKL family protein kinase, putative
+Total hits in workbook: 95
+Appears in 40 windows
+
+ Window 12-20 : 2 hits (3UTR)
+ Window 13-21 : 1 hits (3UTR)
+ Window 14-22 : 2 hits (5UTR, 3UTR)
+ Window 15-23 : 3 hits (3UTR, 5UTR)
+ Window 16-24 : 5 hits (3UTR, 5UTR)
+ Window 17-25 : 6 hits (3UTR, 5UTR)
+ Window 18-26 : 8 hits (3UTR, 5UTR)
+ Window 19-27 : 4 hits (3UTR)
+ Window 20-28 : 4 hits (3UTR)
+ Window 21-29 : 3 hits (3UTR)
+ Window 22-30 : 4 hits (3UTR)
+ Window 23-31 : 2 hits (3UTR)
+ Window 36-44 : 1 hits (3UTR)
+ Window 41-49 : 1 hits (3UTR)
+ Window 42-50 : 1 hits (3UTR)
+ Window 43-51 : 2 hits (5UTR, 3UTR)
+ Window 44-52 : 1 hits (3UTR)
+ Window 45-53 : 1 hits (3UTR)
+ Window 47-55 : 1 hits (3UTR)
+ Window 48-56 : 1 hits (3UTR)
+ Window 49-57 : 3 hits (3UTR)
+ Window 50-58 : 2 hits (3UTR)
+ Window 51-59 : 3 hits (3UTR)
+ Window 52-60 : 1 hits (3UTR)
+ Window 53-61 : 1 hits (3UTR)
+ Window 54-62 : 2 hits (3UTR)
+ Window 55-63 : 4 hits (3UTR)
+ Window 56-64 : 4 hits (3UTR)
+ Window 57-65 : 2 hits (3UTR)
+ Window 58-66 : 2 hits (3UTR)
+ Window 59-67 : 3 hits (3UTR)
+ Window 60-68 : 2 hits (3UTR)
+ Window 61-69 : 1 hits (3UTR)
+ Window 62-70 : 1 hits (3UTR)
+ Window 63-71 : 1 hits (3UTR)
+ Window 69-77 : 1 hits (3UTR)
+ Window 71-79 : 4 hits (3UTR)
+ Window 72-80 : 1 hits (3UTR)
+ Window 73-81 : 2 hits (5UTR, 3UTR)
+ Window 74-82 : 2 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.14080
+Annotation: cyclin 2
+Total hits in workbook: 100
+Appears in 34 windows
+
+ Window 12-20 : 3 hits (5UTR, 3UTR)
+ Window 13-21 : 3 hits (5UTR, 3UTR)
+ Window 14-22 : 3 hits (5UTR, 3UTR)
+ Window 15-23 : 2 hits (3UTR)
+ Window 16-24 : 3 hits (3UTR)
+ Window 17-25 : 3 hits (3UTR, 5UTR)
+ Window 18-26 : 5 hits (5UTR, 3UTR)
+ Window 19-27 : 5 hits (5UTR, 3UTR)
+ Window 20-28 : 1 hits (3UTR)
+ Window 22-30 : 2 hits (5UTR, 3UTR)
+ Window 23-31 : 1 hits (5UTR)
+ Window 37-45 : 1 hits (5UTR)
+ Window 42-50 : 1 hits (3UTR)
+ Window 43-51 : 2 hits (3UTR)
+ Window 47-55 : 4 hits (3UTR)
+ Window 48-56 : 3 hits (3UTR)
+ Window 49-57 : 7 hits (5UTR, 3UTR)
+ Window 50-58 : 7 hits (5UTR, 3UTR)
+ Window 51-59 : 6 hits (5UTR, 3UTR)
+ Window 52-60 : 2 hits (3UTR)
+ Window 53-61 : 6 hits (5UTR, 3UTR)
+ Window 54-62 : 6 hits (5UTR, 3UTR)
+ Window 55-63 : 5 hits (3UTR)
+ Window 56-64 : 3 hits (3UTR)
+ Window 57-65 : 3 hits (5UTR, 3UTR)
+ Window 58-66 : 1 hits (5UTR)
+ Window 59-67 : 1 hits (5UTR)
+ Window 60-68 : 1 hits (5UTR)
+ Window 61-69 : 1 hits (5UTR)
+ Window 62-70 : 1 hits (3UTR)
+ Window 70-78 : 1 hits (5UTR)
+ Window 71-79 : 1 hits (5UTR)
+ Window 72-80 : 3 hits (5UTR, 3UTR)
+ Window 73-81 : 3 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.510
+Annotation: RNA-binding protein, UBP2
+Total hits in workbook: 100
+Appears in 36 windows
+
+ Window 12-20 : 3 hits (3UTR)
+ Window 14-22 : 1 hits (3UTR)
+ Window 15-23 : 2 hits (3UTR)
+ Window 16-24 : 3 hits (3UTR)
+ Window 17-25 : 8 hits (3UTR)
+ Window 18-26 : 9 hits (3UTR)
+ Window 19-27 : 7 hits (5UTR, 3UTR)
+ Window 20-28 : 7 hits (3UTR)
+ Window 36-44 : 1 hits (3UTR)
+ Window 37-45 : 1 hits (3UTR)
+ Window 38-46 : 1 hits (3UTR)
+ Window 42-50 : 1 hits (3UTR)
+ Window 43-51 : 2 hits (3UTR)
+ Window 44-52 : 1 hits (3UTR)
+ Window 45-53 : 3 hits (3UTR)
+ Window 46-54 : 2 hits (3UTR)
+ Window 47-55 : 3 hits (3UTR)
+ Window 48-56 : 2 hits (3UTR)
+ Window 49-57 : 5 hits (3UTR)
+ Window 50-58 : 3 hits (3UTR)
+ Window 51-59 : 7 hits (3UTR)
+ Window 52-60 : 2 hits (3UTR)
+ Window 53-61 : 5 hits (3UTR)
+ Window 54-62 : 1 hits (3UTR)
+ Window 55-63 : 3 hits (3UTR)
+ Window 56-64 : 2 hits (3UTR)
+ Window 57-65 : 3 hits (3UTR)
+ Window 58-66 : 3 hits (3UTR)
+ Window 59-67 : 1 hits (3UTR)
+ Window 66-74 : 1 hits (3UTR)
+ Window 67-75 : 1 hits (3UTR)
+ Window 68-76 : 1 hits (3UTR)
+ Window 69-77 : 1 hits (3UTR)
+ Window 70-78 : 1 hits (3UTR)
+ Window 73-81 : 2 hits (3UTR)
+ Window 74-82 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.6.1790
+Annotation: hypothetical protein
+Total hits in workbook: 106
+Appears in 32 windows
+
+ Window 12-20 : 5 hits (3UTR)
+ Window 14-22 : 2 hits (3UTR)
+ Window 15-23 : 2 hits (3UTR)
+ Window 16-24 : 2 hits (3UTR)
+ Window 17-25 : 6 hits (3UTR)
+ Window 18-26 : 7 hits (3UTR)
+ Window 19-27 : 5 hits (3UTR)
+ Window 20-28 : 5 hits (3UTR)
+ Window 22-30 : 3 hits (3UTR)
+ Window 23-31 : 1 hits (3UTR)
+ Window 36-44 : 5 hits (3UTR)
+ Window 37-45 : 5 hits (3UTR)
+ Window 43-51 : 1 hits (3UTR)
+ Window 45-53 : 3 hits (3UTR)
+ Window 46-54 : 2 hits (3UTR)
+ Window 47-55 : 5 hits (3UTR)
+ Window 48-56 : 2 hits (3UTR)
+ Window 49-57 : 3 hits (3UTR)
+ Window 50-58 : 3 hits (3UTR)
+ Window 51-59 : 4 hits (3UTR)
+ Window 52-60 : 3 hits (3UTR)
+ Window 53-61 : 4 hits (3UTR)
+ Window 54-62 : 4 hits (3UTR)
+ Window 55-63 : 8 hits (3UTR)
+ Window 56-64 : 6 hits (3UTR)
+ Window 57-65 : 1 hits (3UTR)
+ Window 66-74 : 1 hits (3UTR)
+ Window 67-75 : 1 hits (3UTR)
+ Window 70-78 : 1 hits (3UTR)
+ Window 71-79 : 2 hits (3UTR)
+ Window 72-80 : 3 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.10.15310
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 112
+Appears in 41 windows
+
+ Window 12-20 : 2 hits (3UTR)
+ Window 14-22 : 1 hits (5UTR)
+ Window 15-23 : 3 hits (5UTR, 3UTR)
+ Window 16-24 : 4 hits (5UTR, 3UTR)
+ Window 17-25 : 6 hits (5UTR, 3UTR)
+ Window 18-26 : 7 hits (5UTR, 3UTR)
+ Window 19-27 : 7 hits (5UTR, 3UTR)
+ Window 20-28 : 3 hits (3UTR)
+ Window 21-29 : 3 hits (5UTR, 3UTR)
+ Window 22-30 : 3 hits (5UTR, 3UTR)
+ Window 23-31 : 3 hits (5UTR, 3UTR)
+ Window 36-44 : 3 hits (5UTR, 3UTR)
+ Window 37-45 : 2 hits (5UTR)
+ Window 39-47 : 1 hits (3UTR)
+ Window 42-50 : 1 hits (3UTR)
+ Window 43-51 : 4 hits (5UTR, 3UTR)
+ Window 44-52 : 1 hits (5UTR)
+ Window 45-53 : 2 hits (5UTR)
+ Window 46-54 : 1 hits (5UTR)
+ Window 47-55 : 2 hits (5UTR, 3UTR)
+ Window 49-57 : 4 hits (5UTR, 3UTR)
+ Window 50-58 : 1 hits (3UTR)
+ Window 51-59 : 3 hits (3UTR)
+ Window 52-60 : 3 hits (3UTR)
+ Window 53-61 : 4 hits (5UTR, 3UTR)
+ Window 54-62 : 2 hits (5UTR, 3UTR)
+ Window 55-63 : 3 hits (5UTR, 3UTR)
+ Window 56-64 : 3 hits (5UTR, 3UTR)
+ Window 57-65 : 2 hits (5UTR, 3UTR)
+ Window 58-66 : 2 hits (5UTR, 3UTR)
+ Window 59-67 : 2 hits (5UTR, 3UTR)
+ Window 60-68 : 2 hits (5UTR, 3UTR)
+ Window 61-69 : 3 hits (5UTR, 3UTR)
+ Window 62-70 : 1 hits (3UTR)
+ Window 67-75 : 1 hits (3UTR)
+ Window 68-76 : 1 hits (3UTR)
+ Window 70-78 : 1 hits (3UTR)
+ Window 71-79 : 4 hits (5UTR, 3UTR)
+ Window 72-80 : 4 hits (5UTR, 3UTR)
+ Window 73-81 : 4 hits (5UTR, 3UTR)
+ Window 74-82 : 3 hits (5UTR, 3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.3.1910
+Annotation: Histone RNA hairpin-binding protein RNA-binding domain containing protein, putative
+Total hits in workbook: 113
+Appears in 41 windows
+
+ Window 12-20 : 4 hits (3UTR)
+ Window 13-21 : 3 hits (5UTR, 3UTR)
+ Window 14-22 : 3 hits (3UTR)
+ Window 15-23 : 3 hits (3UTR)
+ Window 16-24 : 9 hits (5UTR, 3UTR)
+ Window 17-25 : 12 hits (5UTR, 3UTR)
+ Window 18-26 : 10 hits (5UTR, 3UTR)
+ Window 19-27 : 6 hits (5UTR, 3UTR)
+ Window 20-28 : 3 hits (3UTR)
+ Window 22-30 : 2 hits (3UTR)
+ Window 23-31 : 2 hits (3UTR)
+ Window 36-44 : 2 hits (3UTR)
+ Window 37-45 : 2 hits (3UTR)
+ Window 38-46 : 1 hits (3UTR)
+ Window 39-47 : 1 hits (3UTR)
+ Window 40-48 : 1 hits (3UTR)
+ Window 43-51 : 2 hits (3UTR)
+ Window 45-53 : 1 hits (3UTR)
+ Window 46-54 : 2 hits (3UTR)
+ Window 47-55 : 1 hits (3UTR)
+ Window 49-57 : 6 hits (3UTR)
+ Window 50-58 : 4 hits (3UTR)
+ Window 51-59 : 5 hits (3UTR)
+ Window 52-60 : 3 hits (3UTR)
+ Window 53-61 : 1 hits (3UTR)
+ Window 54-62 : 1 hits (3UTR)
+ Window 55-63 : 2 hits (3UTR)
+ Window 56-64 : 1 hits (3UTR)
+ Window 57-65 : 1 hits (3UTR)
+ Window 58-66 : 1 hits (3UTR)
+ Window 60-68 : 1 hits (3UTR)
+ Window 61-69 : 1 hits (3UTR)
+ Window 62-70 : 3 hits (3UTR)
+ Window 63-71 : 1 hits (3UTR)
+ Window 66-74 : 1 hits (3UTR)
+ Window 67-75 : 1 hits (3UTR)
+ Window 70-78 : 1 hits (3UTR)
+ Window 71-79 : 1 hits (3UTR)
+ Window 72-80 : 1 hits (3UTR)
+ Window 73-81 : 5 hits (3UTR)
+ Window 74-82 : 2 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.12130
+Annotation: hypothetical protein
+Total hits in workbook: 135
+Appears in 41 windows
+
+ Window 12-20 : 3 hits (5UTR)
+ Window 13-21 : 1 hits (5UTR)
+ Window 14-22 : 3 hits (5UTR)
+ Window 15-23 : 6 hits (5UTR)
+ Window 16-24 : 7 hits (5UTR, 3UTR)
+ Window 17-25 : 11 hits (5UTR, 3UTR)
+ Window 18-26 : 7 hits (5UTR, 3UTR)
+ Window 19-27 : 4 hits (5UTR, 3UTR)
+ Window 20-28 : 4 hits (5UTR, 3UTR)
+ Window 21-29 : 1 hits (5UTR)
+ Window 22-30 : 5 hits (5UTR, 3UTR)
+ Window 23-31 : 2 hits (5UTR)
+ Window 39-47 : 1 hits (5UTR)
+ Window 40-48 : 1 hits (5UTR)
+ Window 41-49 : 1 hits (5UTR)
+ Window 42-50 : 1 hits (5UTR)
+ Window 43-51 : 4 hits (5UTR)
+ Window 46-54 : 2 hits (5UTR)
+ Window 47-55 : 4 hits (5UTR)
+ Window 48-56 : 3 hits (5UTR)
+ Window 49-57 : 7 hits (5UTR)
+ Window 50-58 : 4 hits (5UTR)
+ Window 51-59 : 7 hits (5UTR)
+ Window 52-60 : 7 hits (5UTR)
+ Window 53-61 : 6 hits (5UTR)
+ Window 54-62 : 3 hits (5UTR)
+ Window 55-63 : 5 hits (5UTR)
+ Window 56-64 : 4 hits (5UTR)
+ Window 57-65 : 1 hits (5UTR)
+ Window 58-66 : 1 hits (5UTR)
+ Window 59-67 : 2 hits (5UTR)
+ Window 60-68 : 2 hits (5UTR)
+ Window 61-69 : 3 hits (5UTR)
+ Window 62-70 : 1 hits (5UTR)
+ Window 63-71 : 1 hits (5UTR)
+ Window 69-77 : 1 hits (5UTR)
+ Window 70-78 : 1 hits (5UTR)
+ Window 71-79 : 1 hits (3UTR)
+ Window 72-80 : 4 hits (5UTR, 3UTR)
+ Window 73-81 : 2 hits (5UTR)
+ Window 74-82 : 1 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.6.690
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 153
+Appears in 43 windows
+
+ Window 12-20 : 6 hits (3UTR)
+ Window 13-21 : 3 hits (3UTR)
+ Window 14-22 : 5 hits (3UTR)
+ Window 15-23 : 7 hits (3UTR)
+ Window 16-24 : 8 hits (3UTR)
+ Window 17-25 : 7 hits (3UTR)
+ Window 18-26 : 8 hits (3UTR)
+ Window 19-27 : 4 hits (3UTR)
+ Window 20-28 : 3 hits (3UTR)
+ Window 21-29 : 1 hits (3UTR)
+ Window 22-30 : 2 hits (3UTR)
+ Window 36-44 : 5 hits (3UTR)
+ Window 37-45 : 5 hits (3UTR)
+ Window 38-46 : 1 hits (3UTR)
+ Window 39-47 : 1 hits (3UTR)
+ Window 40-48 : 1 hits (3UTR)
+ Window 41-49 : 1 hits (3UTR)
+ Window 42-50 : 2 hits (3UTR)
+ Window 43-51 : 3 hits (3UTR)
+ Window 44-52 : 1 hits (3UTR)
+ Window 45-53 : 2 hits (3UTR)
+ Window 46-54 : 2 hits (3UTR)
+ Window 47-55 : 8 hits (3UTR)
+ Window 48-56 : 2 hits (3UTR)
+ Window 49-57 : 5 hits (3UTR)
+ Window 50-58 : 4 hits (3UTR)
+ Window 51-59 : 5 hits (3UTR)
+ Window 52-60 : 5 hits (3UTR)
+ Window 53-61 : 6 hits (3UTR)
+ Window 54-62 : 5 hits (3UTR)
+ Window 55-63 : 7 hits (3UTR)
+ Window 56-64 : 9 hits (3UTR)
+ Window 57-65 : 3 hits (3UTR)
+ Window 58-66 : 1 hits (3UTR)
+ Window 59-67 : 1 hits (3UTR)
+ Window 61-69 : 2 hits (3UTR)
+ Window 62-70 : 3 hits (3UTR)
+ Window 63-71 : 2 hits (3UTR)
+ Window 64-72 : 1 hits (3UTR)
+ Window 71-79 : 3 hits (3UTR)
+ Window 72-80 : 1 hits (3UTR)
+ Window 73-81 : 1 hits (3UTR)
+ Window 74-82 : 1 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.8.910
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 161
+Appears in 42 windows
+
+ Window 12-20 : 14 hits (3UTR)
+ Window 13-21 : 2 hits (3UTR)
+ Window 14-22 : 4 hits (3UTR)
+ Window 15-23 : 8 hits (3UTR)
+ Window 16-24 : 10 hits (3UTR)
+ Window 17-25 : 12 hits (3UTR)
+ Window 18-26 : 9 hits (3UTR)
+ Window 19-27 : 5 hits (3UTR)
+ Window 20-28 : 3 hits (3UTR)
+ Window 22-30 : 2 hits (3UTR)
+ Window 23-31 : 1 hits (3UTR)
+ Window 36-44 : 2 hits (5UTR, 3UTR)
+ Window 37-45 : 3 hits (3UTR)
+ Window 38-46 : 1 hits (3UTR)
+ Window 41-49 : 1 hits (3UTR)
+ Window 42-50 : 2 hits (3UTR)
+ Window 43-51 : 6 hits (3UTR)
+ Window 44-52 : 2 hits (3UTR)
+ Window 45-53 : 3 hits (3UTR)
+ Window 46-54 : 5 hits (3UTR)
+ Window 47-55 : 5 hits (3UTR)
+ Window 48-56 : 4 hits (3UTR)
+ Window 49-57 : 3 hits (3UTR)
+ Window 50-58 : 1 hits (3UTR)
+ Window 51-59 : 5 hits (3UTR)
+ Window 52-60 : 3 hits (3UTR)
+ Window 53-61 : 4 hits (3UTR)
+ Window 54-62 : 4 hits (3UTR)
+ Window 55-63 : 6 hits (3UTR)
+ Window 56-64 : 4 hits (3UTR)
+ Window 57-65 : 1 hits (3UTR)
+ Window 60-68 : 2 hits (3UTR)
+ Window 61-69 : 4 hits (3UTR)
+ Window 62-70 : 1 hits (3UTR)
+ Window 63-71 : 1 hits (3UTR)
+ Window 64-72 : 1 hits (3UTR)
+ Window 69-77 : 2 hits (3UTR)
+ Window 70-78 : 2 hits (3UTR)
+ Window 71-79 : 2 hits (3UTR)
+ Window 72-80 : 5 hits (3UTR)
+ Window 73-81 : 4 hits (3UTR)
+ Window 74-82 : 2 hits (3UTR)
+
+----------------------------------------------------
+
+Gene: Tb11.v5.0884
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 168
+Appears in 17 windows
+
+ Window 12-20 : 1 hits (5UTR)
+ Window 13-21 : 3 hits (5UTR)
+ Window 14-22 : 4 hits (5UTR)
+ Window 15-23 : 2 hits (5UTR)
+ Window 16-24 : 28 hits (5UTR)
+ Window 19-27 : 1 hits (5UTR)
+ Window 22-30 : 1 hits (5UTR)
+ Window 23-31 : 1 hits (5UTR)
+ Window 48-56 : 1 hits (5UTR)
+ Window 57-65 : 20 hits (5UTR)
+ Window 58-66 : 21 hits (5UTR)
+ Window 59-67 : 19 hits (5UTR)
+ Window 60-68 : 20 hits (5UTR)
+ Window 61-69 : 21 hits (5UTR)
+ Window 62-70 : 20 hits (5UTR)
+ Window 72-80 : 2 hits (5UTR)
+ Window 73-81 : 3 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.11.16550
+Annotation: Zinc finger protein, C3H1 type-like
+Total hits in workbook: 202
+Appears in 41 windows
+
+ Window 12-20 : 8 hits (3UTR)
+ Window 13-21 : 2 hits (3UTR)
+ Window 14-22 : 5 hits (5UTR, 3UTR)
+ Window 15-23 : 7 hits (5UTR, 3UTR)
+ Window 16-24 : 9 hits (5UTR, 3UTR)
+ Window 17-25 : 18 hits (5UTR, 3UTR)
+ Window 18-26 : 18 hits (5UTR, 3UTR)
+ Window 19-27 : 10 hits (5UTR, 3UTR)
+ Window 20-28 : 7 hits (5UTR, 3UTR)
+ Window 21-29 : 3 hits (3UTR)
+ Window 22-30 : 3 hits (3UTR)
+ Window 36-44 : 4 hits (3UTR)
+ Window 37-45 : 2 hits (3UTR)
+ Window 40-48 : 1 hits (3UTR)
+ Window 41-49 : 2 hits (3UTR)
+ Window 42-50 : 3 hits (3UTR)
+ Window 43-51 : 8 hits (3UTR)
+ Window 44-52 : 3 hits (3UTR)
+ Window 45-53 : 1 hits (3UTR)
+ Window 46-54 : 3 hits (3UTR)
+ Window 47-55 : 7 hits (3UTR)
+ Window 48-56 : 2 hits (3UTR)
+ Window 49-57 : 7 hits (3UTR)
+ Window 50-58 : 3 hits (3UTR)
+ Window 51-59 : 3 hits (3UTR)
+ Window 52-60 : 3 hits (3UTR)
+ Window 53-61 : 5 hits (3UTR)
+ Window 54-62 : 4 hits (3UTR)
+ Window 55-63 : 8 hits (3UTR)
+ Window 56-64 : 9 hits (5UTR, 3UTR)
+ Window 57-65 : 6 hits (5UTR, 3UTR)
+ Window 58-66 : 3 hits (5UTR, 3UTR)
+ Window 59-67 : 1 hits (3UTR)
+ Window 61-69 : 2 hits (3UTR)
+ Window 62-70 : 1 hits (3UTR)
+ Window 63-71 : 1 hits (3UTR)
+ Window 64-72 : 1 hits (3UTR)
+ Window 71-79 : 2 hits (5UTR, 3UTR)
+ Window 72-80 : 4 hits (5UTR, 3UTR)
+ Window 73-81 : 7 hits (5UTR, 3UTR)
+ Window 74-82 : 6 hits (5UTR, 3UTR)
+
+----------------------------------------------------
+
+Gene: Tb11.v5.0657
+Annotation: hypothetical protein, conserved
+Total hits in workbook: 232
+Appears in 47 windows
+
+ Window 12-20 : 11 hits (5UTR)
+ Window 13-21 : 5 hits (5UTR)
+ Window 14-22 : 12 hits (5UTR)
+ Window 15-23 : 13 hits (5UTR)
+ Window 16-24 : 17 hits (5UTR)
+ Window 17-25 : 14 hits (5UTR)
+ Window 18-26 : 16 hits (5UTR)
+ Window 19-27 : 11 hits (5UTR)
+ Window 20-28 : 9 hits (5UTR)
+ Window 21-29 : 1 hits (5UTR)
+ Window 22-30 : 8 hits (5UTR)
+ Window 23-31 : 5 hits (5UTR)
+ Window 36-44 : 4 hits (5UTR)
+ Window 37-45 : 5 hits (5UTR)
+ Window 38-46 : 6 hits (5UTR)
+ Window 39-47 : 2 hits (5UTR)
+ Window 40-48 : 2 hits (5UTR)
+ Window 42-50 : 4 hits (5UTR)
+ Window 43-51 : 4 hits (5UTR)
+ Window 44-52 : 3 hits (5UTR)
+ Window 45-53 : 2 hits (5UTR)
+ Window 47-55 : 3 hits (5UTR)
+ Window 48-56 : 1 hits (5UTR)
+ Window 49-57 : 2 hits (5UTR)
+ Window 50-58 : 1 hits (5UTR)
+ Window 51-59 : 1 hits (5UTR)
+ Window 52-60 : 1 hits (5UTR)
+ Window 53-61 : 2 hits (5UTR)
+ Window 54-62 : 3 hits (5UTR)
+ Window 55-63 : 5 hits (5UTR)
+ Window 56-64 : 5 hits (5UTR)
+ Window 57-65 : 1 hits (5UTR)
+ Window 58-66 : 1 hits (5UTR)
+ Window 59-67 : 1 hits (5UTR)
+ Window 60-68 : 4 hits (5UTR)
+ Window 61-69 : 5 hits (5UTR)
+ Window 62-70 : 4 hits (5UTR)
+ Window 64-72 : 1 hits (5UTR)
+ Window 66-74 : 1 hits (5UTR)
+ Window 67-75 : 1 hits (5UTR)
+ Window 68-76 : 2 hits (5UTR)
+ Window 69-77 : 3 hits (5UTR)
+ Window 70-78 : 3 hits (5UTR)
+ Window 71-79 : 4 hits (5UTR)
+ Window 72-80 : 11 hits (5UTR)
+ Window 73-81 : 7 hits (5UTR)
+ Window 74-82 : 5 hits (5UTR)
+
+----------------------------------------------------
+
+Gene: Tb927.1.40
+Annotation: hypothetical protein
+Total hits in workbook: 750
+Appears in 18 windows
+
+ Window 12-20 : 29 hits (5UTR)
+ Window 14-22 : 35 hits (5UTR)
+ Window 15-23 : 1 hits (5UTR)
+ Window 17-25 : 2 hits (5UTR)
+ Window 18-26 : 2 hits (5UTR)
+ Window 22-30 : 1 hits (5UTR)
+ Window 38-46 : 1 hits (5UTR)
+ Window 48-56 : 1 hits (5UTR)
+ Window 49-57 : 1 hits (5UTR)
+ Window 55-63 : 1 hits (5UTR)
+ Window 56-64 : 2 hits (5UTR)
+ Window 57-65 : 1 hits (5UTR)
+ Window 68-76 : 1 hits (5UTR)
+ Window 69-77 : 1 hits (5UTR)
+ Window 70-78 : 3 hits (5UTR)
+ Window 71-79 : 289 hits (5UTR)
+ Window 72-80 : 288 hits (5UTR)
+ Window 73-81 : 91 hits (5UTR)
+
+----------------------------------------------------
+

@@ -1,8 +1,7 @@
 # Purpose: registry of every DEG signature used by this pipeline, and the
 #   loaded, validated, normalized comparison objects built from it.
 # Inputs: UP/DOWN .xlsx files under DEG_ROOT/{BSF,PCF}/<contrast>/, as
-#   defined in DEG_REGISTRY below. The PCF KO row points at BIU/ only --
-#   the WIS-era KO dataset must never be used.
+#   defined in DEG_REGISTRY below.
 # Outputs: none written to disk. Defines DEG_REGISTRY and LOADED (list of
 #   comparison objects keyed by the names in DEG_REGISTRY).
 # Required packages: readxl (via 00_config.R).
@@ -31,12 +30,6 @@ DEG_REGISTRY <- list(
   PCF_M17_vs_WT = list(
     up   = file.path(DEG_ROOT, "PCF", "M17 vs WT", "OE_mut17_vs_WT_UP_with_annotations.xlsx"),
     down = file.path(DEG_ROOT, "PCF", "M17 vs WT", "OE_mut17_vs_WT_DOWN_with_annotations.xlsx")
-  ),
-  # Authoritative PCF KO dataset: BIU only. The WIS-era dataset
-  # (DEG_ROOT/PCF/KO vs 2913Cas9/WIS/) must never be used here.
-  PCF_KO_vs_Cas9_BIU = list(
-    up   = file.path(DEG_ROOT, "PCF", "KO vs 2913Cas9", "BIU", "Oct2025_KO_vs_Mar25_2913Cas9-results_UP.xlsx"),
-    down = file.path(DEG_ROOT, "PCF", "KO vs 2913Cas9", "BIU", "Oct2025_KO_vs_Mar25_2913Cas9-results_DOWN.xlsx")
   ),
   BSF_OE_vs_WT  = list(
     up   = file.path(DEG_ROOT, "BSF", "OE vs WT", "Feb26_OE_vs_WT-results_UP.xlsx"),

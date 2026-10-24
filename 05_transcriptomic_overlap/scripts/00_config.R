@@ -17,7 +17,7 @@ suppressPackageStartupMessages({
 })
 
 # Repository layout: this script lives at <repo>/scripts/00_config.R, where
-# <repo> is 04_transcriptomic_overlap. 02_differential_expression is
+# <repo> is 05_transcriptomic_overlap. 02_differential_expression is
 # expected to be a sibling of <repo> (i.e. <repo>/../02_differential_expression),
 # matching how the supplementary-code repository is organized. Both roots
 # can be overridden with environment variables for use outside that layout.
@@ -44,11 +44,9 @@ COL_UP   <- "#009E73"
 COL_DOWN <- "#D55E00"
 COL_SET  <- c("#0072B2", "#E69F00", "#009E73", "#CC79A7", "#56B4E9", "#D55E00")
 
-# DE significance threshold already applied when the UP/DOWN input files
-# were produced (padj < 0.05, |log2FoldChange| >= log2(1.5)); recorded here
-# for the documentation/master-summary sheets, not re-applied by this
-# pipeline.
-DE_THRESHOLD_NOTE <- "padj < 0.05 and |log2FoldChange| >= log2(1.5) (approx. 0.585); already applied in the source UP/DOWN files, not re-filtered here."
+# The DEG-generation code is not verified here; this pipeline uses the
+# existing UP/DOWN input lists without applying additional filtering.
+DE_THRESHOLD_NOTE <- "Existing UP/DOWN input lists were used without additional filtering."
 
 REQUIRED_COLS <- c("gene", "Annotation", "log2FoldChange", "padj")
 
@@ -62,7 +60,7 @@ ANNOTATION_COL_VARIANTS <- c("annotation", "annotations", "annnotation", "annnot
 # The SnoGrumpy locus itself is excluded from every overlap: its own
 # differential expression only confirms a perturbation altered SnoGrumpy
 # abundance as designed, not a downstream transcriptional response, and
-# would trivially appear "reciprocal" or "shared" in any OE/KO comparison.
+# would trivially appear "reciprocal" or "shared" in an overlap.
 SNOGRUMPY_ID <- "snoGrumpy"
 
 # Trim whitespace and strip "prefix:"/"|suffix" decorations seen in some

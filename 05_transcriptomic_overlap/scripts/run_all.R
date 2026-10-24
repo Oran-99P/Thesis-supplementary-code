@@ -10,6 +10,9 @@
 # Usage:
 #   cd <repo>/scripts && Rscript run_all.R
 #   (or from any directory: Rscript /path/to/<repo>/scripts/run_all.R)
+# Optional recoloring (run separately from <repo>/scripts):
+#   Rscript 07_recolor_three_way.R
+#   Rscript 08_recolor_pairwise.R
 
 .args <- commandArgs(trailingOnly = FALSE)
 .file <- sub("^--file=", "", grep("^--file=", .args, value = TRUE))

@@ -11,7 +11,7 @@
 # Outputs: figures_not_pushed_to_git/{PCF,BSF}/recolored/
 #   00_supplementary_3way_M15_M16_M17_vs_WT_{UP,DOWN}_recolored.{pdf,png,svg}
 # Required packages: as in 00_config.R.
-# Usage: /usr/bin/Rscript 04_transcriptomic_overlap/scripts/07_recolor_three_way.R
+# Usage: Rscript scripts/07_recolor_three_way.R (from 05_transcriptomic_overlap)
 
 if (!exists("SCRIPTS_DIR")) {
   .args <- commandArgs(trailingOnly = FALSE)

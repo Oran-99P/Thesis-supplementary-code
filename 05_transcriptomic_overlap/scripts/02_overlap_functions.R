@@ -264,13 +264,11 @@ draw_two_set_panel <- function(setA, setB, nameA, nameB, colA, colB, title, alph
   popViewport(2)
 }
 
-# One figure per pairwise comparison: a 2x2 grid of two-set Venn diagrams
-# -- same-direction overlap (A-UP/B-UP, A-DOWN/B-DOWN) in the top row,
-# reciprocal overlap (A-UP/B-DOWN, A-DOWN/B-UP) in the bottom row -- so
-# same-direction and reciprocal relationships are never combined into one
-# ambiguous shape. This overlays two independently computed DEG
-# signatures; it is not a direct DESeq2 comparison between the two
-# underlying biological groups.
+# One figure per pairwise comparison: same-direction UP/UP and DOWN/DOWN
+# two-set diagrams side by side. Opposite-direction categories are retained
+# in the calculations and workbooks, but are not plotted. This overlays
+# two independently computed DEG signatures; it is not a direct DESeq2
+# comparison between the two underlying biological groups.
 #
 # Circle area is drawn proportional to each set's real gene count (via
 # eulerr::euler(), which fits circle/overlap areas exactly for two-set
@@ -310,12 +308,11 @@ make_pairwise_figure <- function(compA, compB, labelA, labelB, path_no_ext,
     width_chars = 55
   )
 
-  # A dedicated title row (row 1) keeps the overall title from overlapping
-  # the panels' own "main" text, which eulerr draws near the top of each
-  # panel's own viewport (rows 2-3).
+  # A dedicated title row keeps the overall title from overlapping the
+  # panels' own titles.
   render <- function() {
     grid.newpage()
-    pushViewport(viewport(layout = grid.layout(3, 2, heights = unit(c(0.16, 0.42, 0.42), "npc"))))
+    pushViewport(viewport(layout = grid.layout(2, 2, heights = unit(c(0.16, 0.84), "npc"))))
     vp <- function(r, c) viewport(layout.pos.row = r, layout.pos.col = c)
 
     pushViewport(viewport(layout.pos.row = 1, layout.pos.col = 1:2))
@@ -329,20 +326,14 @@ make_pairwise_figure <- function(compA, compB, labelA, labelB, path_no_ext,
 
     pushViewport(vp(2, 1)); pushViewport(inset())
     draw_panel(a_up, b_up, paste0(labelA, " UP"), paste0(labelB, " UP"),
-                cols[["A_UP"]], cols[["B_UP"]], "Same direction: UP / UP"); popViewport(2)
+                cols[["A_UP"]], cols[["B_UP"]], "UP / UP"); popViewport(2)
     pushViewport(vp(2, 2)); pushViewport(inset())
     draw_panel(a_down, b_down, paste0(labelA, " DOWN"), paste0(labelB, " DOWN"),
-                cols[["A_DOWN"]], cols[["B_DOWN"]], "Same direction: DOWN / DOWN"); popViewport(2)
-    pushViewport(vp(3, 1)); pushViewport(inset())
-    draw_panel(a_up, b_down, paste0(labelA, " UP"), paste0(labelB, " DOWN"),
-                cols[["A_UP"]], cols[["B_DOWN"]], "Reciprocal: UP / DOWN"); popViewport(2)
-    pushViewport(vp(3, 2)); pushViewport(inset())
-    draw_panel(a_down, b_up, paste0(labelA, " DOWN"), paste0(labelB, " UP"),
-                cols[["A_DOWN"]], cols[["B_UP"]], "Reciprocal: DOWN / UP"); popViewport(2)
+                cols[["A_DOWN"]], cols[["B_DOWN"]], "DOWN / DOWN"); popViewport(2)
   }
-  pdf(paste0(path_no_ext, ".pdf"), width = 8, height = 8.8); render(); dev.off()
-  png(paste0(path_no_ext, ".png"), width = 8, height = 8.8, units = "in", res = 300); render(); dev.off()
-  svg(paste0(path_no_ext, ".svg"), width = 8, height = 8.8); render(); dev.off()
+  pdf(paste0(path_no_ext, ".pdf"), width = 8, height = 4.8); render(); dev.off()
+  png(paste0(path_no_ext, ".png"), width = 8, height = 4.8, units = "in", res = 300); render(); dev.off()
+  svg(paste0(path_no_ext, ".svg"), width = 8, height = 4.8); render(); dev.off()
   invisible(paste0(path_no_ext, c(".pdf", ".png", ".svg")))
 }
 

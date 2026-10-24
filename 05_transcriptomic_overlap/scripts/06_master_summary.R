@@ -79,7 +79,7 @@ build_master_summary <- function(stage, results, registry_keys) {
   out_path
 }
 
-pcf_keys <- c("PCF_OE_vs_WT", "PCF_M15_vs_WT", "PCF_M16_vs_WT", "PCF_M17_vs_WT", "PCF_KO_vs_Cas9_BIU")
+pcf_keys <- c("PCF_OE_vs_WT", "PCF_M15_vs_WT", "PCF_M16_vs_WT", "PCF_M17_vs_WT")
 bsf_keys <- c("BSF_OE_vs_WT", "BSF_M15_vs_WT", "BSF_M16_vs_WT", "BSF_M17_vs_WT",
               "BSF_M15_vs_OE", "BSF_M16_vs_OE", "BSF_M17_vs_OE")
 

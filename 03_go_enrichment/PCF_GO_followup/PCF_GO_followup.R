@@ -24,7 +24,10 @@ fig_dir  <- file.path(v3_dir, "Figures_GO")
 db_dir   <- file.path(v3_dir, "GO_Analysis_DB")
 de_dir   <- file.path(repo_dir, "02_differential_expression", "PCF")
 v2_fig   <- file.path(v3_dir, "..", "03_go_enrichment_v2", "Figures_GO_v3")   # previous (merged-ID) figure tables
-gff_file <- "/home/user/oranpo/Tbrucei/gff/TriTrypDB-68_TbruceiTREU927.gff"
+gff_file <- Sys.getenv("TBRUCEI_GFF", unset = "")
+if (!nzchar(gff_file) || !file.exists(gff_file)) {
+  stop("Set TBRUCEI_GFF to the TriTrypDB-68 GFF file.")
+}
 log_file <- file.path(out_dir, "run.log"); xlsx_out <- file.path(out_dir, "PCF_GO_followup.xlsx")
 md_out   <- file.path(out_dir, "PCF_GO_followup_report.md")
 writeLines(character(0), log_file)

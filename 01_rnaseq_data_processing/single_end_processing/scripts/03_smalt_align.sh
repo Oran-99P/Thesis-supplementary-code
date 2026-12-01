@@ -8,17 +8,16 @@
 # Dependencies: smalt 0.7.6, samtools 1.6
 # Usage: ./03_smalt_align.sh <DATASET_BASE>
 #
-# Reference: TriTrypDB release 68 T. brucei TREU927 genome, SMALT index
-# prefix /home/user/oranpo/Tbrucei/databases/SMALT/triTrypDB68 -- confirmed
-# identical in both the December 2025 and February 2026 executed scripts.
+# Reference: TriTrypDB release 68 T. brucei TREU927 genome, supplied as
+# a SMALT index prefix through SMALT_INDEX.
 
 set -euo pipefail
 
 DATASET_BASE="${1:?Usage: $0 <DATASET_BASE>}"
 
-SMALT=${SMALT:-/home/private/packages/smalt-0.7.6-bin/smalt_x86_64}
-SAMTOOLS=${SAMTOOLS:-/home/private/packages/samtools-1.6/samtools}
-SMALT_INDEX=${SMALT_INDEX:-/home/user/oranpo/Tbrucei/databases/SMALT/triTrypDB68}
+SMALT=${SMALT:-smalt}
+SAMTOOLS=${SAMTOOLS:-samtools}
+SMALT_INDEX=${SMALT_INDEX:?Set SMALT_INDEX to the release-68 SMALT index prefix}
 JOBS=${JOBS:-5}
 THREADS=${THREADS:-16}
 
@@ -26,8 +25,8 @@ UMI_DIR="$DATASET_BASE/01_UMI_tagged_fastq"
 ALN_DIR="$DATASET_BASE/02_smalt68_bam"
 LOG_DIR="$DATASET_BASE/logs/03_smalt_align"
 
-[[ -x "$SMALT" ]] || { echo "ERROR: smalt not executable: $SMALT" >&2; exit 1; }
-[[ -x "$SAMTOOLS" ]] || { echo "ERROR: samtools not executable: $SAMTOOLS" >&2; exit 1; }
+command -v "$SMALT" >/dev/null 2>&1 || { echo "ERROR: smalt not found: $SMALT" >&2; exit 1; }
+command -v "$SAMTOOLS" >/dev/null 2>&1 || { echo "ERROR: samtools not found: $SAMTOOLS" >&2; exit 1; }
 [[ -f "${SMALT_INDEX}.sma" && -f "${SMALT_INDEX}.smi" ]] || {
   echo "ERROR: SMALT index not found at ${SMALT_INDEX}.sma/.smi" >&2; exit 1; }
 [[ -d "$UMI_DIR" ]] || { echo "ERROR: UMI-tagged fastq directory not found: $UMI_DIR" >&2; exit 1; }

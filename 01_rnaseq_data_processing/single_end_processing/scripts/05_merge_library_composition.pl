@@ -13,7 +13,7 @@ use warnings;
 
 my %hash = ();
 my %libs = ();
-my $SAMTOOLS = $ENV{SAMTOOLS} // "/home/private/packages/samtools-1.6/samtools";
+my $SAMTOOLS = $ENV{SAMTOOLS} // "samtools";
 
 my $path     = $ARGV[0] // '';
 my $bam_base = $ARGV[1] // '';

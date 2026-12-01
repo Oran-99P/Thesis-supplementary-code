@@ -15,20 +15,27 @@ suppressPackageStartupMessages({
 # FILES
 # =========================================================
 
-base_folder <- "C:/Users/p8ora/OneDrive/שולחן העבודה/bioinformatics/שנה ד/Labbing/Grumpy/Grumpy_WIS_BSF/OE vs M15/anti_sense"
+script_arg <- grep("^--file=", commandArgs(trailingOnly = FALSE), value = TRUE)
+if (length(script_arg) != 1) stop("Run this script with Rscript.")
+script_dir <- dirname(normalizePath(sub("^--file=", "", script_arg)))
+analysis_dir <- normalizePath(file.path(script_dir, ".."))
+base_folder <- file.path(analysis_dir, "results")
 
-input_xlsx <- file.path(
-  base_folder,
-  "M15_vs_OE_sig_genes.xlsx"
+input_xlsx <- file.path(analysis_dir, "input", "M15_vs_OE_sig_genes.XLSX")
+
+required_path <- function(name) {
+  path <- Sys.getenv(name, unset = "")
+  if (!nzchar(path) || !file.exists(path)) {
+    stop("Set ", name, " to an existing reference file.")
+  }
+  path
+}
+genome_fasta_path <- required_path("TBRUCEI_GENOME")
+bed_path <- required_path("TBRUCEI_BED")
+gff_path <- required_path("TBRUCEI_GFF")
+deltaG_mapping_file <- file.path(
+  analysis_dir, "results", "files", "RNAduplex_deltaG_mapping.xlsx"
 )
-
-genome_fasta_path <- "C:/Users/p8ora/OneDrive/שולחן העבודה/bioinformatics/שנה ד/Labbing/Grumpy/Gumpy_BIU_PCF/OE PCF vs mut/DESeq2_results_mutants_vsWT-Oct25/Results_OE+mut15/TriTrypDB-68_TbruceiTREU927_Genome.fasta"
-
-bed_path <- "C:/Users/p8ora/OneDrive/שולחן העבודה/bioinformatics/שנה ד/Labbing/Grumpy/Gumpy_BIU_PCF/OE PCF vs mut/DESeq2_results_mutants_vsWT-Oct25/Results_OE+mut15/genes_v68.sorted.bed"
-
-gff_path <- "C:/Users/p8ora/OneDrive/שולחן העבודה/bioinformatics/שנה ד/Labbing/Grumpy/Gumpy_BIU_PCF/OE PCF vs mut/DESeq2_results_mutants_vsWT-Oct25/Results_OE+mut15/TriTrypDB_mRNAonly.gff3"
-
-deltaG_mapping_file <- "C:/Users/p8ora/OneDrive/שולחן העבודה/bioinformatics/שנה ד/Labbing/Grumpy/anti sense PCF BSF/BSF PCF/RNAduplex_deltaG_mapping.xlsx"
 
 
 # =========================================================

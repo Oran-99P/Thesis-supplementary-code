@@ -1,16 +1,16 @@
 {
-    "report_multiqc_command": "/home/user/oranpo/.local/lib/python3.9/site-packages/multiqc/__main__.py qc_reports_new/Grumpy_PCF_KO_Oct2025/fastqc qc_reports_new/2913Cas9_March2025/fastqc -o qc_reports_new/multiqc -n multiqc_report_Grumpy_KO_vs_2913Cas9",
+    "report_multiqc_command": "multiqc qc_reports_new/Grumpy_PCF_KO_Oct2025/fastqc qc_reports_new/2913Cas9_March2025/fastqc -o qc_reports_new/multiqc -n multiqc_report_Grumpy_KO_vs_2913Cas9",
     "report_data_sources": {
         "FastQC": {
             "all_sections": {
-                "2913_CAS9_R1_PolyA_25mar2025_S1_L001_R1_001": "/home/user/oranpo/thesis/01_rnaseq_data_processing/paired_end_processing/qc_reports_new/2913Cas9_March2025/fastqc/2913_CAS9_R1_PolyA_25mar2025_S1_L001_R1_001_fastqc.zip",
-                "2913_CAS9_R1_PolyA_25mar2025_S1_L001_R2_001": "/home/user/oranpo/thesis/01_rnaseq_data_processing/paired_end_processing/qc_reports_new/2913Cas9_March2025/fastqc/2913_CAS9_R1_PolyA_25mar2025_S1_L001_R2_001_fastqc.zip",
-                "2913_CAS9_R2_PolyA_25mar2025_S2_L001_R1_001": "/home/user/oranpo/thesis/01_rnaseq_data_processing/paired_end_processing/qc_reports_new/2913Cas9_March2025/fastqc/2913_CAS9_R2_PolyA_25mar2025_S2_L001_R1_001_fastqc.zip",
-                "2913_CAS9_R2_PolyA_25mar2025_S2_L001_R2_001": "/home/user/oranpo/thesis/01_rnaseq_data_processing/paired_end_processing/qc_reports_new/2913Cas9_March2025/fastqc/2913_CAS9_R2_PolyA_25mar2025_S2_L001_R2_001_fastqc.zip",
-                "Grumpy_PCF_KO_R1_21oct2025_S3_L001_R1_001": "/home/user/oranpo/thesis/01_rnaseq_data_processing/paired_end_processing/qc_reports_new/Grumpy_PCF_KO_Oct2025/fastqc/Grumpy_PCF_KO_R1_21oct2025_S3_L001_R1_001_fastqc.zip",
-                "Grumpy_PCF_KO_R1_21oct2025_S3_L001_R2_001": "/home/user/oranpo/thesis/01_rnaseq_data_processing/paired_end_processing/qc_reports_new/Grumpy_PCF_KO_Oct2025/fastqc/Grumpy_PCF_KO_R1_21oct2025_S3_L001_R2_001_fastqc.zip",
-                "Grumpy_PCF_KO_R2_21oct2025_S4_L001_R1_001": "/home/user/oranpo/thesis/01_rnaseq_data_processing/paired_end_processing/qc_reports_new/Grumpy_PCF_KO_Oct2025/fastqc/Grumpy_PCF_KO_R2_21oct2025_S4_L001_R1_001_fastqc.zip",
-                "Grumpy_PCF_KO_R2_21oct2025_S4_L001_R2_001": "/home/user/oranpo/thesis/01_rnaseq_data_processing/paired_end_processing/qc_reports_new/Grumpy_PCF_KO_Oct2025/fastqc/Grumpy_PCF_KO_R2_21oct2025_S4_L001_R2_001_fastqc.zip"
+                "2913_CAS9_R1_PolyA_25mar2025_S1_L001_R1_001": "./01_rnaseq_data_processing/pair_end_processing/qc_reports_new/2913Cas9_March2025/fastqc/2913_CAS9_R1_PolyA_25mar2025_S1_L001_R1_001_fastqc.zip",
+                "2913_CAS9_R1_PolyA_25mar2025_S1_L001_R2_001": "./01_rnaseq_data_processing/pair_end_processing/qc_reports_new/2913Cas9_March2025/fastqc/2913_CAS9_R1_PolyA_25mar2025_S1_L001_R2_001_fastqc.zip",
+                "2913_CAS9_R2_PolyA_25mar2025_S2_L001_R1_001": "./01_rnaseq_data_processing/pair_end_processing/qc_reports_new/2913Cas9_March2025/fastqc/2913_CAS9_R2_PolyA_25mar2025_S2_L001_R1_001_fastqc.zip",
+                "2913_CAS9_R2_PolyA_25mar2025_S2_L001_R2_001": "./01_rnaseq_data_processing/pair_end_processing/qc_reports_new/2913Cas9_March2025/fastqc/2913_CAS9_R2_PolyA_25mar2025_S2_L001_R2_001_fastqc.zip",
+                "Grumpy_PCF_KO_R1_21oct2025_S3_L001_R1_001": "./01_rnaseq_data_processing/pair_end_processing/qc_reports_new/Grumpy_PCF_KO_Oct2025/fastqc/Grumpy_PCF_KO_R1_21oct2025_S3_L001_R1_001_fastqc.zip",
+                "Grumpy_PCF_KO_R1_21oct2025_S3_L001_R2_001": "./01_rnaseq_data_processing/pair_end_processing/qc_reports_new/Grumpy_PCF_KO_Oct2025/fastqc/Grumpy_PCF_KO_R1_21oct2025_S3_L001_R2_001_fastqc.zip",
+                "Grumpy_PCF_KO_R2_21oct2025_S4_L001_R1_001": "./01_rnaseq_data_processing/pair_end_processing/qc_reports_new/Grumpy_PCF_KO_Oct2025/fastqc/Grumpy_PCF_KO_R2_21oct2025_S4_L001_R1_001_fastqc.zip",
+                "Grumpy_PCF_KO_R2_21oct2025_S4_L001_R2_001": "./01_rnaseq_data_processing/pair_end_processing/qc_reports_new/Grumpy_PCF_KO_Oct2025/fastqc/Grumpy_PCF_KO_R2_21oct2025_S4_L001_R2_001_fastqc.zip"
             }
         }
     },
@@ -23223,17 +23223,17 @@
     "config_intro_text": null,
     "config_report_comment": null,
     "config_report_header_info": null,
-    "config_script_path": "/home/user/oranpo/.local/lib/python3.9/site-packages/multiqc",
+    "config_script_path": "multiqc",
     "config_short_version": "1.32",
     "config_subtitle": null,
     "config_title": null,
     "config_version": "1.32",
-    "config_output_dir": "/home/user/oranpo/thesis/01_rnaseq_data_processing/paired_end_processing/qc_reports_new/multiqc",
+    "config_output_dir": "./01_rnaseq_data_processing/pair_end_processing/qc_reports_new/multiqc",
     "config_sample_names_rename": [],
     "config_sample_names_rename_buttons": [],
     "config_analysis_dir_abs": [
-        "/home/user/oranpo/thesis/01_rnaseq_data_processing/paired_end_processing/qc_reports_new/Grumpy_PCF_KO_Oct2025/fastqc",
-        "/home/user/oranpo/thesis/01_rnaseq_data_processing/paired_end_processing/qc_reports_new/2913Cas9_March2025/fastqc"
+        "./01_rnaseq_data_processing/pair_end_processing/qc_reports_new/Grumpy_PCF_KO_Oct2025/fastqc",
+        "./01_rnaseq_data_processing/pair_end_processing/qc_reports_new/2913Cas9_March2025/fastqc"
     ],
     "report_saved_raw_data": {
         "multiqc_fastqc": {

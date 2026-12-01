@@ -11,9 +11,11 @@ suppressPackageStartupMessages({
 # BASE FOLDER
 # =========================================================
 
-base_folder <-
-  
-  "C:/Users/p8ora/OneDrive/שולחן העבודה/bioinformatics/שנה ד/Labbing/Grumpy/Grumpy_WIS_BSF/OE vs M15/anti_sense"
+script_arg <- grep("^--file=", commandArgs(trailingOnly = FALSE), value = TRUE)
+if (length(script_arg) != 1) stop("Run this script with Rscript.")
+script_dir <- dirname(normalizePath(sub("^--file=", "", script_arg)))
+analysis_dir <- normalizePath(file.path(script_dir, ".."))
+base_folder <- file.path(analysis_dir, "results")
 
 
 run_folders <- c(

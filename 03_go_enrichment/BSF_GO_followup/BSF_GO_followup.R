@@ -30,7 +30,10 @@ db_dir   <- file.path(v3_dir, "GO_Analysis_DB")
 prev_xlsx <- file.path(v3_dir, "..", "03_go_enrichment_v2", "GO_followup", "BSF_GO_followup.xlsx")
 de_dir   <- file.path(repo_dir, "02_differential_expression", "BSF")
 # Project genome annotation (TriTrypDB release 68, T. brucei TREU927) - used to check that IDs are distinct genes.
-gff_file <- "/home/user/oranpo/Tbrucei/gff/TriTrypDB-68_TbruceiTREU927.gff"
+gff_file <- Sys.getenv("TBRUCEI_GFF", unset = "")
+if (!nzchar(gff_file) || !file.exists(gff_file)) {
+  stop("Set TBRUCEI_GFF to the TriTrypDB-68 GFF file.")
+}
 
 log_file <- file.path(out_dir, "run.log")
 xlsx_out <- file.path(out_dir, "BSF_GO_followup.xlsx")

@@ -1,38 +1,38 @@
 {
-    "report_multiqc_command": "/home/user/oranpo/.local/lib/python3.9/site-packages/multiqc/__main__.py /tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc -o /tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/multiqc",
+    "report_multiqc_command": "multiqc qc_BSF_Feb2026/fastqc -o qc_BSF_Feb2026/multiqc",
     "report_data_sources": {
         "FastQC": {
             "all_sections": {
-                "BS_Grum_M15_R1_S7_L001_R1_001": "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc/BS_Grum_M15_R1_S7_L001_R1_001_fastqc.zip",
-                "BS_Grum_M15_R1_S7_L001_R2_001": "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc/BS_Grum_M15_R1_S7_L001_R2_001_fastqc.zip",
-                "BS_Grum_M15_R2_S8_L001_R1_001": "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc/BS_Grum_M15_R2_S8_L001_R1_001_fastqc.zip",
-                "BS_Grum_M15_R2_S8_L001_R2_001": "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc/BS_Grum_M15_R2_S8_L001_R2_001_fastqc.zip",
-                "BS_Grum_M15_R3_S9_L001_R1_001": "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc/BS_Grum_M15_R3_S9_L001_R1_001_fastqc.zip",
-                "BS_Grum_M15_R3_S9_L001_R2_001": "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc/BS_Grum_M15_R3_S9_L001_R2_001_fastqc.zip",
-                "BS_Grum_M16_R1_S10_L001_R1_001": "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc/BS_Grum_M16_R1_S10_L001_R1_001_fastqc.zip",
-                "BS_Grum_M16_R1_S10_L001_R2_001": "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc/BS_Grum_M16_R1_S10_L001_R2_001_fastqc.zip",
-                "BS_Grum_M16_R2_S11_L001_R1_001": "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc/BS_Grum_M16_R2_S11_L001_R1_001_fastqc.zip",
-                "BS_Grum_M16_R2_S11_L001_R2_001": "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc/BS_Grum_M16_R2_S11_L001_R2_001_fastqc.zip",
-                "BS_Grum_M16_R3_S12_L001_R1_001": "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc/BS_Grum_M16_R3_S12_L001_R1_001_fastqc.zip",
-                "BS_Grum_M16_R3_S12_L001_R2_001": "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc/BS_Grum_M16_R3_S12_L001_R2_001_fastqc.zip",
-                "BS_Grum_M17_R1_S13_L001_R1_001": "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc/BS_Grum_M17_R1_S13_L001_R1_001_fastqc.zip",
-                "BS_Grum_M17_R1_S13_L001_R2_001": "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc/BS_Grum_M17_R1_S13_L001_R2_001_fastqc.zip",
-                "BS_Grum_M17_R2_S14_L001_R1_001": "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc/BS_Grum_M17_R2_S14_L001_R1_001_fastqc.zip",
-                "BS_Grum_M17_R2_S14_L001_R2_001": "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc/BS_Grum_M17_R2_S14_L001_R2_001_fastqc.zip",
-                "BS_Grum_M17_R3_S15_L001_R1_001": "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc/BS_Grum_M17_R3_S15_L001_R1_001_fastqc.zip",
-                "BS_Grum_M17_R3_S15_L001_R2_001": "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc/BS_Grum_M17_R3_S15_L001_R2_001_fastqc.zip",
-                "BS_Grum_OE_R1_S4_L001_R1_001": "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc/BS_Grum_OE_R1_S4_L001_R1_001_fastqc.zip",
-                "BS_Grum_OE_R1_S4_L001_R2_001": "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc/BS_Grum_OE_R1_S4_L001_R2_001_fastqc.zip",
-                "BS_Grum_OE_R2_S5_L001_R1_001": "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc/BS_Grum_OE_R2_S5_L001_R1_001_fastqc.zip",
-                "BS_Grum_OE_R2_S5_L001_R2_001": "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc/BS_Grum_OE_R2_S5_L001_R2_001_fastqc.zip",
-                "BS_Grum_OE_R3_S6_L001_R1_001": "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc/BS_Grum_OE_R3_S6_L001_R1_001_fastqc.zip",
-                "BS_Grum_OE_R3_S6_L001_R2_001": "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc/BS_Grum_OE_R3_S6_L001_R2_001_fastqc.zip",
-                "BS_PS_PAD1_R1_S1_L001_R1_001": "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc/BS_PS_PAD1_R1_S1_L001_R1_001_fastqc.zip",
-                "BS_PS_PAD1_R1_S1_L001_R2_001": "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc/BS_PS_PAD1_R1_S1_L001_R2_001_fastqc.zip",
-                "BS_PS_PAD1_R2_S2_L001_R1_001": "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc/BS_PS_PAD1_R2_S2_L001_R1_001_fastqc.zip",
-                "BS_PS_PAD1_R2_S2_L001_R2_001": "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc/BS_PS_PAD1_R2_S2_L001_R2_001_fastqc.zip",
-                "BS_PS_PAD1_R3_S3_L001_R1_001": "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc/BS_PS_PAD1_R3_S3_L001_R1_001_fastqc.zip",
-                "BS_PS_PAD1_R3_S3_L001_R2_001": "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc/BS_PS_PAD1_R3_S3_L001_R2_001_fastqc.zip"
+                "BS_Grum_M15_R1_S7_L001_R1_001": "qc_BSF_Feb2026/fastqc/BS_Grum_M15_R1_S7_L001_R1_001_fastqc.zip",
+                "BS_Grum_M15_R1_S7_L001_R2_001": "qc_BSF_Feb2026/fastqc/BS_Grum_M15_R1_S7_L001_R2_001_fastqc.zip",
+                "BS_Grum_M15_R2_S8_L001_R1_001": "qc_BSF_Feb2026/fastqc/BS_Grum_M15_R2_S8_L001_R1_001_fastqc.zip",
+                "BS_Grum_M15_R2_S8_L001_R2_001": "qc_BSF_Feb2026/fastqc/BS_Grum_M15_R2_S8_L001_R2_001_fastqc.zip",
+                "BS_Grum_M15_R3_S9_L001_R1_001": "qc_BSF_Feb2026/fastqc/BS_Grum_M15_R3_S9_L001_R1_001_fastqc.zip",
+                "BS_Grum_M15_R3_S9_L001_R2_001": "qc_BSF_Feb2026/fastqc/BS_Grum_M15_R3_S9_L001_R2_001_fastqc.zip",
+                "BS_Grum_M16_R1_S10_L001_R1_001": "qc_BSF_Feb2026/fastqc/BS_Grum_M16_R1_S10_L001_R1_001_fastqc.zip",
+                "BS_Grum_M16_R1_S10_L001_R2_001": "qc_BSF_Feb2026/fastqc/BS_Grum_M16_R1_S10_L001_R2_001_fastqc.zip",
+                "BS_Grum_M16_R2_S11_L001_R1_001": "qc_BSF_Feb2026/fastqc/BS_Grum_M16_R2_S11_L001_R1_001_fastqc.zip",
+                "BS_Grum_M16_R2_S11_L001_R2_001": "qc_BSF_Feb2026/fastqc/BS_Grum_M16_R2_S11_L001_R2_001_fastqc.zip",
+                "BS_Grum_M16_R3_S12_L001_R1_001": "qc_BSF_Feb2026/fastqc/BS_Grum_M16_R3_S12_L001_R1_001_fastqc.zip",
+                "BS_Grum_M16_R3_S12_L001_R2_001": "qc_BSF_Feb2026/fastqc/BS_Grum_M16_R3_S12_L001_R2_001_fastqc.zip",
+                "BS_Grum_M17_R1_S13_L001_R1_001": "qc_BSF_Feb2026/fastqc/BS_Grum_M17_R1_S13_L001_R1_001_fastqc.zip",
+                "BS_Grum_M17_R1_S13_L001_R2_001": "qc_BSF_Feb2026/fastqc/BS_Grum_M17_R1_S13_L001_R2_001_fastqc.zip",
+                "BS_Grum_M17_R2_S14_L001_R1_001": "qc_BSF_Feb2026/fastqc/BS_Grum_M17_R2_S14_L001_R1_001_fastqc.zip",
+                "BS_Grum_M17_R2_S14_L001_R2_001": "qc_BSF_Feb2026/fastqc/BS_Grum_M17_R2_S14_L001_R2_001_fastqc.zip",
+                "BS_Grum_M17_R3_S15_L001_R1_001": "qc_BSF_Feb2026/fastqc/BS_Grum_M17_R3_S15_L001_R1_001_fastqc.zip",
+                "BS_Grum_M17_R3_S15_L001_R2_001": "qc_BSF_Feb2026/fastqc/BS_Grum_M17_R3_S15_L001_R2_001_fastqc.zip",
+                "BS_Grum_OE_R1_S4_L001_R1_001": "qc_BSF_Feb2026/fastqc/BS_Grum_OE_R1_S4_L001_R1_001_fastqc.zip",
+                "BS_Grum_OE_R1_S4_L001_R2_001": "qc_BSF_Feb2026/fastqc/BS_Grum_OE_R1_S4_L001_R2_001_fastqc.zip",
+                "BS_Grum_OE_R2_S5_L001_R1_001": "qc_BSF_Feb2026/fastqc/BS_Grum_OE_R2_S5_L001_R1_001_fastqc.zip",
+                "BS_Grum_OE_R2_S5_L001_R2_001": "qc_BSF_Feb2026/fastqc/BS_Grum_OE_R2_S5_L001_R2_001_fastqc.zip",
+                "BS_Grum_OE_R3_S6_L001_R1_001": "qc_BSF_Feb2026/fastqc/BS_Grum_OE_R3_S6_L001_R1_001_fastqc.zip",
+                "BS_Grum_OE_R3_S6_L001_R2_001": "qc_BSF_Feb2026/fastqc/BS_Grum_OE_R3_S6_L001_R2_001_fastqc.zip",
+                "BS_PS_PAD1_R1_S1_L001_R1_001": "qc_BSF_Feb2026/fastqc/BS_PS_PAD1_R1_S1_L001_R1_001_fastqc.zip",
+                "BS_PS_PAD1_R1_S1_L001_R2_001": "qc_BSF_Feb2026/fastqc/BS_PS_PAD1_R1_S1_L001_R2_001_fastqc.zip",
+                "BS_PS_PAD1_R2_S2_L001_R1_001": "qc_BSF_Feb2026/fastqc/BS_PS_PAD1_R2_S2_L001_R1_001_fastqc.zip",
+                "BS_PS_PAD1_R2_S2_L001_R2_001": "qc_BSF_Feb2026/fastqc/BS_PS_PAD1_R2_S2_L001_R2_001_fastqc.zip",
+                "BS_PS_PAD1_R3_S3_L001_R1_001": "qc_BSF_Feb2026/fastqc/BS_PS_PAD1_R3_S3_L001_R1_001_fastqc.zip",
+                "BS_PS_PAD1_R3_S3_L001_R2_001": "qc_BSF_Feb2026/fastqc/BS_PS_PAD1_R3_S3_L001_R2_001_fastqc.zip"
             }
         }
     },
@@ -58311,22 +58311,22 @@
         }
     },
     "config_analysis_dir": [
-        "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc"
+        "qc_BSF_Feb2026/fastqc"
     ],
     "config_git_hash": null,
     "config_intro_text": null,
     "config_report_comment": null,
     "config_report_header_info": null,
-    "config_script_path": "/home/user/oranpo/.local/lib/python3.9/site-packages/multiqc",
+    "config_script_path": "multiqc",
     "config_short_version": "1.32",
     "config_subtitle": null,
     "config_title": null,
     "config_version": "1.32",
-    "config_output_dir": "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/multiqc",
+    "config_output_dir": "qc_BSF_Feb2026/multiqc",
     "config_sample_names_rename": [],
     "config_sample_names_rename_buttons": [],
     "config_analysis_dir_abs": [
-        "/tmp/claude-30875/-home-user-oranpo-thesis/3dfcc8e6-d251-4a72-9a8e-c79bd265d978/scratchpad/qc_BSF_Feb2026/fastqc"
+        "qc_BSF_Feb2026/fastqc"
     ],
     "report_saved_raw_data": {
         "multiqc_fastqc": {

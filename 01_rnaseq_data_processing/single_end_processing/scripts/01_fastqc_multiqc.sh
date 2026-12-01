@@ -16,7 +16,7 @@ set -euo pipefail
 RAW_FASTQ_DIR="${1:?Usage: $0 <RAW_FASTQ_DIR> <QC_OUTPUT_DIR>}"
 QC_OUTPUT_DIR="${2:?Usage: $0 <RAW_FASTQ_DIR> <QC_OUTPUT_DIR>}"
 
-FASTQC_HOME=${FASTQC_HOME:-/home/user/oranpo/packages/FastQC-0.12.1/FastQC}
+FASTQC_HOME=${FASTQC_HOME:?Set FASTQC_HOME to the FastQC installation directory}
 THREADS=${THREADS:-12}
 
 [[ -d "$RAW_FASTQ_DIR" ]] || { echo "ERROR: raw fastq directory not found: $RAW_FASTQ_DIR" >&2; exit 1; }
@@ -63,22 +63,12 @@ else
   echo "All FastQC outputs already present; nothing to run." | tee "$FASTQC_LOG"
 fi
 
-# Locate a working MultiQC: PATH, then the known local install, then the
-# interpreter confirmed in this environment to actually have the module.
 run_multiqc() {
   if command -v multiqc >/dev/null 2>&1 && multiqc --version >/dev/null 2>&1; then
     multiqc "$@"
     return
   fi
-  if [[ -x /home/user/oranpo/.local/bin/multiqc ]] && /home/user/oranpo/.local/bin/multiqc --version >/dev/null 2>&1; then
-    /home/user/oranpo/.local/bin/multiqc "$@"
-    return
-  fi
-  if [[ -x /home/private/packages/Anaconda3/bin/python3.9 ]]; then
-    /home/private/packages/Anaconda3/bin/python3.9 -m multiqc "$@"
-    return
-  fi
-  echo "ERROR: no working multiqc executable found" >&2
+  echo "ERROR: no working multiqc executable found on PATH" >&2
   exit 1
 }
 

@@ -19,16 +19,16 @@ set -euo pipefail
 
 echo "[$(date)] === SMALT paired-end run started (TriTrypDB v68) ==="
 
-SAMTOOLS=${SAMTOOLS:-/home/private/packages/samtools-1.6/samtools}
-SMALT=${SMALT:-/home/private/packages/smalt-0.7.6-bin/smalt_x86_64}
-REF=${REF:-/home/user/oranpo/Tbrucei/genome/TriTrypDB-68_TbruceiTREU927_Genome.fasta}
-SMALT_INDEX=${SMALT_INDEX:-/home/user/oranpo/Tbrucei/databases/SMALT/triTrypDB68}
+SAMTOOLS=${SAMTOOLS:-samtools}
+SMALT=${SMALT:-smalt}
+REF=${REF:-}
+SMALT_INDEX=${SMALT_INDEX:?Set SMALT_INDEX to the release-68 SMALT index prefix}
 
 SEQ_DIR="${1:?Usage: $0 <SEQ_DIR> <OUT_DIR>}"
 OUT_DIR="${2:?Usage: $0 <SEQ_DIR> <OUT_DIR>}"
 
-[[ -x "$SMALT" ]] || { echo "ERROR: smalt not executable: $SMALT" >&2; exit 1; }
-[[ -x "$SAMTOOLS" ]] || { echo "ERROR: samtools not executable: $SAMTOOLS" >&2; exit 1; }
+command -v "$SMALT" >/dev/null 2>&1 || { echo "ERROR: smalt not found: $SMALT" >&2; exit 1; }
+command -v "$SAMTOOLS" >/dev/null 2>&1 || { echo "ERROR: samtools not found: $SAMTOOLS" >&2; exit 1; }
 [[ -f "${SMALT_INDEX}.sma" && -f "${SMALT_INDEX}.smi" ]] || {
   echo "ERROR: SMALT index not found at ${SMALT_INDEX}.sma/.smi" >&2; exit 1; }
 [[ -d "$SEQ_DIR" ]] || { echo "ERROR: sequence directory not found: $SEQ_DIR" >&2; exit 1; }

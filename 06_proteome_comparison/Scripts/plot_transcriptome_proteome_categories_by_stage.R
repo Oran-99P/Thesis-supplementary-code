@@ -25,11 +25,10 @@ suppressPackageStartupMessages({
 # Paths
 # ---------------------------------------------------------
 
-BASE_DIR <- paste0(
-  "C:/Users/p8ora/OneDrive/שולחן העבודה/",
-  "bioinformatics/שנה ד/Labbing/תזה/",
-  "Thesis-supplementary-code/06_proteome_comparison"
-)
+script_arg <- grep("^--file=", commandArgs(trailingOnly = FALSE), value = TRUE)
+if (length(script_arg) != 1) stop("Run this script with Rscript.")
+script_dir <- dirname(normalizePath(sub("^--file=", "", script_arg)))
+BASE_DIR <- normalizePath(file.path(script_dir, ".."))
 
 BSF_FILE <- file.path(
   BASE_DIR,

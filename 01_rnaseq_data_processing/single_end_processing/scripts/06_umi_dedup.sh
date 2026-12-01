@@ -15,9 +15,9 @@ set -euo pipefail
 DATASET_BASE="${1:?Usage: $0 <DATASET_BASE> <UMI_DEDUP_SUBDIR>}"
 DEDUP_SUBDIR="${2:?Usage: $0 <DATASET_BASE> <UMI_DEDUP_SUBDIR>}"
 
-CONDA_SH=${CONDA_SH:-/home/private/packages/anaconda3_2024.02/etc/profile.d/conda.sh}
-UMI_ENV=${UMI_ENV:-/home/user/oranpo/tools/umi_tools}
-SAMTOOLS=${SAMTOOLS:-/home/private/packages/samtools-1.6/samtools}
+CONDA_SH=${CONDA_SH:?Set CONDA_SH to your Conda shell hook}
+UMI_ENV=${UMI_ENV:?Set UMI_ENV to the umi_tools Conda environment}
+SAMTOOLS=${SAMTOOLS:-samtools}
 MAX_JOBS=${MAX_JOBS:-6}
 
 BAM_DIR="$DATASET_BASE/02_smalt68_bam"
@@ -25,7 +25,7 @@ DEDUP_DIR="$DATASET_BASE/$DEDUP_SUBDIR"
 LOG_DIR="$DEDUP_DIR/logs"
 
 [[ -s "$CONDA_SH" ]] || { echo "ERROR: conda.sh not found: $CONDA_SH" >&2; exit 1; }
-[[ -x "$SAMTOOLS" ]] || { echo "ERROR: samtools not executable: $SAMTOOLS" >&2; exit 1; }
+command -v "$SAMTOOLS" >/dev/null 2>&1 || { echo "ERROR: samtools not found: $SAMTOOLS" >&2; exit 1; }
 [[ -d "$BAM_DIR" ]] || { echo "ERROR: BAM directory not found: $BAM_DIR" >&2; exit 1; }
 
 mkdir -p "$DEDUP_DIR" "$LOG_DIR"

@@ -16,13 +16,13 @@ OUTPUT_NAME="${2:?Usage: $0 <OUT_DIR> <OUTPUT_NAME> <BAM1> [BAM2 ...]}"
 shift 2
 BAMS=("$@")
 
-FEATURECOUNTS=${FEATURECOUNTS:-/home/private/packages/anaconda3_2024.02/bin/featureCounts}
-GTF=${GTF:-/home/user/oranpo/Tbrucei/gff/TriTrypDB-68_mRNAonly_plus_snoGrumpy.gtf}
+FEATURECOUNTS=${FEATURECOUNTS:-featureCounts}
+GTF=${GTF:?Set GTF to the release-68 mRNA-only annotation file}
 THREADS=${THREADS:-12}
 STRAND=${STRAND:-0}   # 0=unstranded, 1=stranded, 2=reverse-stranded
 
 [[ ${#BAMS[@]} -ge 2 ]] || { echo "ERROR: need at least 2 BAM files" >&2; exit 1; }
-[[ -x "$FEATURECOUNTS" ]] || { echo "ERROR: featureCounts not executable: $FEATURECOUNTS" >&2; exit 1; }
+command -v "$FEATURECOUNTS" >/dev/null 2>&1 || { echo "ERROR: featureCounts not found: $FEATURECOUNTS" >&2; exit 1; }
 [[ -s "$GTF" ]] || { echo "ERROR: annotation not found: $GTF" >&2; exit 1; }
 for bam in "${BAMS[@]}"; do
   [[ -s "$bam" ]] || { echo "ERROR: missing BAM: $bam" >&2; exit 1; }

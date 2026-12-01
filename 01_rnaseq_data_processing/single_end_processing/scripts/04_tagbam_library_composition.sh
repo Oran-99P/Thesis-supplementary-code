@@ -19,17 +19,17 @@ set -euo pipefail
 
 DATASET_BASE="${1:?Usage: $0 <DATASET_BASE>}"
 
-BEDTOOLS=${BEDTOOLS:-/private/bin/bedtools}
-SAMTOOLS=${SAMTOOLS:-/home/private/packages/samtools-1.6/samtools}
-ANNOT_DIR=${ANNOT_DIR:-/home/user/tirza/OneDrive/Biomics_Backup/Michaeli/Annot_v9}
+BEDTOOLS=${BEDTOOLS:-bedtools}
+SAMTOOLS=${SAMTOOLS:-samtools}
+ANNOT_DIR=${ANNOT_DIR:?Set ANNOT_DIR to the annotation BED files directory}
 MAX_JOBS=${MAX_JOBS:-20}
 
 BAM_DIR="$DATASET_BASE/02_smalt68_bam"
 TAG_DIR="$DATASET_BASE/03_tag_list_with_tagbam"
 LOG_DIR="$TAG_DIR/logs"
 
-[[ -x "$BEDTOOLS" ]] || { echo "ERROR: bedtools not executable: $BEDTOOLS" >&2; exit 1; }
-[[ -x "$SAMTOOLS" ]] || { echo "ERROR: samtools not executable: $SAMTOOLS" >&2; exit 1; }
+command -v "$BEDTOOLS" >/dev/null 2>&1 || { echo "ERROR: bedtools not found: $BEDTOOLS" >&2; exit 1; }
+command -v "$SAMTOOLS" >/dev/null 2>&1 || { echo "ERROR: samtools not found: $SAMTOOLS" >&2; exit 1; }
 [[ -d "$BAM_DIR" ]] || { echo "ERROR: BAM directory not found: $BAM_DIR" >&2; exit 1; }
 
 rrna="$ANNOT_DIR/rRNA_v9.bed"

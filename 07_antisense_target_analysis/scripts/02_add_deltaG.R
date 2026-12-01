@@ -12,25 +12,22 @@ suppressPackageStartupMessages({
 # BASE
 # =====================================================
 
-base_folder <-
-  
-  "C:/Users/p8ora/OneDrive/שולחן העבודה/bioinformatics/שנה ד/Labbing/Grumpy/Grumpy_WIS_BSF/OE vs M15/anti_sense"
+script_arg <- grep("^--file=", commandArgs(trailingOnly = FALSE), value = TRUE)
+if (length(script_arg) != 1) stop("Run this script with Rscript.")
+script_dir <- dirname(normalizePath(sub("^--file=", "", script_arg)))
+analysis_dir <- normalizePath(file.path(script_dir, ".."))
+base_folder <- file.path(analysis_dir, "results")
 
+input_txt <- file.path(
+  analysis_dir, "results", "files", "snoGRUMPY_OEvsM15_RNAduplex_input.txt"
+)
 
-input_txt <-
-  
-  "C:/Users/p8ora/OneDrive/שולחן העבודה/bioinformatics/שנה ד/Labbing/Grumpy/Grumpy_WIS_BSF/OE vs M15/anti_sense/regions_12_31_and_36_82/snoGRUMPY_OEvsM15_RNAduplex_input.txt"
-
-
-duplex_output <-
-  
-  "C:/Users/p8ora/OneDrive/שולחן העבודה/bioinformatics/שנה ד/Labbing/Grumpy/Grumpy_WIS_BSF/OE vs M15/anti_sense/regions_12_31_and_36_82/RNAduplex_OEvsM15_output.txt"
-
-
-
-mapping_xlsx <-
-  
-  "C:/Users/p8ora/OneDrive/שולחן העבודה/bioinformatics/שנה ד/Labbing/Grumpy/Grumpy_WIS_BSF/OE vs M15/anti_sense/regions_12_31_and_36_82/RNAduplex_deltaG_mapping.xlsx"
+duplex_output <- file.path(
+  analysis_dir, "results", "files", "RNAduplex_OEvsM15_output.txt"
+)
+mapping_xlsx <- file.path(
+  analysis_dir, "results", "files", "RNAduplex_deltaG_mapping.xlsx"
+)
 
 
 

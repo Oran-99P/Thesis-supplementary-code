@@ -18,7 +18,7 @@ set -euo pipefail
 SEQ_DIR="${1:?Usage: $0 <SEQ_DIR> <QC_DIR>}"
 QC_DIR="${2:?Usage: $0 <SEQ_DIR> <QC_DIR>}"
 
-FASTQC_HOME=${FASTQC_HOME:-/home/user/oranpo/packages/FastQC-0.12.1/FastQC}
+FASTQC_HOME=${FASTQC_HOME:?Set FASTQC_HOME to the FastQC installation directory}
 THREADS=${THREADS:-12}
 
 [[ -d "$SEQ_DIR" ]] || { echo "ERROR: sequencing directory not found: $SEQ_DIR" >&2; exit 1; }

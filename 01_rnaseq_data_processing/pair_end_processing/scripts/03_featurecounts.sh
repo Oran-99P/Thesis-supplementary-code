@@ -27,14 +27,14 @@ KO_R1_BAM="${3:?}"
 KO_R2_BAM="${4:?}"
 OUT_DIR="${5:?}"
 
-FEATURECOUNTS=${FEATURECOUNTS:-/home/private/packages/anaconda3_2024.02/bin/featureCounts}
-GTF=${GTF:-/home/user/oranpo/Tbrucei/gff/TriTrypDB-68_mRNAonly_plus_snoGrumpy.gtf}
+FEATURECOUNTS=${FEATURECOUNTS:-featureCounts}
+GTF=${GTF:?Set GTF to the release-68 mRNA-only annotation file}
 THREADS=${THREADS:-12}
 
 STAGE="$OUT_DIR/stage_bams"
 mkdir -p "$OUT_DIR" "$STAGE"
 
-[[ -x "$FEATURECOUNTS" ]] || { echo "ERROR: featureCounts not executable: $FEATURECOUNTS" >&2; exit 1; }
+command -v "$FEATURECOUNTS" >/dev/null 2>&1 || { echo "ERROR: featureCounts not found: $FEATURECOUNTS" >&2; exit 1; }
 [[ -s "$GTF" ]] || { echo "ERROR: annotation not found: $GTF" >&2; exit 1; }
 
 for bam in "$CAS9_R1_BAM" "$CAS9_R2_BAM" "$KO_R1_BAM" "$KO_R2_BAM"; do

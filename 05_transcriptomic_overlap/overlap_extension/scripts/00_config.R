@@ -18,17 +18,20 @@ get_config <- function(env_name, default) {
 
 # Scripts are run with the working directory set to <extension>/scripts.
 EXT_ROOT      <- normalizePath(file.path(getwd(), ".."))
-LIFESTAGE_DIR <- normalizePath(file.path(EXT_ROOT, ".."))
-THESIS_ROOT   <- normalizePath(file.path(LIFESTAGE_DIR, "..", ".."))
-SUPP_CODE     <- file.path(THESIS_ROOT, "revision_v3", "Thesis-supplementary-code")
+THESIS_ROOT   <- normalizePath(file.path(EXT_ROOT, "..", ".."))
+SUPP_CODE     <- THESIS_ROOT
+LIFESTAGE_DIR <- file.path(SUPP_CODE, "04_lifestage_mapping")
 
 DEG_ROOT     <- get_config("EXT_DEG_ROOT", file.path(SUPP_CODE, "02_differential_expression"))
-OVERLAP_DIR  <- get_config("EXT_OVERLAP_DIR", file.path(SUPP_CODE, "04_transcriptomic_overlap", "comparisons", "BSF"))
+OVERLAP_DIR  <- get_config("EXT_OVERLAP_DIR", file.path(SUPP_CODE, "05_transcriptomic_overlap", "comparisons", "BSF"))
 COUNTS_DIR   <- get_config("EXT_COUNTS_DIR", file.path(SUPP_CODE, "01_rnaseq_data_processing",
                                                        "single_end_processing", "counts", "BSF_Feb2026"))
 MARKER_DB    <- file.path(LIFESTAGE_DIR, "DB", "Briggs2021_lifestage_marker_DB.xlsx")
 APPROVED_ENR <- file.path(LIFESTAGE_DIR, "DB", "Briggs2021_hypergeometric_enrichment_BSF.xlsx")
-GFF_FILE     <- get_config("EXT_GFF", "/home/user/oranpo/Tbrucei/gff/TriTrypDB-68_TbruceiTREU927.gff")
+GFF_FILE     <- get_config("EXT_GFF", Sys.getenv("TBRUCEI_GFF", unset = ""))
+if (!nzchar(GFF_FILE) || !file.exists(GFF_FILE)) {
+  stop("Set EXT_GFF or TBRUCEI_GFF to the TriTrypDB-68 GFF file.")
+}
 
 INTER_DIR <- file.path(EXT_ROOT, "intermediate")
 ANNOT_DIR <- file.path(EXT_ROOT, "annotated_overlap_workbooks")

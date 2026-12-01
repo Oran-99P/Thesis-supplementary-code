@@ -10,9 +10,12 @@ suppressPackageStartupMessages({
 # PATHS
 # =========================================================
 
-input_file <- "C:/Users/p8ora/OneDrive/שולחן העבודה/bioinformatics/שנה ד/Labbing/Grumpy/Grumpy_WIS_BSF/OE vs M15/anti_sense/regions_12_31_and_36_82/frequency.xlsx"
-
-output_dir <- "C:/Users/p8ora/OneDrive/שולחן העבודה/bioinformatics/שנה ד/Labbing/Grumpy/Grumpy_WIS_BSF/OE vs M15/anti_sense/regions_12_31_and_36_82"
+script_arg <- grep("^--file=", commandArgs(trailingOnly = FALSE), value = TRUE)
+if (length(script_arg) != 1) stop("Run this script with Rscript.")
+script_dir <- dirname(normalizePath(sub("^--file=", "", script_arg)))
+analysis_dir <- normalizePath(file.path(script_dir, ".."))
+input_file <- file.path(analysis_dir, "results", "files", "frequency.xlsx")
+output_dir <- file.path(analysis_dir, "results", "figures")
 
 dir.create(output_dir, showWarnings = FALSE, recursive = TRUE)
 
